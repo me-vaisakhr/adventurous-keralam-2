@@ -1,0 +1,45 @@
+{
+  "status": "Root cause identified; choreography replacement required",
+  "observed_reference": "Broad raised material swept across the front, one hand supports while the other handles and secures the remaining edge. Initial ankle-to-raised lift is not shown continuously.",
+  "draft_mismatch": "Four successive quarter-sheet gathering cycles create an S-shaped material path. At late gathers, this shortens the hanging front instead of retaining the broad doubled drape.",
+  "samples": [
+    {
+      "time_s": 1.4,
+      "gripped_material_row": 0.25,
+      "grip_height_m": 0.975,
+      "lowest_front_material_m": 0.3749999999999999,
+      "deep_single_return_benchmark_m": 0.5549999999999999
+    },
+    {
+      "time_s": 2.9,
+      "gripped_material_row": 0.5,
+      "grip_height_m": 0.975,
+      "lowest_front_material_m": 0.575,
+      "deep_single_return_benchmark_m": 0.5549999999999999
+    },
+    {
+      "time_s": 4.4,
+      "gripped_material_row": 0.75,
+      "grip_height_m": 0.975,
+      "lowest_front_material_m": 0.665,
+      "deep_single_return_benchmark_m": 0.5549999999999999
+    },
+    {
+      "time_s": 4.86,
+      "gripped_material_row": 0.8085597667638492,
+      "grip_height_m": 0.9281521865889206,
+      "lowest_front_material_m": 0.619,
+      "deep_single_return_benchmark_m": 0.5549999999999999
+    },
+    {
+      "time_s": 5.9,
+      "gripped_material_row": 1.0,
+      "grip_height_m": 0.955,
+      "lowest_front_material_m": 0.5549999999999999,
+      "deep_single_return_benchmark_m": 0.5549999999999999
+    }
+  ],
+  "rejected_strategy": "Do not solve this by increasing radial clearance, hiding body meshes, shrinking the actor or accepting intersections.",
+  "next_design": "Author the observed raised-cloth support, cross-front sweep and local tuck as distinct material-coordinate stages; validate front/side/back shapes before retargeting hands and rebaking. Any unseen initial lift must be labelled authored staging.",
+  "preview_changed_this_pass": false
+}

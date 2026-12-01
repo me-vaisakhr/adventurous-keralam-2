@@ -1,0 +1,8 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS driver actual lower-body and foot skin clears quarter panels, sills and cowl through all 181 phases
+BOARDING_BODY_CLEARANCE { "seat": "driver", "checked_phases": 181, "body_triangles": 13410, "collision": {  }, "steering_margin": { "minimum": 0.00555750179291, "point": (0.211918, 1.114345, 0.017974), "part": "rim/spoke disk", "labels": ["thigh_l", "thigh_l", "thigh_l"], &"phase": 0.91111111111111 } }
+PASS driver actual leg surfaces clear rim, spoke disk and column by 5 mm
+PASS passenger actual lower-body and foot skin clears quarter panels, sills and cowl through all 181 phases
+BOARDING_BODY_CLEARANCE { "seat": "passenger", "checked_phases": 181, "body_triangles": 13410, "collision": {  }, "steering_margin": {  } }
+BOARDING_BODY_CLEARANCE_FAILURES []

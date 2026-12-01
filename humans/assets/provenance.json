@@ -1,0 +1,15 @@
+{
+  "source": "MakeHuman MPFB CC0 system assets plus original Kerala garments",
+  "models": {
+    "male": "configurable-human-provenance.json",
+    "female": "configurable-female-provenance.json"
+  },
+  "animation": {
+    "author": "Quaternius / Paul Laulhe",
+    "library": "Universal Animation Library Standard",
+    "license": "CC0-1.0",
+    "publisher": "https://quaternius.com/packs/universalanimationlibrary.html"
+  },
+  "garments": "Original shirt cropping, wrapped mundu, neriyathu and moustache geometry",
+  "adult_only": true
+}

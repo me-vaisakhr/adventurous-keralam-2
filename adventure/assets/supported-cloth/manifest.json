@@ -1,0 +1,1252 @@
+{
+  "version": 2,
+  "vertex_count": 5390,
+  "space": "person_local",
+  "waist_weights": "waist-weights.f32",
+  "profiles": {
+    "enter_driver": {
+      "frames": 181,
+      "file": "enter_driver.positions.f32",
+      "waist_ref": "enter_driver-waist-ref.f32"
+    },
+    "exit_driver": {
+      "frames": 181,
+      "file": "exit_driver.positions.f32",
+      "waist_ref": "exit_driver-waist-ref.f32"
+    },
+    "driver": {
+      "frames": 5,
+      "file": "driver.positions.f32",
+      "waist_ref": "driver-waist-ref.f32"
+    },
+    "enter_passenger": {
+      "frames": 181,
+      "file": "enter_passenger.positions.f32",
+      "waist_ref": "enter_passenger-waist-ref.f32"
+    },
+    "exit_passenger": {
+      "frames": 181,
+      "file": "exit_passenger.positions.f32",
+      "waist_ref": "exit_passenger-waist-ref.f32"
+    },
+    "passenger": {
+      "frames": 1,
+      "file": "passenger.positions.f32",
+      "waist_ref": "passenger-waist-ref.f32"
+    }
+  },
+  "diagnostics": {
+    "enter_driver": [
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.12688406164336183
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.11554242995505488
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.10473917955917329
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.09525196697235369
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.08699464034568397
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.0790060777943677
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.07243969337299323
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.06693611484433579
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.06228584458771347
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.05865979891881554
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.057004788215624304
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.05541322142599619
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.05443250109030136
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.056523466146690786
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.060914243749807015
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.054036463037385726
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.044016693502774644
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.0363324588778145
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.03163543625509334
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.030027262658344826
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.03121810504883246
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.02358457440541026
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.015060630603703287
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.01226614146679516
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.01286573851801252
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.015058410468384442
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.018227922018882847
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.01963581593056092
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.019205351960156766
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.019547897293153614
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.017590554976045107
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.013538316675186155
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.009874141447760408
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.011444624319103622
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.01861033997191173
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.020016455506758474
+      },
+      {
+        "wheel_contacts": 0,
+        "wheel_min_m": 0.011864582177634999
+      },
+      {
+        "wheel_contacts": 182,
+        "wheel_min_m": 0.0033830001529268645
+      },
+      {
+        "wheel_contacts": 594,
+        "wheel_min_m": 0.0033882692383969066
+      },
+      {
+        "wheel_contacts": 876,
+        "wheel_min_m": 0.003217350415330154
+      },
+      {
+        "wheel_contacts": 999,
+        "wheel_min_m": 0.003191130362947618
+      },
+      {
+        "wheel_contacts": 1150,
+        "wheel_min_m": 0.0031683610644946125
+      },
+      {
+        "wheel_contacts": 1708,
+        "wheel_min_m": 0.0031972192029940485
+      },
+      {
+        "wheel_contacts": 2222,
+        "wheel_min_m": 0.003187211426953385
+      },
+      {
+        "wheel_contacts": 2491,
+        "wheel_min_m": 0.003180074433472016
+      },
+      {
+        "wheel_contacts": 2680,
+        "wheel_min_m": 0.0031543664721831706
+      },
+      {
+        "wheel_contacts": 2754,
+        "wheel_min_m": 0.003164116478251956
+      },
+      {
+        "wheel_contacts": 2848,
+        "wheel_min_m": 0.0031965854548621233
+      },
+      {
+        "wheel_contacts": 2930,
+        "wheel_min_m": 0.003179834247310796
+      },
+      {
+        "wheel_contacts": 3080,
+        "wheel_min_m": 0.0031649102675080543
+      },
+      {
+        "wheel_contacts": 3060,
+        "wheel_min_m": 0.0031731960791325205
+      },
+      {
+        "wheel_contacts": 2851,
+        "wheel_min_m": 0.003144094968786192
+      },
+      {
+        "wheel_contacts": 2634,
+        "wheel_min_m": 0.0031581770463943483
+      },
+      {
+        "wheel_contacts": 2394,
+        "wheel_min_m": 0.0031409195996021737
+      },
+      {
+        "wheel_contacts": 2052,
+        "wheel_min_m": 0.0031963840797913177
+      },
+      {
+        "wheel_contacts": 2025,
+        "wheel_min_m": 0.0031681530341943517
+      },
+      {
+        "wheel_contacts": 2061,
+        "wheel_min_m": 0.003188174567433068
+      },
+      {
+        "wheel_contacts": 2067,
+        "wheel_min_m": 0.0031522250652733248
+      },
+      {
+        "wheel_contacts": 2070,
+        "wheel_min_m": 0.0031710842904214788
+      },
+      {
+        "wheel_contacts": 2057,
+        "wheel_min_m": 0.003144034395732776
+      },
+      {
+        "wheel_contacts": 2024,
+        "wheel_min_m": 0.0031610188020533294
+      },
+      {
+        "wheel_contacts": 1962,
+        "wheel_min_m": 0.0031431714246331777
+      },
+      {
+        "wheel_contacts": 1912,
+        "wheel_min_m": 0.003149826496122567
+      },
+      {
+        "wheel_contacts": 1927,
+        "wheel_min_m": 0.0031516890027085873
+      },
+      {
+        "wheel_contacts": 2242,
+        "wheel_min_m": 0.0031734644955635437
+      },
+      {
+        "wheel_contacts": 2488,
+        "wheel_min_m": 0.003186461565539859
+      },
+      {
+        "wheel_contacts": 2614,
+        "wheel_min_m": 0.003177076856957282
+      },
+      {
+        "wheel_contacts": 2705,
+        "wheel_min_m": 0.0031446290061833727
+      },
+      {
+        "wheel_contacts": 2734,
+        "wheel_min_m": 0.003179565554055164
+      },
+      {
+        "wheel_contacts": 2749,
+        "wheel_min_m": 0.0031926869628997705
+      },
+      {
+        "wheel_contacts": 2745,
+        "wheel_min_m": 0.003242295339189619
+      },
+      {
+        "wheel_contacts": 2751,
+        "wheel_min_m": 0.0032004367700654564
+      },
+      {
+        "wheel_contacts": 2751,
+        "wheel_min_m": 0.0031982159328184847
+      },
+      {
+        "wheel_contacts": 2751,
+        "wheel_min_m": 0.0031979441235729543
+      },
+      {
+        "wheel_contacts": 2751,
+        "wheel_min_m": 0.0031979441235729543
+      }
+    ],
+    "exit_driver": {
+      "exact_reverse_of": "enter_driver"
+    },
+    "driver": [
+      {
+        "wheel_contacts": 2751,
+        "wheel_min_m": 0.0031982055797927407
+      },
+      {
+        "wheel_contacts": 2674,
+        "wheel_min_m": 0.0031501122076478937
+      },
+      {
+        "wheel_contacts": 2587,
+        "wheel_min_m": 0.003210868173505187
+      },
+      {
+        "wheel_contacts": 2499,
+        "wheel_min_m": 0.003153620436713562
+      },
+      {
+        "wheel_contacts": 2196,
+        "wheel_min_m": 0.0032356539215184616
+      }
+    ],
+    "enter_passenger": [
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      },
+      {
+        "wheel_contacts": 0
+      }
+    ],
+    "exit_passenger": {
+      "exact_reverse_of": "enter_passenger"
+    },
+    "passenger": [
+      {
+        "wheel_contacts": 0
+      }
+    ]
+  },
+  "input_manifest_sha256": "e873bf1f214919aedcfc44e56100009ff34ee6563f9dd3806df305811af4baa2",
+  "geometry_sources": {
+    "res://adventure/boarding_motion.gd": "8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729",
+    "res://adventure/limb_pose.gd": "67b92b202cf7c550a2f6e1b6f3761bf52b170a073e7092f0908bd79b1e4f1640",
+    "res://adventure/occupant_layout.gd": "70d64b3224da7e470413be9759088aa03a4ba4fdc8fd4749211deb9b73f20ab2",
+    "res://adventure/person_visual.gd": "4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574",
+    "res://assets/monsoon-jeep.glb": "cf6f2da19434cf6256fb571b27007b88b9f7eff8c9afcf2de5c8d6d56798a969",
+    "res://humans/research/assets/transition-actor-face.glb": "c7fdd98beac877543c1147e6b40599f299b2d2492cc7fcb5c63138677f6fb0c4"
+  },
+  "base_sha256": "b45a08b3aaaa06e81138f25b2e14331e3c64a218f84f5b1c59f53dc4b6cd107d",
+  "solver_sha256": "23245bb6e740fc82632e807d5d00e83fd625e8381d0fe19f0863a65424e5538a",
+  "assembly_sha256": "e8436de17fd3ca56a0526ea8a8f692d1c0dd1157822e1af597fedaa6008f053b",
+  "body_geometry_edited": false,
+  "native_acceptance": "res://adventure/review/interaction-v3/boarding-mundu-validation.json"
+}

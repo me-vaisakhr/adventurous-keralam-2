@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS driver actual head/neck skin clears the roof and header through all 181 boarding phases
+BOARDING_ROOF_CLEARANCE { "seat": "driver", "checked_phases": 181, "head_triangles": 8684, "roof_triangles": 15960, "collision": {  } }
+PASS passenger actual head/neck skin clears the roof and header through all 181 boarding phases
+BOARDING_ROOF_CLEARANCE { "seat": "passenger", "checked_phases": 181, "head_triangles": 8684, "roof_triangles": 15960, "collision": {  } }
+BOARDING_ROOF_CLEARANCE_FAILURES []

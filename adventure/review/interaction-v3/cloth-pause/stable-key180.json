@@ -1,0 +1,342 @@
+{
+  "baseline": false,
+  "candidate_directory": "/tmp/monsoon-natural-stable-joint-wrap/enter_driver/180",
+  "coverage": [
+    {
+      "frame": 180,
+      "locations": [
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00233461079638691,
+          "nearest_cloth_uv": [
+            0.558196425437927,
+            0.801530480384827
+          ],
+          "pixel": [
+            455,
+            395
+          ],
+          "world": [
+            0.556216955184937,
+            1.05975294113159,
+            0.241026118397713
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00185479841732738,
+          "nearest_cloth_uv": [
+            0.556322574615479,
+            0.801763117313385
+          ],
+          "pixel": [
+            455,
+            396
+          ],
+          "world": [
+            0.557892084121704,
+            1.05696392059326,
+            0.241106867790222
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00128252248105338,
+          "nearest_cloth_uv": [
+            0.555442571640015,
+            0.802385807037354
+          ],
+          "pixel": [
+            455,
+            397
+          ],
+          "world": [
+            0.558587312698364,
+            1.05409348011017,
+            0.241144567728043
+          ]
+        }
+      ],
+      "lower_leg_visible_fraction": 0.960997185363892,
+      "pixels": {
+        "lower_leg": 2390,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 3,
+        "upper": 3
+      },
+      "profile": "enter_driver",
+      "unobstructed_lower_leg_pixels": 2487,
+      "view": "side"
+    },
+    {
+      "frame": 180,
+      "pixels": {
+        "lower_leg": 226,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 0,
+        "upper": 0
+      },
+      "profile": "enter_driver",
+      "view": "front"
+    },
+    {
+      "frame": 180,
+      "pixels": {
+        "lower_leg": 0,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 0,
+        "upper": 0
+      },
+      "profile": "enter_driver",
+      "view": "front-fixed"
+    },
+    {
+      "frame": 180,
+      "pixels": {
+        "lower_leg": 1189,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 0,
+        "upper": 0
+      },
+      "profile": "enter_driver",
+      "view": "rear"
+    },
+    {
+      "frame": 180,
+      "pixels": {
+        "lower_leg": 0,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 0,
+        "upper": 0
+      },
+      "profile": "enter_driver",
+      "view": "cabin"
+    },
+    {
+      "frame": 180,
+      "pixels": {
+        "lower_leg": 0,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 0,
+        "upper": 0
+      },
+      "profile": "enter_driver",
+      "view": "cabin-fixed"
+    },
+    {
+      "frame": 180,
+      "locations": [
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.0010173909954964,
+          "nearest_cloth_uv": [
+            0.563843011856079,
+            0.798046171665192
+          ],
+          "pixel": [
+            465,
+            370
+          ],
+          "world": [
+            0.552153587341309,
+            1.07315337657928,
+            0.236012250185013
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00167551159797594,
+          "nearest_cloth_uv": [
+            0.56036639213562,
+            0.800284028053284
+          ],
+          "pixel": [
+            464,
+            373
+          ],
+          "world": [
+            0.554775238037109,
+            1.06462478637695,
+            0.239171355962753
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00137395155769774,
+          "nearest_cloth_uv": [
+            0.558138191699982,
+            0.800600409507751
+          ],
+          "pixel": [
+            464,
+            374
+          ],
+          "world": [
+            0.55651330947876,
+            1.06165146827698,
+            0.239529877901077
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00110825957451352,
+          "nearest_cloth_uv": [
+            0.556101143360138,
+            0.800900340080261
+          ],
+          "pixel": [
+            464,
+            375
+          ],
+          "world": [
+            0.558248043060303,
+            1.05868399143219,
+            0.239887684583664
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00272048449233675,
+          "nearest_cloth_uv": [
+            0.557000041007996,
+            0.802502512931824
+          ],
+          "pixel": [
+            463,
+            376
+          ],
+          "world": [
+            0.557113885879517,
+            1.05618524551392,
+            0.242260754108429
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00224779954032898,
+          "nearest_cloth_uv": [
+            0.55622673034668,
+            0.803134679794312
+          ],
+          "pixel": [
+            463,
+            377
+          ],
+          "world": [
+            0.557708024978638,
+            1.05345439910889,
+            0.242376983165741
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00177550301450009,
+          "nearest_cloth_uv": [
+            0.55545437335968,
+            0.803766489028931
+          ],
+          "pixel": [
+            463,
+            378
+          ],
+          "world": [
+            0.558301210403442,
+            1.05072593688965,
+            0.242493122816086
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.00130360045193977,
+          "nearest_cloth_uv": [
+            0.554682731628418,
+            0.804397702217102
+          ],
+          "pixel": [
+            463,
+            379
+          ],
+          "world": [
+            0.558893918991089,
+            1.04800009727478,
+            0.242609083652496
+          ]
+        },
+        {
+          "body_region": "thigh_r",
+          "nearest_cloth_gap_m": 0.000832144098145422,
+          "nearest_cloth_uv": [
+            0.553911685943604,
+            0.805028319358826
+          ],
+          "pixel": [
+            463,
+            380
+          ],
+          "world": [
+            0.559486150741577,
+            1.0452766418457,
+            0.24272495508194
+          ]
+        }
+      ],
+      "lower_leg_visible_fraction": 0.899739891227241,
+      "pixels": {
+        "lower_leg": 3805,
+        "pelvis": 0,
+        "thigh_l": 0,
+        "thigh_r": 9,
+        "upper": 9
+      },
+      "profile": "enter_driver",
+      "unobstructed_lower_leg_pixels": 4229,
+      "view": "low-side"
+    }
+  ],
+  "failures": [
+    "enter_driver-180-side exposes 3 upper-skin pixels",
+    "enter_driver-180-low-side exposes 9 upper-skin pixels"
+  ],
+  "geometry": [
+    {
+      "actual_body_gap_max_m": 0.152138449423064,
+      "actual_body_gap_p95_m": 0.0919085290283168,
+      "degenerate_triangles": 0,
+      "frame": 180,
+      "max_limit_m": 0.18,
+      "maximum_gap_witness": {
+        "actual_body": [
+          0.494790554046631,
+          1.05809187889099,
+          0.0538555383682251
+        ],
+        "garment": [
+          0.375099331140518,
+          1.03804111480713,
+          -0.0378945954144001
+        ],
+        "skin_ids": [
+          1657,
+          2959,
+          601
+        ],
+        "triangle_offset": 11592
+      },
+      "maximum_triangle_edge_m": 0.154164120554924,
+      "p95_limit_m": 0.11,
+      "profile": "enter_driver",
+      "seam_pair": [],
+      "triangle_count": 10272,
+      "upper_cloth_samples": 1016,
+      "wrapped_seam_gap_m": 0.0
+    }
+  ],
+  "max_actual_body_replay_error_m": 0.000000368050393717567,
+  "source_directory": "/tmp/monsoon-natural-cloth-input"
+}

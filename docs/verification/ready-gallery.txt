@@ -1,0 +1,10 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M3 Pro (Apple9)
+
+GALLERY hero 0
+GALLERY engine-bay 0
+GALLERY doors-and-padutha 0
+GALLERY fuel-cap 0
+GALLERY side-exhaust 0
+GALLERY monsoon 0
+GALLERY_DONE

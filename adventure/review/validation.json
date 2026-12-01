@@ -1,0 +1,168 @@
+{
+  "date": "2026-11-27",
+  "timezone": "Asia/Kolkata",
+  "scene": "res://adventure/adventure.tscn",
+  "launcher": "Play Monsoon Adventure.command",
+  "tests": [
+    {
+      "name": "state_contract",
+      "passed": true,
+      "checks": 18,
+      "log": "/tmp/adventure-state-green.log"
+    },
+    {
+      "name": "pose_contract",
+      "passed": true,
+      "checks": 6,
+      "log": "/tmp/adventure-pose-green.log"
+    },
+    {
+      "name": "person_contract",
+      "passed": true,
+      "checks": 16,
+      "log": "/tmp/adventure-elbow-green-console.log"
+    },
+    {
+      "name": "world_contract",
+      "passed": true,
+      "checks": 784,
+      "log": "/tmp/adventure-world-test.log"
+    },
+    {
+      "name": "hud_contract",
+      "passed": true,
+      "checks": 53,
+      "log": "/tmp/adventure-hud-jitter-green-console.log"
+    },
+    {
+      "name": "audio_contract",
+      "passed": true,
+      "checks": 64,
+      "log": "/tmp/adventure-audio-test.log"
+    },
+    {
+      "name": "snapshot_contract",
+      "passed": true,
+      "checks": 1,
+      "log": "/tmp/adventure-snapshot-green.log"
+    },
+    {
+      "name": "integration",
+      "passed": true,
+      "checks": 22,
+      "log": "/tmp/adventure-final-integration-console.log"
+    },
+    {
+      "name": "safety_contract",
+      "passed": true,
+      "checks": 7,
+      "log": "/tmp/adventure-final-safety-console.log"
+    },
+    {
+      "name": "input_contract_native",
+      "passed": true,
+      "checks": 6,
+      "log": "/tmp/adventure-input-green-console.log"
+    },
+    {
+      "name": "delivery_contract",
+      "passed": true,
+      "checks": 14,
+      "log": "/tmp/adventure-delivery-cancel-green-console.log"
+    },
+    {
+      "name": "standalone_runtime_regression",
+      "passed": true,
+      "checks": 27,
+      "log": "/tmp/adventure-baseline-runtime-console.log"
+    },
+    {
+      "name": "mechanical_regression",
+      "passed": true,
+      "checks": 11,
+      "log": "/tmp/adventure-final-mechanics.log"
+    }
+  ],
+  "native_performance": {
+    "driving_chase": {
+      "average_fps": 60.1,
+      "draw_calls": 2490,
+      "frames": 241,
+      "median_frame_ms": 17.4,
+      "p95_frame_ms": 21.9
+    },
+    "driving_interior": {
+      "average_fps": 55.2,
+      "draw_calls": 2791,
+      "frames": 221,
+      "median_frame_ms": 16.9,
+      "p95_frame_ms": 22.0
+    },
+    "environment": {
+      "captures_during_measurement": false,
+      "godot": "4.7.2-stable (official)",
+      "gpu": "Apple M3 Pro (Apple9)",
+      "renderer": "Forward+ / Metal",
+      "sample_seconds": 4,
+      "viewport": "(1440, 900)"
+    },
+    "on_foot_walking": {
+      "average_fps": 59.8,
+      "draw_calls": 3022,
+      "frames": 240,
+      "median_frame_ms": 16.6,
+      "p95_frame_ms": 19.1
+    },
+    "rain_interior": {
+      "average_fps": 57.3,
+      "draw_calls": 2684,
+      "frames": 230,
+      "median_frame_ms": 13.1,
+      "p95_frame_ms": 26.1
+    },
+    "rain_on_foot": {
+      "average_fps": 59.9,
+      "draw_calls": 1952,
+      "frames": 241,
+      "median_frame_ms": 13.4,
+      "p95_frame_ms": 25.0
+    }
+  },
+  "native_playthrough": {
+    "file": "playthrough.mp4",
+    "seconds": 37.835,
+    "size_bytes": 29137401,
+    "resolution": [
+      1440,
+      900
+    ],
+    "audio": "48 kHz stereo AAC; captured from the game master bus",
+    "staging": "Actual controller and bridge, no teleport staging",
+    "reviewed_frames": [
+      "driver-grip.png",
+      "driving-interior.jpg",
+      "bonnet-interaction.jpg",
+      "tailgate-interaction.jpg",
+      "estate-map.jpg"
+    ]
+  },
+  "reviews": {
+    "specification": "approved; interlock, save waypoint and rejection message findings resolved",
+    "code_quality": "approved after cargo cancellation, Q ownership, map pointer and stable service button fixes"
+  },
+  "frozen_asset_sha256": {
+    "humans/research/assets/transition-actor-face.glb": "c7fdd98beac877543c1147e6b40599f299b2d2492cc7fcb5c63138677f6fb0c4",
+    "humans/research/assets/standing-cloth.bin": "a6a6eab7be2b356ea1d597739f0f86c5b4017eb4afbe4fa467ff6b2dc89be2cf",
+    "humans/research/assets/jog-cloth.bin": "f6818edf71309eb04df37371cd95afb4e906d33aad3fbb2fef7e4825f24dd440",
+    "humans/research/assets/wardrobe/walk-folded.bin": "d3122281ec8da230c87729c1881c7abb929240e8b5333e862c03ca1c94b2b378",
+    "humans/research/assets/wardrobe/chair-folded.bin": "36f4b7901aa99b55e0673a19b8c618b7720c4ff04a95f9080c93888fc32ac0c2",
+    "assets/monsoon-jeep.glb": "cf6f2da19434cf6256fb571b27007b88b9f7eff8c9afcf2de5c8d6d56798a969"
+  },
+  "limits": [
+    "Fixed adult and cached garment poses; no general realtime clothing contact solver.",
+    "Authored entry/exit/reach with analytic limb IK; not a full motion-captured interaction library.",
+    "Native pedestrian collider proxies and existing mechanical vehicle collisions; decorative foliage has no contact.",
+    "Original runtime and integration both emit a six-instance ObjectDB exit cleanup warning; no in-game script errors in final scenarios.",
+    "Native performance uses five four-second samples on this Mac; not a long-duration stress test."
+  ]
+}

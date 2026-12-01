@@ -1,0 +1,255 @@
+{
+  "status": "in_progress",
+  "reference_review": {
+    "recordings": 4,
+    "driver_order": "Blue/left foot first onto the peg and into the cabin; red/right remains on the peg until seat support, then enters last. Exit reverses these support phases.",
+    "reference_limit": "Latest user-marked blue/red leg sequence is authoritative; the filmed reference has cuts and partially obscures the feet."
+  },
+  "checks": {
+    "boarding_order_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-latest-blue-first-order.log",
+      "scope": "Driver blue/left peg and cabin first, red/right last; passenger mirrored; exit reversed."
+    },
+    "occupant_policy_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-occupant_policy_contract-console.log",
+      "result": "OCCUPANT_POLICY_FAILURES []"
+    },
+    "contact_commit_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-contact_commit_contract-console.log",
+      "result": "CONTACT_COMMIT_FAILURES []"
+    },
+    "drive_feedback_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-drive_feedback_contract-console.log",
+      "result": "DRIVE_FEEDBACK_FAILURES []"
+    },
+    "ignition_feedback_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-ignition_feedback_contract-console.log",
+      "result": "IGNITION_FEEDBACK_FAILURES []"
+    },
+    "highlight_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-highlight_contract-console.log",
+      "result": "HIGHLIGHT_CONTRACT_PASS 766 checks: exact parts, cached mesh geometry, glass, hinge/cloth motion, materials, camera masks, cleanup"
+    },
+    "hud_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-hud_contract-console.log",
+      "result": "ADVENTURE_HUD_FAILURES []"
+    },
+    "steering_grips_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-steering_grips_contract-console.log",
+      "result": "STEERING_GRIPS_FAILURES []"
+    },
+    "cabin_clearance_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-cabin_clearance_contract-console.log",
+      "result": "CABIN_CLEARANCE_FAILURES []"
+    },
+    "access_safety_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-live-access_safety_contract-console.log",
+      "result": "ACCESS_SAFETY_FAILURES []"
+    },
+    "service_contacts_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-live-service_contacts_contract-console.log",
+      "result": "SERVICE_CONTACT_FAILURES []"
+    },
+    "driver_usability_contract": {
+      "passed": true,
+      "log": "/tmp/monsoon-v3-live-driver_usability_contract-console.log",
+      "result": "DRIVER_USABILITY_FAILURES []"
+    },
+    "boarding_pose_consistency_contract": {
+      "passed": true,
+      "log": "/tmp/leg-independent-blue-first-history.log",
+      "scope": "Frozen corrected body and runtime waist overlay; final garment still pending."
+    },
+    "canvas_hand_order_contract": {
+      "passed": true,
+      "log": "/tmp/canvas_hand_order_contract-v3-console.log",
+      "result": "CANVAS_HAND_ORDER_FAILURES []"
+    },
+    "supported_cloth_contract": {
+      "passed": false,
+      "log": "/tmp/monsoon-supported-cloth-data-red.log",
+      "result": "No approved supported garment data installed."
+    },
+    "upper_skin_coverage_baseline": {
+      "passed": false,
+      "log": "/tmp/monsoon-upper-skin-helper-baseline.log",
+      "maximum_exposed_upper_skin_pixels": 4534,
+      "scope": "Legacy garment on corrected body; baseline only, not accepted output."
+    },
+    "supported_waist_gesture_contract": {
+      "passed": true,
+      "log": "/tmp/supported_waist_gesture_contract_green.log",
+      "scope": "Actual skin weighted Spine02 overlay, gestures/identity/seam/transformed actor; no final garment acceptance."
+    },
+    "boarding_body_clearance_contract": {
+      "passed": true,
+      "log": "/tmp/leg-independent-blue-first-body.log",
+      "scope": "Frozen corrected body and runtime waist overlay; final garment still pending."
+    },
+    "boarding_roof_clearance_contract": {
+      "passed": true,
+      "log": "/tmp/leg-independent-blue-first-roof.log",
+      "scope": "Frozen corrected body and runtime waist overlay; final garment still pending."
+    },
+    "boarding_final_boundary": {
+      "passed": true,
+      "log": "/tmp/leg-independent-blue-first-boundary.log",
+      "scope": "Frozen corrected body and runtime waist overlay; final garment still pending."
+    },
+    "supported_waist_native_shader": {
+      "passed": true,
+      "log": "/tmp/supported_waist_gesture_contract_native_green.log",
+      "scope": "Frozen corrected body and runtime waist overlay; final garment still pending."
+    },
+    "boarding_standing_boundary": {
+      "passed": true,
+      "log": "/tmp/monsoon-prefix-final-boundary.log",
+      "scope": "Actual full skin, cloth, support-arm/fingers and grounded prefix handoff."
+    },
+    "boarding_frozen_geometry": {
+      "passed": true,
+      "log": "/tmp/monsoon-prefix-final-frozen.log",
+      "scope": "Later lower body and full-weight support contacts unchanged."
+    },
+    "steering_surface_oracle": {
+      "passed": true,
+      "log": "/tmp/steering_surface_oracle_contract_green.log",
+      "scope": "Actual imported rim/spokes/horn geometry with 5 mm required cloth margin."
+    },
+    "reach_hand_weights": {
+      "passed": true,
+      "log": "/tmp/monsoon-reach-hand-weight-GREEN.log",
+      "scope": "Zero/small weights, both arms and fingers, three headings; full-weight cache poses remain exact."
+    },
+    "service_contacts_after_reach_fix": {
+      "passed": true,
+      "log": "/tmp/monsoon-reach-service-contacts-final.log",
+      "scope": "Live test-session service interactions; user save preserved."
+    },
+    "service_continuity_after_reach_fix": {
+      "passed": true,
+      "log": "/tmp/monsoon-reach-service-continuity-final.log"
+    },
+    "frozen_source_identity": {
+      "passed": true,
+      "scope": "All six geometry source SHA-256 hashes match canonical v3, including unchanged human and vehicle GLBs."
+    },
+    "visible_shirt_steering": {
+      "passed": true,
+      "sample_report": "/tmp/monsoon-shirt-steering-audit/summary.json",
+      "triangle_bound_report": "/tmp/monsoon-shirt-steering-phase-audit/summary.json",
+      "minimum_certified_clearance_m": 0.012616,
+      "scope": "Actual 26445-vertex shirt across neutral, brake, distinct steering grip phases and ignition reaches."
+    },
+    "controller_arm_handoff": {
+      "passed": false,
+      "scope": "Actual director entry/seated/exit boundary skin jump333.257mm; director-only upper-limb blend in progress. Canonical body/cache inputs unchanged."
+    }
+  },
+  "native_canvas": {
+    "frames": 438,
+    "duration_seconds": 31.0,
+    "views": [
+      "right roll",
+      "right unroll",
+      "left roll",
+      "left unroll",
+      "rear roll",
+      "rear unroll"
+    ],
+    "video": "canvas-motion-validation.mp4"
+  },
+  "pending": [
+    "Garment fit without visible skin exposure, bunching or abnormal bulging",
+    "Actual garment/body/wheel surface checks including ignition and door gestures",
+    "Dense native upper-skin coverage",
+    "Continuous integrated review and performance"
+  ],
+  "approved_supported_cloth_assets": false,
+  "requested_sequence": [
+    "Blue foot onto peg first",
+    "Upright peg stance",
+    "Blue leg into cabin while sitting",
+    "Red leg supports on peg, then enters last",
+    "Close door if fitted"
+  ],
+  "last_functional_occupant_run": {
+    "all_four_seats": "pass",
+    "log": "/tmp/monsoon-v3-final-occupants-console.log",
+    "visual_acceptance": "pending"
+  },
+  "frozen_body": {
+    "source_freeze_utc": "2026-11-27T08:36:39Z",
+    "canonical_input": "/tmp/monsoon-supported-cloth-blue-first-v3-input/manifest.json",
+    "profiles": 6,
+    "entry_exit_frames_per_profile": 181,
+    "all_export_streams_complete": true,
+    "source_hashes_match": true,
+    "requested_leg_order": "Blue/left peg and cabin first; red/right last after seat support",
+    "actual_driver_leg_steering_min_m": 0.010678,
+    "body_panels_clear_phases_per_seat": 181,
+    "roof_clear_phases_per_seat": 181,
+    "final_driver_boundary_skin_difference_m": 0.0,
+    "final_passenger_boundary_skin_difference_m": 2.66e-07,
+    "maximum_runtime_lower_skin_interpolation_difference_m": 0.003591,
+    "maximum_runtime_seed_interpolation_difference_m": 0.003941,
+    "standing_boundary_max_body_difference_m": 8.72e-07,
+    "standing_boundary_max_legacy_cloth_difference_m": 5.33e-07,
+    "intro_sole_clearance_over_tar_m": 0.0029217,
+    "initial_stance_handoff_end_progress": 0.08,
+    "full_contact_foot_fixture_error_m": 3.02e-07
+  },
+  "cloth_architecture_review": {
+    "selected_direction": "Ordered continuous three-dimensional outline of each actual femur section, with free gravity bridges only between legs.",
+    "best_static_candidate": "/tmp/monsoon-section-envelope",
+    "native_coverage_pixels": {
+      "side": 44,
+      "front": 0,
+      "rear": 73
+    },
+    "accepted": false,
+    "reason": "Clean continuous wrap with flatter bridge attachments; small actual thigh contacts still need a bounded local correction.",
+    "keypose_batch": "/tmp/monsoon-supported-cloth-keys-v3b/native-key-results.json",
+    "keypose_passed": 9,
+    "keypose_total": 14,
+    "remaining": "Asymmetric-leg section artifacts and small upper-thigh exposure during seat descent. Not accepted.",
+    "latest_candidate": "/tmp/monsoon-supported-cloth-keys-v3g-raw",
+    "latest_native_coverage": {
+      "driver180": {
+        "side": 0,
+        "front": 7,
+        "rear": 0,
+        "cabin": 7
+      },
+      "driver112": {
+        "side": 0,
+        "front": 0,
+        "rear": 0,
+        "cabin": 250
+      },
+      "passenger155": {
+        "side": 35,
+        "front": 0,
+        "rear": 0,
+        "cabin": 3611
+      }
+    },
+    "coverage_views": [
+      "side",
+      "front",
+      "rear",
+      "cabin"
+    ]
+  }
+}

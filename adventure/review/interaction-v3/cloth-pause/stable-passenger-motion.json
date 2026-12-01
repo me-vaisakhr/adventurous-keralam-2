@@ -1,0 +1,61 @@
+{
+  "candidate": "/tmp/monsoon-natural-stable-base-cache",
+  "input": "/tmp/monsoon-natural-cloth-input",
+  "note": "Each witness is the exact globally largest local cache step; the body-relative residual transports its nearest actual skin triangle. This is a lower bound on the worst body-relative residual, sufficient to reject a pop, not a dense upper bound.",
+  "profiles": [
+    {
+      "profile": "enter_passenger",
+      "frames": 181,
+      "temporal_checked": true,
+      "maximum_local_step_m": 0.08294012846821412,
+      "to_frame": 92,
+      "vertex": 2388,
+      "maximum_wrapped_seam_gap_m": 0.0,
+      "seam_to_frame": 0,
+      "seam_pair": [],
+      "seam_exceeds_limit": false,
+      "uv": [
+        0.625,
+        0.5
+      ],
+      "binding_depth_m": 0.3746858835220337,
+      "world_previous": [
+        -0.6676158822584475,
+        0.9447991251945496,
+        0.18314007330293802
+      ],
+      "world_current": [
+        -0.6470804905138834,
+        1.0014083981513977,
+        0.18944724739918095
+      ],
+      "previous_actual_body_support": {
+        "skin_vertex_ids": [
+          1661,
+          2943,
+          2942
+        ],
+        "barycentric": [
+          0,
+          0,
+          1
+        ],
+        "skin_point": [
+          -0.6781156659126282,
+          0.9733975529670715,
+          0.2077999711036682
+        ],
+        "skin_gap_m": 0.03919472014681587
+      },
+      "transported_actual_body_support": [
+        -0.6676347851753235,
+        0.9961676001548767,
+        0.20996078848838806
+      ],
+      "actual_body_support_step_m": 0.025159352967327804,
+      "body_relative_residual_m": 0.03554403840621595,
+      "residual_limit_m": 0.025,
+      "residual_exceeds_limit": true
+    }
+  ]
+}

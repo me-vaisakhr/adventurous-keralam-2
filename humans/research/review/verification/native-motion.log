@@ -1,0 +1,7 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PLAYER_IMPORT_PATH AnimationPlayer
+KNEE_FRAME_STEPS { "Walk": 0.02580562978983, "Jog": 0.03962388262153 }
+ANGULAR_FRAME_STEPS { "Walk": { "bone": "ball_l", "frame": 18, "degrees": 15.3942484410187 }, "Jog": { "bone": "calf_r", "frame": 45, "degrees": 13.9130392341622 } }
+NATIVE_MOTION_COMPARISON joints=944 worst_error_m=0.00000687820966 SAMPLE { "clip": "Jog", "frame": 28, "bone": "ball_l", "actual": (0.114572, 0.063585, 0.316977), "expected": [0.11457220464945, 0.06359205394983, 0.31697583198547], "animation": &"Recorded Jog", "length": 0.81666666269302 }
+NATIVE_MOTION_PASS

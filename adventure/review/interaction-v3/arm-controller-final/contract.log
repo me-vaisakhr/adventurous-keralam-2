@@ -1,0 +1,160 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+ARM_CONTRACT_SOURCES {"boarding":"8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729","director":"52a0d57d1ebe23b6bc841c8ac13a35a21b001062be3546acb63b87dc8b37c883","grips":"edc8a1e1c3422d0486e10dd300af4a83ccb14f4761b38c942f7cf6ad6c32f779","person":"4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574"}
+PASS arm handoff discards stale poses on a new action
+PASS arm handoff discards stale poses on a new seat
+PASS arm handoff discards stale poses on a restarted clock
+PASS arm handoff discards stale poses on an unrelated service action
+PASS reset discards arm handoff state before the next pose
+PASS service cancellation discards arm handoff state before the next pose
+PASS driver keeps full-weight support palm on the pillar throughout181 director phases (error 0.00000026656008 m)
+PASS driver support target lies on actual windscreen-frame triangles (distance 0.00000011920929 m)
+PASS driver pillar support preserves source body and one core pose call
+PASS driver releases the post directly into seated hand targets without dropping through the lap (error 0.00000012128666 m, min palm 1.25073957443237 m, seated palm 1.25073957443237 m)
+PASS driver early arm transfer preserves frozen body/spine and updates core target state once
+PASS driver enter early hand transfer doors false dt 0.03333333333333 runtime arms move continuously (skin 0.04297935962677 m, joints 0.04165292531252 m)
+PASS driver enter early hand transfer doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter early hand transfer doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver enter early hand transfer doors false dt 0.01666666666667 runtime arms move continuously (skin 0.02185945399106 m, joints 0.02122221887112 m)
+PASS driver enter early hand transfer doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter early hand transfer doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver enter early hand transfer doors false dt 0.00833333333333 runtime arms move continuously (skin 0.01093940902501 m, joints 0.01061670016497 m)
+PASS driver enter early hand transfer doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter early hand transfer doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver early transfer skin steps shrink at30/60/120Hz
+PASS driver enter doors false history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000038426509 m, joints 0.0000000842937 m)
+PASS driver enter doors false history Standing handoff preserves lower body/spine and updates target state once
+PASS driver enter doors false history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000038426509 m, joints 0.0000000842937 m)
+PASS driver enter doors false history Chair handoff preserves lower body/spine and updates target state once
+PASS driver enter doors false dt 0.01666666666667 runtime arms move continuously (skin 0.00015986739891 m, joints 0.00015646623797 m)
+PASS driver enter doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver enter doors false dt 0.03333333333333 runtime arms move continuously (skin 0.00018697252381 m, joints 0.00016491729184 m)
+PASS driver enter doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver enter doors false dt 0.00833333333333 runtime arms move continuously (skin 0.00017281177861 m, joints 0.00016892560234 m)
+PASS driver enter doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver enter doors false arm steps shrink with frame interval instead of retaining a pose jump
+PASS driver enter doors false arm steps shrink again at 120 Hz
+PASS driver enter doors true history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000038426509 m, joints 0.0000000842937 m)
+PASS driver enter doors true history Standing handoff preserves lower body/spine and updates target state once
+PASS driver enter doors true history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000038426509 m, joints 0.0000000842937 m)
+PASS driver enter doors true history Chair handoff preserves lower body/spine and updates target state once
+PASS driver enter doors true dt 0.01666666666667 runtime arms move continuously (skin 0.10592108219862 m, joints 0.08694063127041 m)
+PASS driver enter doors true dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors true dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.00000934848824 m, target travel 0.0880818964215 m)
+PASS driver enter doors true dt 0.03333333333333 runtime arms move continuously (skin 0.20061421394348 m, joints 0.17017692327499 m)
+PASS driver enter doors true dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors true dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.00000015406052 m, target travel 0.07643374393228 m)
+PASS driver enter doors true dt 0.00833333333333 runtime arms move continuously (skin 0.05428463965654 m, joints 0.04376048222184 m)
+PASS driver enter doors true dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver enter doors true dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.00000925196084 m, target travel 0.09400553847081 m)
+PASS driver enter doors true arm steps shrink with frame interval instead of retaining a pose jump
+PASS driver enter doors true arm steps shrink again at 120 Hz
+PASS driver exit doors false history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000036324923 m, joints 0.0000001437016 m)
+PASS driver exit doors false history Standing handoff preserves lower body/spine and updates target state once
+PASS driver exit doors false history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000036324923 m, joints 0.0000001437016 m)
+PASS driver exit doors false history Chair handoff preserves lower body/spine and updates target state once
+PASS driver exit doors false dt 0.01666666666667 runtime arms move continuously (skin 0.03167840465903 m, joints 0.03136450797319 m)
+PASS driver exit doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver exit doors false dt 0.03333333333333 runtime arms move continuously (skin 0.06305252015591 m, joints 0.06243111565709 m)
+PASS driver exit doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver exit doors false dt 0.00833333333333 runtime arms move continuously (skin 0.01588680408895 m, joints 0.01572968252003 m)
+PASS driver exit doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS driver exit doors false arm steps shrink with frame interval instead of retaining a pose jump
+PASS driver exit doors false arm steps shrink again at 120 Hz
+PASS driver exit doors true history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000036324923 m, joints 0.0000001437016 m)
+PASS driver exit doors true history Standing handoff preserves lower body/spine and updates target state once
+PASS driver exit doors true history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000036324923 m, joints 0.0000001437016 m)
+PASS driver exit doors true history Chair handoff preserves lower body/spine and updates target state once
+PASS driver exit doors true dt 0.01666666666667 runtime arms move continuously (skin 0.08015531301498 m, joints 0.07991383224726 m)
+PASS driver exit doors true dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors true dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.00000005960464 m, target travel 0.3165198713541 m)
+PASS driver exit doors true dt 0.03333333333333 runtime arms move continuously (skin 0.15848428010941 m, joints 0.15815764665604 m)
+PASS driver exit doors true dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors true dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.00000008940697 m, target travel 0.31640876084566 m)
+PASS driver exit doors true dt 0.00833333333333 runtime arms move continuously (skin 0.04070237278938 m, joints 0.04060567170382 m)
+PASS driver exit doors true dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS driver exit doors true dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.00000014901161 m, target travel 0.3165477104485 m)
+PASS driver exit doors true arm steps shrink with frame interval instead of retaining a pose jump
+PASS driver exit doors true arm steps shrink again at 120 Hz
+PASS passenger keeps full-weight support palm on the pillar throughout181 director phases (error 0.00000024978897 m)
+PASS passenger support target lies on actual windscreen-frame triangles (distance 0.00000001490116 m)
+PASS passenger pillar support preserves source body and one core pose call
+PASS passenger releases the post directly into seated hand targets without dropping through the lap (error 0.00000012287812 m, min palm 1.15749478340149 m, seated palm 1.1574946641922 m)
+PASS passenger early arm transfer preserves frozen body/spine and updates core target state once
+PASS passenger enter early hand transfer doors false dt 0.03333333333333 runtime arms move continuously (skin 0.05622172355652 m, joints 0.05386638268828 m)
+PASS passenger enter early hand transfer doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter early hand transfer doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger enter early hand transfer doors false dt 0.01666666666667 runtime arms move continuously (skin 0.03094685077667 m, joints 0.03022074699402 m)
+PASS passenger enter early hand transfer doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter early hand transfer doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger enter early hand transfer doors false dt 0.00833333333333 runtime arms move continuously (skin 0.01604078896344 m, joints 0.01561191491783 m)
+PASS passenger enter early hand transfer doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter early hand transfer doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger early transfer skin steps shrink at30/60/120Hz
+PASS passenger enter doors false history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000059720946 m, joints 0.00000023888379 m)
+PASS passenger enter doors false history Standing handoff preserves lower body/spine and updates target state once
+PASS passenger enter doors false history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000059720946 m, joints 0.00000023888379 m)
+PASS passenger enter doors false history Chair handoff preserves lower body/spine and updates target state once
+PASS passenger enter doors false dt 0.01666666666667 runtime arms move continuously (skin 0.00040360423736 m, joints 0.00038073182805 m)
+PASS passenger enter doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger enter doors false dt 0.03333333333333 runtime arms move continuously (skin 0.00056857278105 m, joints 0.00053848122479 m)
+PASS passenger enter doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger enter doors false dt 0.00833333333333 runtime arms move continuously (skin 0.00025963268126 m, joints 0.00024610216497 m)
+PASS passenger enter doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger enter doors false arm steps shrink with frame interval instead of retaining a pose jump
+PASS passenger enter doors false arm steps shrink again at 120 Hz
+PASS passenger enter doors true history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000059720946 m, joints 0.00000023888379 m)
+PASS passenger enter doors true history Standing handoff preserves lower body/spine and updates target state once
+PASS passenger enter doors true history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000059720946 m, joints 0.00000023888379 m)
+PASS passenger enter doors true history Chair handoff preserves lower body/spine and updates target state once
+PASS passenger enter doors true dt 0.01666666666667 runtime arms move continuously (skin 0.12630018591881 m, joints 0.1131863296032 m)
+PASS passenger enter doors true dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors true dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.00003862422454 m, target travel 0.0880818964215 m)
+PASS passenger enter doors true dt 0.03333333333333 runtime arms move continuously (skin 0.2462025731802 m, joints 0.22135564684868 m)
+PASS passenger enter doors true dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors true dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.00000017363399 m, target travel 0.07643374393228 m)
+PASS passenger enter doors true dt 0.00833333333333 runtime arms move continuously (skin 0.0652522444725 m, joints 0.05872435495257 m)
+PASS passenger enter doors true dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger enter doors true dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.00003865010924 m, target travel 0.09400553847081 m)
+PASS passenger enter doors true arm steps shrink with frame interval instead of retaining a pose jump
+PASS passenger enter doors true arm steps shrink again at 120 Hz
+PASS passenger exit doors false history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000059790619 m, joints 0.00000024257332 m)
+PASS passenger exit doors false history Standing handoff preserves lower body/spine and updates target state once
+PASS passenger exit doors false history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000059790619 m, joints 0.00000024257332 m)
+PASS passenger exit doors false history Chair handoff preserves lower body/spine and updates target state once
+PASS passenger exit doors false dt 0.01666666666667 runtime arms move continuously (skin 0.0282824691385 m, joints 0.02687279880047 m)
+PASS passenger exit doors false dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors false dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger exit doors false dt 0.03333333333333 runtime arms move continuously (skin 0.05569430440664 m, joints 0.0527506172657 m)
+PASS passenger exit doors false dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors false dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger exit doors false dt 0.00833333333333 runtime arms move continuously (skin 0.01419134065509 m, joints 0.01350333448499 m)
+PASS passenger exit doors false dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors false dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.0 m, target travel 0.0 m)
+PASS passenger exit doors false arm steps shrink with frame interval instead of retaining a pose jump
+PASS passenger exit doors false arm steps shrink again at 120 Hz
+PASS passenger exit doors true history Standing actual boundary has no arm skin/joint discontinuity (skin 0.00000059790619 m, joints 0.00000024257332 m)
+PASS passenger exit doors true history Standing handoff preserves lower body/spine and updates target state once
+PASS passenger exit doors true history Chair actual boundary has no arm skin/joint discontinuity (skin 0.00000059790619 m, joints 0.00000024257332 m)
+PASS passenger exit doors true history Chair handoff preserves lower body/spine and updates target state once
+PASS passenger exit doors true dt 0.01666666666667 runtime arms move continuously (skin 0.10614889115095 m, joints 0.09843792766333 m)
+PASS passenger exit doors true dt 0.01666666666667 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors true dt 0.01666666666667 retains the exact loaded moving door contact (error change 0.00000011920929 m, target travel 0.3165198713541 m)
+PASS passenger exit doors true dt 0.03333333333333 runtime arms move continuously (skin 0.20467707514763 m, joints 0.18965236842632 m)
+PASS passenger exit doors true dt 0.03333333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors true dt 0.03333333333333 retains the exact loaded moving door contact (error change 0.00000011920929 m, target travel 0.31640876084566 m)
+PASS passenger exit doors true dt 0.00833333333333 runtime arms move continuously (skin 0.05336869508028 m, joints 0.04940444976091 m)
+PASS passenger exit doors true dt 0.00833333333333 keeps source lower-body/spine poses and one core-pose call per frame
+PASS passenger exit doors true dt 0.00833333333333 retains the exact loaded moving door contact (error change 0.00000017881393 m, target travel 0.3165477104485 m)
+PASS passenger exit doors true arm steps shrink with frame interval instead of retaining a pose jump
+PASS passenger exit doors true arm steps shrink again at 120 Hz
+BOARDING_ARM_HANDOFF_FAILURES []

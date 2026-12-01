@@ -1,0 +1,18 @@
+00:01.090  blend            | Read blend: "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/humans/research/source/study-motion.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+BlenderMCP addon registered
+Reloading external rigs...
+Reloading external metarigs...
+MUNDU_STRIDE_ADAPTED Walk 69
+WALK_POSTURE {'source_mean_trunk_lean_degrees': 6.831104621389849, 'backward_spine_adjustment_degrees': 4.850837175956631, 'head_lift_degrees': 12.000000000000002, 'purpose': 'Relaxed upright walking; authored adjustment, not unmodified capture'}
+SHIRT_HEM_BINDING corrected 179 vertices
+LOWER_CLOTH_COLLIDER 3831 anatomical vertices; hand collision excluded
+SHIRT_FRONT_TUCK StudyShirt 65
+WAIST_HEIGHTS pelvis 0.8791911005973816 original_top 0.9059840440750122
+FRONT_FOLD_PASS max_contact_m 0 max_edge_angle 0.040000018816128816 shirt_clearance_frames 14112 under_shirt_fit_m 0.07090286590470492
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)
+
+Blender quit

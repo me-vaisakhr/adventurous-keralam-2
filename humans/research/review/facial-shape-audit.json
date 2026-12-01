@@ -1,0 +1,116 @@
+{
+  "BlinkLeft": {
+    "vertices": 115,
+    "max_displacement_m": 0.010200489571095553
+  },
+  "BlinkRight": {
+    "vertices": 115,
+    "max_displacement_m": 0.010200489571095553
+  },
+  "BrowSoft": {
+    "vertices": 160,
+    "max_displacement_m": 0.0033025593888367424
+  },
+  "MouthSoft": {
+    "vertices": 710,
+    "max_displacement_m": 0.012682097677090786
+  },
+  "eye_centers": {
+    "-1": [
+      -0.029498059302568436,
+      -0.12732771039009094,
+      1.5587329864501953
+    ],
+    "1": [
+      0.029498059302568436,
+      -0.12732771039009094,
+      1.5587329864501953
+    ]
+  },
+  "sources": [
+    {
+      "file": "asian/eye-left-closure.target.gz",
+      "sha256": "0d52fee2d66b933ece83f3c7aa48e85bfe85e8adbed0931dbd37025866a1a67d"
+    },
+    {
+      "file": "african/eye-left-closure.target.gz",
+      "sha256": "2d358745e955ead9d73f85ed224568a8d347f3f3b897c26cbd412faf2bfa9f3a"
+    },
+    {
+      "file": "caucasian/eye-left-closure.target.gz",
+      "sha256": "ff0d21ceb6da55fe51e03b48a7562a650924fea9bef0c686fcd7aa44d16422ed"
+    },
+    {
+      "file": "asian/eye-right-closure.target.gz",
+      "sha256": "0c99a5f559a1d67f630a329b9724fe3742a2c35709b8baa8a6d37903f35b9b77"
+    },
+    {
+      "file": "african/eye-right-closure.target.gz",
+      "sha256": "c1b0c3609d9fb59a97dabe8ace10622da58969f4566125b38f47285afef320d5"
+    },
+    {
+      "file": "caucasian/eye-right-closure.target.gz",
+      "sha256": "2b7be6bc65845d77e5f83b7bf852090854747e448644997795fa59b6cf76122d"
+    },
+    {
+      "file": "asian/eyebrows-left-up.target.gz",
+      "sha256": "e0be77b6846c62ecc54d589ad1430a2b1a145e8ec067507fae181bd7e6a4eb54"
+    },
+    {
+      "file": "african/eyebrows-left-up.target.gz",
+      "sha256": "e0be77b6846c62ecc54d589ad1430a2b1a145e8ec067507fae181bd7e6a4eb54"
+    },
+    {
+      "file": "caucasian/eyebrows-left-up.target.gz",
+      "sha256": "e0be77b6846c62ecc54d589ad1430a2b1a145e8ec067507fae181bd7e6a4eb54"
+    },
+    {
+      "file": "asian/eyebrows-right-up.target.gz",
+      "sha256": "66060c97949f4fb414fb1b731379f9ca5bcc000e4184ee1f7d527d94b70b14e8"
+    },
+    {
+      "file": "african/eyebrows-right-up.target.gz",
+      "sha256": "66060c97949f4fb414fb1b731379f9ca5bcc000e4184ee1f7d527d94b70b14e8"
+    },
+    {
+      "file": "caucasian/eyebrows-right-up.target.gz",
+      "sha256": "66060c97949f4fb414fb1b731379f9ca5bcc000e4184ee1f7d527d94b70b14e8"
+    },
+    {
+      "file": "asian/eyebrows-left-inner-up.target.gz",
+      "sha256": "bcbc99d31303df7855734d74dde0c1625e3a301dcdd9392d6b407616fd7679a8"
+    },
+    {
+      "file": "african/eyebrows-left-inner-up.target.gz",
+      "sha256": "bcbc99d31303df7855734d74dde0c1625e3a301dcdd9392d6b407616fd7679a8"
+    },
+    {
+      "file": "caucasian/eyebrows-left-inner-up.target.gz",
+      "sha256": "bcbc99d31303df7855734d74dde0c1625e3a301dcdd9392d6b407616fd7679a8"
+    },
+    {
+      "file": "asian/eyebrows-right-inner-up.target.gz",
+      "sha256": "b5da946cba48308969c3f63a5d590e1ad5c0c47975b92f485b63526d42c2df92"
+    },
+    {
+      "file": "african/eyebrows-right-inner-up.target.gz",
+      "sha256": "b5da946cba48308969c3f63a5d590e1ad5c0c47975b92f485b63526d42c2df92"
+    },
+    {
+      "file": "caucasian/eyebrows-right-inner-up.target.gz",
+      "sha256": "b5da946cba48308969c3f63a5d590e1ad5c0c47975b92f485b63526d42c2df92"
+    },
+    {
+      "file": "asian/mouth-corner-puller.target.gz",
+      "sha256": "d881bb8feda2637bdaef2c7d7c6bed12f0be5914949e5a2cb9b06a583af412c0"
+    },
+    {
+      "file": "african/mouth-corner-puller.target.gz",
+      "sha256": "5560c685cd55ae6a00830e539ac54135cb4dcfec6a28be90510c931dcfdca478"
+    },
+    {
+      "file": "caucasian/mouth-corner-puller.target.gz",
+      "sha256": "d881bb8feda2637bdaef2c7d7c6bed12f0be5914949e5a2cb9b06a583af412c0"
+    }
+  ]
+}

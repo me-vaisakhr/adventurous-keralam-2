@@ -1,0 +1,23 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS driver BLUE left_foot reaches the .585 m peg before RED right_foot
+PASS driver stands upright with level gaze into the cabin on the peg before entering
+PASS driver keeps both feet outside until the upright peg-supported stage finishes
+PASS driver brings BLUE left_foot into the cabin FIRST while lowering onto the seat
+PASS driver brings RED right_foot inside LAST only after seat support
+PASS driver keeps RED right_foot planted on its peg through BLUE entry and seat descent
+PASS driver hip and foot paths stay continuous
+PASS driver finishes facing forward on the actual Layout seat and foot targets
+PASS driver reverses exit: RED out, rise, BLUE out, stand on peg, then BLUE steps down
+BOARDING_ORDER { "seat": "driver", "blue_peg": 0.213, "red_peg": 0.297, "upright_begin": 0.372, "upright_end": 0.468, "BLUE_inside_FIRST": 0.591, "blue_entry_hip_descent": -0.00172352790833, "pelvis_supported": 0.735, "RED_inside_LAST": 0.861, "red_peg_drift": 0.00476729823276, "maximum_foot_step": 0.00930754560977, "maximum_hip_step": 0.00571893015876, "reverse_exit": [0.14, 0.266, 0.41, 0.532, 0.9] }
+PASS passenger BLUE right_foot reaches the .585 m peg before RED left_foot
+PASS passenger stands upright with level gaze into the cabin on the peg before entering
+PASS passenger keeps both feet outside until the upright peg-supported stage finishes
+PASS passenger brings BLUE right_foot into the cabin FIRST while lowering onto the seat
+PASS passenger brings RED left_foot inside LAST only after seat support
+PASS passenger keeps RED left_foot planted on its peg through BLUE entry and seat descent
+PASS passenger hip and foot paths stay continuous
+PASS passenger finishes facing forward on the actual Layout seat and foot targets
+PASS passenger reverses exit: RED out, rise, BLUE out, stand on peg, then BLUE steps down
+BOARDING_ORDER { "seat": "passenger", "blue_peg": 0.213, "red_peg": 0.297, "upright_begin": 0.372, "upright_end": 0.468, "BLUE_inside_FIRST": 0.591, "blue_entry_hip_descent": -0.00172352790833, "pelvis_supported": 0.735, "RED_inside_LAST": 0.861, "red_peg_drift": 0.00476729823276, "maximum_foot_step": 0.00930754560977, "maximum_hip_step": 0.00571453990415, "reverse_exit": [0.14, 0.266, 0.41, 0.532, 0.9] }
+BOARDING_ORDER_FAILURES []

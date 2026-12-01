@@ -1,0 +1,7 @@
+Smooth motion routing design
+- One shared rig for normal actions and the supported seated holds; interpolate bone poses, never body opacity.
+- Finish/reverse seated entry motion before moving to standing, then enter the requested action.
+- Preserve current world pelvis position when adopting a new clip; avoid root teleportation.
+- Sample source and destination cloth with one eased clock; resample profiles to common sheet coordinates only at transition boundaries.
+- Interrupted selections start from the currently displayed pose, not an earlier clip pose.
+- Existing static review remains available unchanged until transition body/cloth continuity is verified.

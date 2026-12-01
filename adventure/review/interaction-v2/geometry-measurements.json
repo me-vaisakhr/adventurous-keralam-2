@@ -1,0 +1,1327 @@
+{
+  "format_version": 1,
+  "purpose": "Read-only native Godot GLB/rig measurements for interaction-v2; no production or source asset modifications performed by geometry probe.",
+  "units": "metres; radians",
+  "coordinate_space": "Jeep body-local. +X right/driver, +Y up, -Z forward. Fixed person model forward +Z. Person yaw PI faces vehicle forward; rear-left +PI/2 faces +X; rear-right -PI/2 faces -X.",
+  "runtime": "Godot 4.7.2.stable.official.ed1daf0bf; headless; original assets/monsoon-jeep.glb and original adventure/person_visual.gd at probe time.",
+  "constraints": {
+    "actor_nominal_height_m": 1.74,
+    "actor_scale": [
+      1,
+      1,
+      1
+    ],
+    "resized_vehicle_or_actor": false,
+    "motion": "Chair phase .52 after request_motion(Chair,.01); tick(1.0) settles transition. Upright torso means original person.driver_upper global orientations with Quaternion(RIGHT,.035). Rear fit retains recorded Chair upper body.",
+    "skin_method": "CPU linear blend skinning: rig.global_transform * bone_global_pose * skin_bind_pose * source StudyBody vertex, blended with original skin weights. Geometry meshes transformed to body-local coordinates.",
+    "measurement_limits": [
+      "Skin clearances use actual StudyBody vertices, grouped by strongest bone weight; they are vertex minima rather than exhaustive triangle-to-triangle minima.",
+      "Hair, shirt and shader-driven mundu collision are not included in body skin clearance results; native visual review must check them.",
+      "Rear head-to-roof clearance was checked against actual canvas triangle underside at the 25 highest body-head vertices.",
+      "Ignition arm capsule radii upper .048, lower .035, hand .022m; torus clearance samples each bone segment at 31 locations and spokes use exact segment-to-segment distance.",
+      "Driver gear knob margin uses actual estimated knob center (.04,1.055,-.0197) and radius .035m, rather than full gear lever triangles.",
+      "Fits describe settled poses. Boarding, service and ignition approach trajectories still require continuous native validation."
+    ]
+  },
+  "geometry": {
+    "front_cushion_driver": {
+      "center": [
+        0.370000004768372,
+        0.865000009536743,
+        0.180300012230873
+      ],
+      "max": [
+        0.592499971389771,
+        0.915000021457672,
+        0.402800023555756
+      ],
+      "min": [
+        0.14750000834465,
+        0.814999997615814,
+        -0.0421999990940094
+      ],
+      "size": [
+        0.44499996304512,
+        0.100000023841858,
+        0.445000022649765
+      ],
+      "verts": 247
+    },
+    "front_cushion_passenger": {
+      "center": [
+        -0.370000004768372,
+        0.865000009536743,
+        0.180300012230873
+      ],
+      "max": [
+        -0.14750000834465,
+        0.915000021457672,
+        0.402800023555756
+      ],
+      "min": [
+        -0.592499971389771,
+        0.814999997615814,
+        -0.0421999990940094
+      ],
+      "size": [
+        0.44499996304512,
+        0.100000023841858,
+        0.445000022649765
+      ],
+      "verts": 247
+    },
+    "front_back_driver": {
+      "center": [
+        0.370000004768372,
+        1.14115452766418,
+        0.415299832820892
+      ],
+      "max": [
+        0.592499971389771,
+        1.37775731086731,
+        0.478951752185822
+      ],
+      "min": [
+        0.14750000834465,
+        0.90455174446106,
+        0.351647943258286
+      ],
+      "size": [
+        0.44499996304512,
+        0.47320556640625,
+        0.127303808927536
+      ],
+      "verts": 345
+    },
+    "front_back_passenger": {
+      "center": [
+        -0.370000004768372,
+        1.14115452766418,
+        0.415299832820892
+      ],
+      "max": [
+        -0.14750000834465,
+        1.37775731086731,
+        0.478951752185822
+      ],
+      "min": [
+        -0.592499971389771,
+        0.90455174446106,
+        0.351647943258286
+      ],
+      "size": [
+        0.44499996304512,
+        0.47320556640625,
+        0.127303808927536
+      ],
+      "verts": 346
+    },
+    "rear_bench_left": {
+      "center": [
+        -0.540000021457672,
+        1.0,
+        1.08335947990417
+      ],
+      "max": [
+        -0.390000015497208,
+        1.05999994277954,
+        1.59470009803772
+      ],
+      "min": [
+        -0.690000057220459,
+        0.939999997615814,
+        0.572018682956696
+      ],
+      "size": [
+        0.300000041723251,
+        0.119999945163727,
+        1.02268147468567
+      ],
+      "verts": 334
+    },
+    "rear_bench_right": {
+      "center": [
+        0.540000021457672,
+        1.0,
+        1.08335947990417
+      ],
+      "max": [
+        0.690000057220459,
+        1.05999994277954,
+        1.59470009803772
+      ],
+      "min": [
+        0.390000015497208,
+        0.939999997615814,
+        0.572018682956696
+      ],
+      "size": [
+        0.300000041723251,
+        0.119999945163727,
+        1.02268147468567
+      ],
+      "verts": 334
+    },
+    "tub_floor": {
+      "center": [
+        0.0,
+        0.620000004768372,
+        0.610000014305115
+      ],
+      "max": [
+        0.430000007152557,
+        0.637499988079071,
+        1.71969997882843
+      ],
+      "min": [
+        -0.430000007152557,
+        0.602500021457672,
+        -0.499699950218201
+      ],
+      "size": [
+        0.860000014305115,
+        0.0349999666213989,
+        2.21939992904663
+      ],
+      "verts": 216
+    },
+    "entry_sill_right": {
+      "center": [
+        0.708999991416931,
+        0.625,
+        0.0242302119731903
+      ],
+      "max": [
+        0.723999977111816,
+        0.699999988079071,
+        0.398160427808762
+      ],
+      "min": [
+        0.694000005722046,
+        0.550000011920929,
+        -0.349700003862381
+      ],
+      "size": [
+        0.0299999713897705,
+        0.149999976158142,
+        0.747860431671143
+      ],
+      "verts": 216
+    },
+    "right_step_batched_component": {
+      "node": "body__Oiled_chassis_steel",
+      "min": [
+        0.63,
+        0.4675,
+        -0.3547
+      ],
+      "max": [
+        0.91,
+        0.5125,
+        0.3753
+      ]
+    },
+    "left_step_batched_component": {
+      "node": "body__Oiled_chassis_steel",
+      "min": [
+        -0.91,
+        0.4675,
+        -0.3547
+      ],
+      "max": [
+        -0.63,
+        0.5125,
+        0.3753
+      ]
+    },
+    "wheel_rest": {
+      "origin": [
+        0.370000004768372,
+        1.23500001430511,
+        -0.0797000005841255
+      ],
+      "x": [
+        1.0,
+        0.0,
+        0.0
+      ],
+      "y": [
+        0.0,
+        0.629583418369293,
+        0.776932895183563
+      ],
+      "z": [
+        0.0,
+        -0.776932895183563,
+        0.629583418369293
+      ]
+    },
+    "wheel_major_radius": 0.2039,
+    "wheel_tube_radius": 0.012,
+    "pedal_clutch": {
+      "bounds": {
+        "center": [
+          0.189999997615814,
+          0.739000082015991,
+          -0.239700138568878
+        ],
+        "max": [
+          0.229000002145767,
+          0.77647477388382,
+          -0.223348319530487
+        ],
+        "min": [
+          0.150999993085861,
+          0.701525330543518,
+          -0.256051957607269
+        ],
+        "size": [
+          0.078000009059906,
+          0.0749494433403015,
+          0.0327036380767822
+        ],
+        "verts": 384
+      },
+      "materials": [
+        "Rubber"
+      ],
+      "transform": {
+        "origin": [
+          0.189999997615814,
+          0.739000022411346,
+          -0.239700004458427
+        ],
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y": [
+          0.0,
+          0.97029572725296,
+          0.241921946406364
+        ],
+        "z": [
+          0.0,
+          -0.241921946406364,
+          0.97029572725296
+        ]
+      }
+    },
+    "pedal_brake": {
+      "bounds": {
+        "center": [
+          0.349999994039536,
+          0.739000082015991,
+          -0.239700138568878
+        ],
+        "max": [
+          0.388999998569489,
+          0.77647477388382,
+          -0.223348319530487
+        ],
+        "min": [
+          0.310999989509583,
+          0.701525330543518,
+          -0.256051957607269
+        ],
+        "size": [
+          0.078000009059906,
+          0.0749494433403015,
+          0.0327036380767822
+        ],
+        "verts": 384
+      },
+      "materials": [
+        "Rubber"
+      ],
+      "transform": {
+        "origin": [
+          0.349999994039536,
+          0.739000022411346,
+          -0.239700004458427
+        ],
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y": [
+          0.0,
+          0.97029572725296,
+          0.241921946406364
+        ],
+        "z": [
+          0.0,
+          -0.241921946406364,
+          0.97029572725296
+        ]
+      }
+    },
+    "pedal_accelerator": {
+      "bounds": {
+        "center": [
+          0.5,
+          0.739000082015991,
+          -0.239700213074684
+        ],
+        "max": [
+          0.518999993801117,
+          0.795880675315857,
+          -0.218509882688522
+        ],
+        "min": [
+          0.481000006198883,
+          0.682119429111481,
+          -0.260890543460846
+        ],
+        "size": [
+          0.0379999876022339,
+          0.113761246204376,
+          0.0423806607723236
+        ],
+        "verts": 384
+      },
+      "materials": [
+        "Rubber"
+      ],
+      "transform": {
+        "origin": [
+          0.5,
+          0.739000022411346,
+          -0.239700004458427
+        ],
+        "x": [
+          1.0,
+          0.0,
+          0.0
+        ],
+        "y": [
+          0.0,
+          0.97029572725296,
+          0.241921946406364
+        ],
+        "z": [
+          0.0,
+          -0.241921946406364,
+          0.97029572725296
+        ]
+      }
+    },
+    "canvas_roof": {
+      "center": [
+        -2.98023223876953e-07,
+        1.85762023925781,
+        0.77267998456955
+      ],
+      "max": [
+        0.759966015815735,
+        1.90150666236877,
+        1.77976512908936
+      ],
+      "min": [
+        -0.759966611862183,
+        1.81373393535614,
+        -0.23440508544445
+      ],
+      "size": [
+        1.51993262767792,
+        0.0877727270126343,
+        2.01417016983032
+      ],
+      "verts": 4802
+    },
+    "leg_and_arm_lengths": {
+      "femur": 0.4002417,
+      "calf": 0.413484,
+      "upperarm": 0.2418557,
+      "forearm": 0.2491264,
+      "wrist_to_middle02_curled": 0.1230359
+    }
+  },
+  "verified_driver_fit": {
+    "root_yaw": 3.141592653589793,
+    "pelvis": [
+      0.37,
+      0.985,
+      0.27
+    ],
+    "foot_basis": "Quaternion(RIGHT,-.65) * rig.get_bone_global_rest(foot_index).basis, in rig-global bone space. Person root yaw transforms to body space.",
+    "ankle_left": [
+      0.19,
+      0.71801478,
+      -0.03856057
+    ],
+    "ankle_right": [
+      0.5,
+      0.71801484,
+      -0.03086806
+    ],
+    "knee_pole_left_from_hip": [
+      -0.36,
+      0.18,
+      -0.5
+    ],
+    "knee_pole_right_from_hip": [
+      0.36,
+      0.18,
+      -0.5
+    ],
+    "actual_rubber_contact_left": [
+      0.21751386,
+      0.77012473,
+      -0.21751113
+    ],
+    "actual_rubber_contact_right": [
+      0.49932277,
+      0.78438884,
+      -0.2139547
+    ],
+    "metrics": {
+      "angle": -0.65,
+      "back_margin": 0.00626387447118759,
+      "ball_l": [
+        0.18603353202343,
+        0.742145895957947,
+        -0.169705092906952
+      ],
+      "ball_r": [
+        0.503966450691223,
+        0.742146015167236,
+        -0.16201263666153
+      ],
+      "errors": {
+        "l": 8.56006536764653e-08,
+        "r": 1.49011611938477e-08
+      },
+      "foot_low": 0.640499889850616,
+      "gear_margin": 0.012039657831192,
+      "hip": [
+        0.370000004768372,
+        0.985000014305115,
+        0.270000010728836
+      ],
+      "knee_l": [
+        0.0944160521030426,
+        1.12008166313171,
+        -0.0517864525318146
+      ],
+      "knee_r": [
+        0.645336091518402,
+        1.10403108596802,
+        -0.0598156750202179
+      ],
+      "outward": 0.36,
+      "pelvis_low": 0.916598320007324,
+      "thigh_l": 0.0139443465620279,
+      "thigh_max_x": 0.685255408287048,
+      "thigh_min_x": 0.0540530271828175,
+      "thigh_r": 0.0139133838117123,
+      "transfer_margin": 0.140778493285179
+    },
+    "notes": [
+      "Foot calibration places actual sole vertices 3mm above floor and forefoot vertices on upper active pedal rubber face.",
+      "Outward pole .42 produces gear-knob intersection; .36 is the tested compromise."
+    ]
+  },
+  "verified_passenger_fit": {
+    "hip": [
+      -0.370000004768372,
+      0.987999975681305,
+      0.270000010728836
+    ],
+    "points": {
+      "ball_l": [
+        -0.483966439962387,
+        0.648557662963867,
+        -0.25900599360466
+      ],
+      "ball_r": [
+        -0.256033629179001,
+        0.648557722568512,
+        -0.25900599360466
+      ],
+      "calf_l": [
+        -0.386438637971878,
+        1.10810041427612,
+        -0.0879819914698601
+      ],
+      "calf_r": [
+        -0.353614091873169,
+        1.10824978351593,
+        -0.0892384648323059
+      ],
+      "foot_l": [
+        -0.479999989271164,
+        0.708714127540588,
+        -0.140000075101852
+      ],
+      "foot_r": [
+        -0.260000020265579,
+        0.708714187145233,
+        -0.140000030398369
+      ],
+      "head": [
+        -0.35896223783493,
+        1.62749457359314,
+        0.230778932571411
+      ],
+      "pelvis": [
+        -0.370000004768372,
+        0.98799991607666,
+        0.270000010728836
+      ],
+      "spine_03": [
+        -0.370061129331589,
+        1.20070791244507,
+        0.288859635591507
+      ],
+      "thigh_l": [
+        -0.474824666976929,
+        0.980466544628143,
+        0.280923038721085
+      ],
+      "thigh_r": [
+        -0.265006214380264,
+        0.981506168842316,
+        0.279920190572739
+      ]
+    },
+    "upright": true,
+    "skin_bounds_by_major_bone": {
+      "pelvis": {
+        "min": [
+          -0.520281791687012,
+          0.916039526462555,
+          0.154840871691704
+        ],
+        "max": [
+          -0.219418376684189,
+          1.07345640659332,
+          0.35783588886261
+        ]
+      },
+      "head": {
+        "min": [
+          -0.439412146806717,
+          1.53884303569794,
+          0.117737323045731
+        ],
+        "max": [
+          -0.271719366312027,
+          1.77593994140625,
+          0.326510280370712
+        ]
+      },
+      "foot_l": {
+        "min": [
+          -0.532682538032532,
+          0.64049768447876,
+          -0.283470153808594
+        ],
+        "max": [
+          -0.440095543861389,
+          0.732997059822083,
+          -0.0814824402332306
+        ]
+      },
+      "foot_r": {
+        "min": [
+          -0.299893140792847,
+          0.64049768447876,
+          -0.283470153808594
+        ],
+        "max": [
+          -0.207317411899567,
+          0.731620192527771,
+          -0.0814817398786545
+        ]
+      }
+    },
+    "root_yaw": 3.141592653589793,
+    "foot_basis_angle_x": 0.0,
+    "ankle_left": [
+      -0.48,
+      0.7087141,
+      -0.14
+    ],
+    "ankle_right": [
+      -0.26,
+      0.7087142,
+      -0.14
+    ],
+    "canvas_clearance_head_m": 0.1159,
+    "notes": [
+      "Straight passenger legs require pelvis .988Y; .985Y with this leg solution gives about2mm cushion penetration.",
+      "Use a knee pole aligned with each leg side for a natural noncrossed appearance; reported measured points used hip+(0,.1,-.5)."
+    ]
+  },
+  "verified_rear_left_fit": {
+    "hip": [
+      -0.540000021457672,
+      1.1360000371933,
+      1.10000002384186
+    ],
+    "points": {
+      "ball_l": [
+        0.0440059304237366,
+        0.648560106754303,
+        0.986033618450165
+      ],
+      "ball_r": [
+        0.0440060198307037,
+        0.648559868335724,
+        1.2139664888382
+      ],
+      "calf_l": [
+        -0.155804082751274,
+        1.10883557796478,
+        1.055912733078
+      ],
+      "calf_r": [
+        -0.154882237315178,
+        1.1090087890625,
+        1.14401638507843
+      ],
+      "foot_l": [
+        -0.0749999955296516,
+        0.708716571331024,
+        0.990000009536743
+      ],
+      "foot_r": [
+        -0.0749999061226845,
+        0.70871639251709,
+        1.21000003814697
+      ],
+      "head": [
+        -0.365698724985123,
+        1.71844387054443,
+        1.0945930480957
+      ],
+      "pelvis": [
+        -0.540000021457672,
+        1.1360000371933,
+        1.10000002384186
+      ],
+      "spine_03": [
+        -0.577761650085449,
+        1.34580409526825,
+        1.09922003746033
+      ],
+      "thigh_l": [
+        -0.550923049449921,
+        1.12846672534943,
+        0.995175361633301
+      ],
+      "thigh_r": [
+        -0.549920201301575,
+        1.12950623035431,
+        1.20499384403229
+      ]
+    },
+    "upright": false,
+    "skin_bounds_by_major_bone": {
+      "pelvis": {
+        "min": [
+          -0.625293552875519,
+          1.06057286262512,
+          0.950198709964752
+        ],
+        "max": [
+          -0.417350649833679,
+          1.23064792156219,
+          1.24968588352203
+        ]
+      },
+      "head": {
+        "min": [
+          -0.447906106710434,
+          1.6186728477478,
+          1.00559341907501
+        ],
+        "max": [
+          -0.247158825397491,
+          1.86719226837158,
+          1.17443561553955
+        ]
+      },
+      "foot_l": {
+        "min": [
+          -0.133465230464935,
+          0.640500128269196,
+          0.937317490577698
+        ],
+        "max": [
+          0.0684733539819717,
+          0.734901189804077,
+          1.0298820734024
+        ]
+      },
+      "foot_r": {
+        "min": [
+          -0.133468806743622,
+          0.640499949455261,
+          1.17008447647095
+        ],
+        "max": [
+          0.0684734582901001,
+          0.733133316040039,
+          1.26268267631531
+        ]
+      }
+    },
+    "root_yaw": 1.5707963267948966,
+    "foot_basis_angle_x": 0.0,
+    "ankle_left": [
+      -0.075,
+      0.7087166,
+      0.99
+    ],
+    "ankle_right": [
+      -0.075,
+      0.7087164,
+      1.21
+    ],
+    "knee_pole_from_hip": [
+      0.5,
+      0.1,
+      0
+    ],
+    "canvas_clearance_head_m": 0.02379268
+  },
+  "verified_rear_right_fit": {
+    "hip": [
+      0.540000021457672,
+      1.1360000371933,
+      1.10000002384186
+    ],
+    "points": {
+      "ball_l": [
+        -0.0440059378743172,
+        0.648560106754303,
+        1.2139664888382
+      ],
+      "ball_r": [
+        -0.0440059825778008,
+        0.648559927940369,
+        0.986033499240875
+      ],
+      "calf_l": [
+        0.155804082751274,
+        1.10883557796478,
+        1.14408731460571
+      ],
+      "calf_r": [
+        0.154882237315178,
+        1.1090087890625,
+        1.05598366260529
+      ],
+      "foot_l": [
+        0.074999988079071,
+        0.708716571331024,
+        1.21000003814697
+      ],
+      "foot_r": [
+        0.0749999508261681,
+        0.70871639251709,
+        0.989999949932098
+      ],
+      "head": [
+        0.365698724985123,
+        1.71844387054443,
+        1.10540699958801
+      ],
+      "pelvis": [
+        0.540000021457672,
+        1.1360000371933,
+        1.10000002384186
+      ],
+      "spine_03": [
+        0.577761650085449,
+        1.34580409526825,
+        1.10078001022339
+      ],
+      "thigh_l": [
+        0.550923049449921,
+        1.12846672534943,
+        1.20482468605042
+      ],
+      "thigh_r": [
+        0.549920201301575,
+        1.12950623035431,
+        0.995006263256073
+      ]
+    },
+    "upright": false,
+    "skin_bounds_by_major_bone": {
+      "pelvis": {
+        "min": [
+          0.417350649833679,
+          1.06057286262512,
+          0.950280666351318
+        ],
+        "max": [
+          0.625293552875519,
+          1.23064792156219,
+          1.24976766109467
+        ]
+      },
+      "head": {
+        "min": [
+          0.247158825397491,
+          1.6186728477478,
+          1.02556443214417
+        ],
+        "max": [
+          0.447906106710434,
+          1.86719226837158,
+          1.1944066286087
+        ]
+      },
+      "foot_l": {
+        "min": [
+          -0.0684733539819717,
+          0.640500128269196,
+          1.17008447647095
+        ],
+        "max": [
+          0.133465230464935,
+          0.734901189804077,
+          1.26268267631531
+        ]
+      },
+      "foot_r": {
+        "min": [
+          -0.0684734135866165,
+          0.640500009059906,
+          0.937317371368408
+        ],
+        "max": [
+          0.133468836545944,
+          0.733133316040039,
+          1.02988195419312
+        ]
+      }
+    },
+    "root_yaw": -1.5707963267948966,
+    "foot_basis_angle_x": 0.0,
+    "ankle_left": [
+      0.075,
+      0.7087166,
+      1.21
+    ],
+    "ankle_right": [
+      0.075,
+      0.7087164,
+      0.99
+    ],
+    "knee_pole_from_hip": [
+      -0.5,
+      0.1,
+      0
+    ],
+    "canvas_clearance_head_m": 0.02343675
+  },
+  "rear_upright_failure": {
+    "head_skin_max_y": 1.92393994,
+    "canvas_penetration_m": 0.04221,
+    "reason": "Applying upright driver_upper to rear seating raises the actual head through the canopy; retain Chair lean."
+  },
+  "verified_ignition_fit": {
+    "contact_node": "key_bow",
+    "contact_position": [
+      0.27,
+      1.13,
+      -0.2057
+    ],
+    "side": "l",
+    "pelvis": [
+      0.37,
+      0.985,
+      0.27
+    ],
+    "spine_01_extra_forward_radians": 0.45,
+    "spine_transform": "Premultiply current rig-global spine_01 basis by Basis(Vector3.RIGHT,.45); let descendants inherit.",
+    "finger_direction_body": [
+      0,
+      0.7,
+      -0.7
+    ],
+    "palm_normal_body": [
+      -1,
+      0,
+      0
+    ],
+    "curl": 0.35,
+    "pole_from_shoulder_body": [
+      -0.45,
+      -0.55,
+      -0.15
+    ],
+    "metrics": {
+      "capsule_spoke": 0.0858570165634155,
+      "capsule_torus": 0.0121214448213577,
+      "dir": [
+        0.0,
+        0.699999988079071,
+        -0.699999988079071
+      ],
+      "elbow": [
+        0.0819076299667358,
+        1.17773199081421,
+        0.0215505957603455
+      ],
+      "error": 1.51962623817781e-07,
+      "finger": [
+        0.270000040531158,
+        1.13000011444092,
+        -0.205699920654297
+      ],
+      "lean": 0.45,
+      "normal": [
+        -1.0,
+        0.0,
+        0.0
+      ],
+      "plane_radial": 0.241422888040543,
+      "pole_x": -0.45,
+      "shoulder": [
+        0.205782800912857,
+        1.37424230575562,
+        0.0888764411211014
+      ],
+      "side": "l",
+      "skin_torus": 0.0132779331058264,
+      "torso_torus": 0.0467383173406124,
+      "wrist": [
+        0.2409957498312,
+        1.04336261749268,
+        -0.115196526050568
+      ]
+    },
+    "notes": [
+      "This left-arm route crosses the wheel plane beyond the entire rim rather than through a spoke opening.",
+      "Fingers UP on the right alone did not produce a route outside the disk; right UP became reachable only with .6rad torso lean and still crossed near the hub."
+    ]
+  },
+  "service_anchors": {
+    "bonnet": {
+      "pivot": [
+        0,
+        1.25,
+        -0.4997
+      ],
+      "lower_right_hem_grip": [
+        0.57879996,
+        0.935,
+        -1.04550004
+      ],
+      "lower_right_hem_grip_local": [
+        0.57879996,
+        -0.315,
+        -0.54580003
+      ],
+      "lower_right_hem_grip_open": [
+        0.57879996,
+        1.5935382257665773,
+        -1.0280031050045177
+      ],
+      "front_rolled_lip": [
+        0.31729999,
+        1.24730003,
+        -1.65969992
+      ],
+      "front_rolled_lip_local": [
+        0.31729999,
+        -0.00269997,
+        -1.15999991
+      ],
+      "front_rolled_lip_open": [
+        0.31729999,
+        2.282575761700519,
+        -1.0282777030691657
+      ],
+      "max_angle": 1.1,
+      "note": "Front lip exceeds standing reach when fully raised; release before max angle or use lower side hem."
+    },
+    "door_right": {
+      "pivot": [
+        0.75,
+        0.64000005,
+        -0.29969999
+      ],
+      "grip": [
+        0.77,
+        1.16,
+        0.326114
+      ],
+      "grip_local": [
+        0.02,
+        0.52,
+        0.625814
+      ],
+      "open_grip": [
+        1.350194300177864,
+        1.16,
+        -0.12134653796957148
+      ],
+      "open_bounds_min": [
+        0.74313213,
+        0.61150002,
+        -0.30680894
+      ],
+      "open_bounds_max": [
+        1.49985064,
+        1.8355,
+        -0.0548958
+      ],
+      "max_angle": 1.25
+    },
+    "door_left": {
+      "pivot": [
+        -0.75,
+        0.64000005,
+        -0.29969999
+      ],
+      "grip": [
+        -0.77,
+        1.16,
+        0.326114
+      ],
+      "grip_local": [
+        -0.02,
+        0.52,
+        0.625814
+      ],
+      "open_grip": [
+        -1.350194300177864,
+        1.16,
+        -0.12134653796957148
+      ],
+      "max_angle": -1.25
+    },
+    "tailgate": {
+      "pivot": [
+        -0.535,
+        0.76,
+        1.7297
+      ],
+      "latch": [
+        0.475,
+        1.06,
+        1.7697
+      ],
+      "latch_local": [
+        1.01,
+        0.3,
+        0.04
+      ],
+      "open_latch": [
+        -0.7047994734983967,
+        1.06,
+        2.726127804696461
+      ],
+      "max_angle": -1.7,
+      "note": "Side-hinged gate. Following the latch to fully open requires a walking arc."
+    },
+    "rear_curtain": {
+      "moving_mesh": "tailored_rear_canvas",
+      "moving_bounds": {
+        "center": [
+          0.0,
+          1.44748282432556,
+          1.7813036441803
+        ],
+        "max": [
+          0.564999997615814,
+          1.75499999523163,
+          1.78569614887238
+        ],
+        "min": [
+          -0.564999997615814,
+          1.13996553421021,
+          1.77691113948822
+        ],
+        "size": [
+          1.12999999523163,
+          0.615034461021423,
+          0.00878500938415527
+        ],
+        "verts": 7844
+      },
+      "fixed_surround": "fixed_tailored_rear_canvas",
+      "fixed_surround_bounds": {
+        "center": [
+          6.61611557006836e-06,
+          1.52141404151917,
+          1.78118574619293
+        ],
+        "max": [
+          0.745151460170746,
+          1.90286529064178,
+          1.78566265106201
+        ],
+        "min": [
+          -0.745138227939606,
+          1.13996291160583,
+          1.77670884132385
+        ],
+        "size": [
+          1.49028968811035,
+          0.76290237903595,
+          0.00895380973815918
+        ],
+        "verts": 9028
+      },
+      "suggested_bottom_exterior_grip": [
+        0.35,
+        1.145,
+        1.786
+      ],
+      "roll_center": [
+        0,
+        1.80505,
+        1.7897
+      ],
+      "strap_centers": [
+        [
+          -0.387,
+          1.80505,
+          1.7897
+        ],
+        [
+          0.387,
+          1.80505,
+          1.7897
+        ]
+      ],
+      "strap_exterior_z": 1.8417,
+      "note": "Only central flap rolls; preserve corner/header surround."
+    },
+    "side_curtains": {
+      "lower_snaps_x": [
+        -0.767,
+        0.767
+      ],
+      "lower_snaps_y": 1.16,
+      "lower_snap_z_range": [
+        0.63374,
+        1.7197
+      ],
+      "strap_centers_right": [
+        [
+          0.755,
+          1.80505,
+          0.82771
+        ],
+        [
+          0.755,
+          1.80505,
+          1.57041
+        ]
+      ],
+      "strap_centers_left": [
+        [
+          -0.755,
+          1.80505,
+          0.82771
+        ],
+        [
+          -0.755,
+          1.80505,
+          1.57041
+        ]
+      ],
+      "strap_exterior_x": [
+        -0.807,
+        0.807
+      ]
+    },
+    "fuel_cap": {
+      "pivot": [
+        -0.782,
+        0.98,
+        1.5297
+      ],
+      "exterior_metal_grip": [
+        -0.798,
+        0.98,
+        1.5297
+      ],
+      "open_grip": [
+        -0.843,
+        0.95,
+        1.5297
+      ],
+      "open_translation": [
+        -0.045,
+        -0.03,
+        0
+      ]
+    },
+    "front_entry_support": {
+      "windscreen_back_post_suggested": [
+        0.69,
+        1.43,
+        -0.24
+      ],
+      "nearest_actual_post_vertex": [
+        0.6835,
+        1.4185,
+        -0.2355
+      ],
+      "nearest_vertex_distance": 0.0139553,
+      "note": "Windshield-attached support; follow screen transform if folded.",
+      "fixed_cowl_fallback": [
+        0.6916,
+        1.2806,
+        -0.3056
+      ]
+    }
+  },
+  "old_pose_failures": {
+    "pelvis": [
+      0.37,
+      0.957,
+      0.2803
+    ],
+    "pelvis_skin_bottom": 0.88625,
+    "cushion_penetration_m": 0.02875,
+    "right_thigh_torus_vertex_penetration_m": 0.00352,
+    "left_thigh_torus_vertex_clearance_m": 0.00128,
+    "key_right_hand_error_m": 0.0660574,
+    "key_forearm_wheel_plane_radial_m": 0.0624031,
+    "mount_step_target_y": 0.63,
+    "actual_step_top_y": 0.5125,
+    "old_ball_joint_y": 0.67907,
+    "pedal_center_y": 0.739,
+    "old_foot_toe_min_z": -0.30958,
+    "actual_pedal_driver_face_z_approx": -0.223
+  },
+  "raw_probe_paths": [
+    "/tmp/geometry_probe_occupancy.gd",
+    "/tmp/geometry_probe_occupancy.json",
+    "/tmp/geometry_probe_mesh.gd",
+    "/tmp/geometry_probe_mesh.json",
+    "/tmp/geometry_probe_sweep.gd",
+    "/tmp/geometry_probe_sweep.json",
+    "/tmp/geometry_probe_sweep_fine.gd",
+    "/tmp/geometry_probe_sweep_fine.json",
+    "/tmp/geometry_probe_ignition.gd",
+    "/tmp/geometry_probe_ignition.json",
+    "/tmp/geometry_probe_seats.gd",
+    "/tmp/geometry_probe_seats.json",
+    "/tmp/geometry_probe_service.gd",
+    "/tmp/geometry_probe_service.json",
+    "/tmp/geometry_probe_analyze.py"
+  ],
+  "source_constraints": {
+    "vehicle": "assets/monsoon-jeep.glb",
+    "person": "humans/research/assets/transition-actor-face.glb",
+    "pose_implementation": "adventure/person_visual.gd",
+    "limb_solver": "adventure/limb_pose.gd",
+    "source_assets_edited": false,
+    "production_scripts_edited": false,
+    "gpu_native_runs": false
+  }
+}

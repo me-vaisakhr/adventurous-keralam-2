@@ -1,0 +1,1784 @@
+{
+  "capture": "Native rendered fixture of actual service and canvas motion.",
+  "directory": "/tmp/monsoon-canvas-v3-43463",
+  "frames": [
+    {
+      "at": 1.982336,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00000.jpg"
+    },
+    {
+      "at": 2.008465,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00001.jpg"
+    },
+    {
+      "at": 2.068941,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00002.jpg"
+    },
+    {
+      "at": 2.130882,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00003.jpg"
+    },
+    {
+      "at": 2.194445,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00004.jpg"
+    },
+    {
+      "at": 2.26627,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00005.jpg"
+    },
+    {
+      "at": 2.326446,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00006.jpg"
+    },
+    {
+      "at": 2.393995,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00007.jpg"
+    },
+    {
+      "at": 2.476169,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00008.jpg"
+    },
+    {
+      "at": 2.53925,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00009.jpg"
+    },
+    {
+      "at": 2.609733,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00010.jpg"
+    },
+    {
+      "at": 2.67522,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00011.jpg"
+    },
+    {
+      "at": 2.741985,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00012.jpg"
+    },
+    {
+      "at": 2.808514,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00013.jpg"
+    },
+    {
+      "at": 2.875436,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00014.jpg"
+    },
+    {
+      "at": 2.942159,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00015.jpg"
+    },
+    {
+      "at": 3.009115,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00016.jpg"
+    },
+    {
+      "at": 3.075254,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00017.jpg"
+    },
+    {
+      "at": 3.142372,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00018.jpg"
+    },
+    {
+      "at": 3.211771,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00019.jpg"
+    },
+    {
+      "at": 3.275394,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00020.jpg"
+    },
+    {
+      "at": 3.342689,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00021.jpg"
+    },
+    {
+      "at": 3.410618,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00022.jpg"
+    },
+    {
+      "at": 3.475342,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00023.jpg"
+    },
+    {
+      "at": 3.544064,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00024.jpg"
+    },
+    {
+      "at": 3.607915,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00025.jpg"
+    },
+    {
+      "at": 3.677121,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00026.jpg"
+    },
+    {
+      "at": 3.741652,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00027.jpg"
+    },
+    {
+      "at": 3.811356,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00028.jpg"
+    },
+    {
+      "at": 3.877266,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00029.jpg"
+    },
+    {
+      "at": 3.942758,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00030.jpg"
+    },
+    {
+      "at": 4.0079,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00031.jpg"
+    },
+    {
+      "at": 4.075656,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00032.jpg"
+    },
+    {
+      "at": 4.144467,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00033.jpg"
+    },
+    {
+      "at": 4.207622,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00034.jpg"
+    },
+    {
+      "at": 4.275658,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00035.jpg"
+    },
+    {
+      "at": 4.341575,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00036.jpg"
+    },
+    {
+      "at": 4.407686,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00037.jpg"
+    },
+    {
+      "at": 4.47593,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00038.jpg"
+    },
+    {
+      "at": 4.544663,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00039.jpg"
+    },
+    {
+      "at": 4.611095,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00040.jpg"
+    },
+    {
+      "at": 4.675004,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00041.jpg"
+    },
+    {
+      "at": 4.74257,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00042.jpg"
+    },
+    {
+      "at": 4.809238,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00043.jpg"
+    },
+    {
+      "at": 4.877728,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00044.jpg"
+    },
+    {
+      "at": 4.941978,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00045.jpg"
+    },
+    {
+      "at": 5.009195,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00046.jpg"
+    },
+    {
+      "at": 5.075805,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00047.jpg"
+    },
+    {
+      "at": 5.153523,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00048.jpg"
+    },
+    {
+      "at": 5.210605,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00049.jpg"
+    },
+    {
+      "at": 5.275382,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00050.jpg"
+    },
+    {
+      "at": 5.344627,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00051.jpg"
+    },
+    {
+      "at": 5.40837,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00052.jpg"
+    },
+    {
+      "at": 5.476865,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00053.jpg"
+    },
+    {
+      "at": 5.542591,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00054.jpg"
+    },
+    {
+      "at": 5.610373,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00055.jpg"
+    },
+    {
+      "at": 5.675654,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00056.jpg"
+    },
+    {
+      "at": 5.77921,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00057.jpg"
+    },
+    {
+      "at": 5.841044,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00058.jpg"
+    },
+    {
+      "at": 5.907608,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00059.jpg"
+    },
+    {
+      "at": 5.976272,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00060.jpg"
+    },
+    {
+      "at": 6.040815,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00061.jpg"
+    },
+    {
+      "at": 6.107756,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00062.jpg"
+    },
+    {
+      "at": 6.174021,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00063.jpg"
+    },
+    {
+      "at": 6.240563,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00064.jpg"
+    },
+    {
+      "at": 6.308194,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00065.jpg"
+    },
+    {
+      "at": 6.374148,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00066.jpg"
+    },
+    {
+      "at": 6.440764,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00067.jpg"
+    },
+    {
+      "at": 6.507558,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00068.jpg"
+    },
+    {
+      "at": 6.574084,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00069.jpg"
+    },
+    {
+      "at": 6.640484,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00070.jpg"
+    },
+    {
+      "at": 6.705663,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00071.jpg"
+    },
+    {
+      "at": 6.774004,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00072.jpg"
+    },
+    {
+      "at": 6.80515,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00073.jpg"
+    },
+    {
+      "at": 6.872564,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00074.jpg"
+    },
+    {
+      "at": 6.940862,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00075.jpg"
+    },
+    {
+      "at": 7.005205,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00076.jpg"
+    },
+    {
+      "at": 7.074161,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00077.jpg"
+    },
+    {
+      "at": 7.139388,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00078.jpg"
+    },
+    {
+      "at": 7.205111,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00079.jpg"
+    },
+    {
+      "at": 7.274068,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00080.jpg"
+    },
+    {
+      "at": 7.339397,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00081.jpg"
+    },
+    {
+      "at": 7.405334,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00082.jpg"
+    },
+    {
+      "at": 7.473286,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00083.jpg"
+    },
+    {
+      "at": 7.542891,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00084.jpg"
+    },
+    {
+      "at": 7.615759,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00085.jpg"
+    },
+    {
+      "at": 7.678296,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00086.jpg"
+    },
+    {
+      "at": 7.746466,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00087.jpg"
+    },
+    {
+      "at": 7.811721,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00088.jpg"
+    },
+    {
+      "at": 7.878418,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00089.jpg"
+    },
+    {
+      "at": 7.944781,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00090.jpg"
+    },
+    {
+      "at": 8.01184,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00091.jpg"
+    },
+    {
+      "at": 8.075498,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00092.jpg"
+    },
+    {
+      "at": 8.142507,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00093.jpg"
+    },
+    {
+      "at": 8.21312,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00094.jpg"
+    },
+    {
+      "at": 8.279699,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00095.jpg"
+    },
+    {
+      "at": 8.346434,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00096.jpg"
+    },
+    {
+      "at": 8.409834,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00097.jpg"
+    },
+    {
+      "at": 8.47699,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00098.jpg"
+    },
+    {
+      "at": 8.546619,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00099.jpg"
+    },
+    {
+      "at": 8.61361,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00100.jpg"
+    },
+    {
+      "at": 8.677042,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00101.jpg"
+    },
+    {
+      "at": 8.747079,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00102.jpg"
+    },
+    {
+      "at": 8.810232,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00103.jpg"
+    },
+    {
+      "at": 8.880116,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00104.jpg"
+    },
+    {
+      "at": 8.943358,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00105.jpg"
+    },
+    {
+      "at": 9.017139,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00106.jpg"
+    },
+    {
+      "at": 9.079382,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00107.jpg"
+    },
+    {
+      "at": 9.145991,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00108.jpg"
+    },
+    {
+      "at": 9.21312,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00109.jpg"
+    },
+    {
+      "at": 9.276314,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00110.jpg"
+    },
+    {
+      "at": 9.343828,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00111.jpg"
+    },
+    {
+      "at": 9.412875,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00112.jpg"
+    },
+    {
+      "at": 9.479549,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00113.jpg"
+    },
+    {
+      "at": 9.546334,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00114.jpg"
+    },
+    {
+      "at": 9.612623,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00115.jpg"
+    },
+    {
+      "at": 9.679538,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00116.jpg"
+    },
+    {
+      "at": 9.745988,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00117.jpg"
+    },
+    {
+      "at": 9.812832,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00118.jpg"
+    },
+    {
+      "at": 9.879534,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00119.jpg"
+    },
+    {
+      "at": 9.946053,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00120.jpg"
+    },
+    {
+      "at": 10.013028,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00121.jpg"
+    },
+    {
+      "at": 10.079479,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00122.jpg"
+    },
+    {
+      "at": 10.146139,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00123.jpg"
+    },
+    {
+      "at": 10.212209,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00124.jpg"
+    },
+    {
+      "at": 10.279063,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00125.jpg"
+    },
+    {
+      "at": 10.346141,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00126.jpg"
+    },
+    {
+      "at": 10.412158,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00127.jpg"
+    },
+    {
+      "at": 10.476182,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00128.jpg"
+    },
+    {
+      "at": 10.543506,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00129.jpg"
+    },
+    {
+      "at": 10.612487,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00130.jpg"
+    },
+    {
+      "at": 10.679025,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00131.jpg"
+    },
+    {
+      "at": 10.745424,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00132.jpg"
+    },
+    {
+      "at": 10.812293,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00133.jpg"
+    },
+    {
+      "at": 10.879094,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00134.jpg"
+    },
+    {
+      "at": 10.945793,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00135.jpg"
+    },
+    {
+      "at": 11.012647,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00136.jpg"
+    },
+    {
+      "at": 11.079124,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00137.jpg"
+    },
+    {
+      "at": 11.146045,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00138.jpg"
+    },
+    {
+      "at": 11.21229,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00139.jpg"
+    },
+    {
+      "at": 11.278871,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00140.jpg"
+    },
+    {
+      "at": 11.345729,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00141.jpg"
+    },
+    {
+      "at": 11.412442,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00142.jpg"
+    },
+    {
+      "at": 11.478911,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00143.jpg"
+    },
+    {
+      "at": 11.545442,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00144.jpg"
+    },
+    {
+      "at": 11.612048,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00145.jpg"
+    },
+    {
+      "at": 11.645185,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00146.jpg"
+    },
+    {
+      "at": 11.709851,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00147.jpg"
+    },
+    {
+      "at": 11.777085,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00148.jpg"
+    },
+    {
+      "at": 11.8417,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00149.jpg"
+    },
+    {
+      "at": 11.908898,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00150.jpg"
+    },
+    {
+      "at": 11.975563,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00151.jpg"
+    },
+    {
+      "at": 12.04358,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00152.jpg"
+    },
+    {
+      "at": 12.109396,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00153.jpg"
+    },
+    {
+      "at": 12.178545,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00154.jpg"
+    },
+    {
+      "at": 12.242488,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00155.jpg"
+    },
+    {
+      "at": 12.311944,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00156.jpg"
+    },
+    {
+      "at": 12.378815,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00157.jpg"
+    },
+    {
+      "at": 12.443018,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00158.jpg"
+    },
+    {
+      "at": 12.511456,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00159.jpg"
+    },
+    {
+      "at": 12.580097,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00160.jpg"
+    },
+    {
+      "at": 12.646346,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00161.jpg"
+    },
+    {
+      "at": 12.712785,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00162.jpg"
+    },
+    {
+      "at": 12.779785,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00163.jpg"
+    },
+    {
+      "at": 12.846534,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00164.jpg"
+    },
+    {
+      "at": 12.910588,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00165.jpg"
+    },
+    {
+      "at": 12.977425,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00166.jpg"
+    },
+    {
+      "at": 13.044178,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00167.jpg"
+    },
+    {
+      "at": 13.113086,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00168.jpg"
+    },
+    {
+      "at": 13.180033,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00169.jpg"
+    },
+    {
+      "at": 13.246651,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00170.jpg"
+    },
+    {
+      "at": 13.312812,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00171.jpg"
+    },
+    {
+      "at": 13.380143,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00172.jpg"
+    },
+    {
+      "at": 13.445791,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00173.jpg"
+    },
+    {
+      "at": 13.512285,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00174.jpg"
+    },
+    {
+      "at": 13.578826,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00175.jpg"
+    },
+    {
+      "at": 13.64594,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00176.jpg"
+    },
+    {
+      "at": 13.71227,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00177.jpg"
+    },
+    {
+      "at": 13.779281,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00178.jpg"
+    },
+    {
+      "at": 13.845603,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00179.jpg"
+    },
+    {
+      "at": 13.912309,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00180.jpg"
+    },
+    {
+      "at": 13.97932,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00181.jpg"
+    },
+    {
+      "at": 14.045522,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00182.jpg"
+    },
+    {
+      "at": 14.110287,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00183.jpg"
+    },
+    {
+      "at": 14.177532,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00184.jpg"
+    },
+    {
+      "at": 14.243784,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00185.jpg"
+    },
+    {
+      "at": 14.309832,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00186.jpg"
+    },
+    {
+      "at": 14.378443,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00187.jpg"
+    },
+    {
+      "at": 14.448913,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00188.jpg"
+    },
+    {
+      "at": 14.512092,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00189.jpg"
+    },
+    {
+      "at": 14.578382,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00190.jpg"
+    },
+    {
+      "at": 14.64696,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00191.jpg"
+    },
+    {
+      "at": 14.714472,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00192.jpg"
+    },
+    {
+      "at": 14.779167,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00193.jpg"
+    },
+    {
+      "at": 14.845975,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00194.jpg"
+    },
+    {
+      "at": 14.913042,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00195.jpg"
+    },
+    {
+      "at": 14.979949,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00196.jpg"
+    },
+    {
+      "at": 15.046199,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00197.jpg"
+    },
+    {
+      "at": 15.11273,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00198.jpg"
+    },
+    {
+      "at": 15.179209,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00199.jpg"
+    },
+    {
+      "at": 15.2457,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00200.jpg"
+    },
+    {
+      "at": 15.311652,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00201.jpg"
+    },
+    {
+      "at": 15.377888,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00202.jpg"
+    },
+    {
+      "at": 15.445197,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00203.jpg"
+    },
+    {
+      "at": 15.511922,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00204.jpg"
+    },
+    {
+      "at": 15.57804,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00205.jpg"
+    },
+    {
+      "at": 15.64507,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00206.jpg"
+    },
+    {
+      "at": 15.712072,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00207.jpg"
+    },
+    {
+      "at": 15.777602,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00208.jpg"
+    },
+    {
+      "at": 15.843858,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00209.jpg"
+    },
+    {
+      "at": 15.910606,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00210.jpg"
+    },
+    {
+      "at": 15.977251,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00211.jpg"
+    },
+    {
+      "at": 16.044185,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00212.jpg"
+    },
+    {
+      "at": 16.111348,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00213.jpg"
+    },
+    {
+      "at": 16.178414,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00214.jpg"
+    },
+    {
+      "at": 16.244994,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00215.jpg"
+    },
+    {
+      "at": 16.311442,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00216.jpg"
+    },
+    {
+      "at": 16.378117,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00217.jpg"
+    },
+    {
+      "at": 16.444824,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00218.jpg"
+    },
+    {
+      "at": 16.478821,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00219.jpg"
+    },
+    {
+      "at": 16.544996,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00220.jpg"
+    },
+    {
+      "at": 16.611814,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00221.jpg"
+    },
+    {
+      "at": 16.67939,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00222.jpg"
+    },
+    {
+      "at": 16.745113,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00223.jpg"
+    },
+    {
+      "at": 16.812376,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00224.jpg"
+    },
+    {
+      "at": 16.878982,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00225.jpg"
+    },
+    {
+      "at": 16.945115,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00226.jpg"
+    },
+    {
+      "at": 17.011768,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00227.jpg"
+    },
+    {
+      "at": 17.078598,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00228.jpg"
+    },
+    {
+      "at": 17.145119,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00229.jpg"
+    },
+    {
+      "at": 17.211792,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00230.jpg"
+    },
+    {
+      "at": 17.278052,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00231.jpg"
+    },
+    {
+      "at": 17.344783,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00232.jpg"
+    },
+    {
+      "at": 17.411428,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00233.jpg"
+    },
+    {
+      "at": 17.47804,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00234.jpg"
+    },
+    {
+      "at": 17.545357,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00235.jpg"
+    },
+    {
+      "at": 17.612147,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00236.jpg"
+    },
+    {
+      "at": 17.678552,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00237.jpg"
+    },
+    {
+      "at": 17.745426,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00238.jpg"
+    },
+    {
+      "at": 17.81168,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00239.jpg"
+    },
+    {
+      "at": 17.879354,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00240.jpg"
+    },
+    {
+      "at": 17.946403,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00241.jpg"
+    },
+    {
+      "at": 18.012918,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00242.jpg"
+    },
+    {
+      "at": 18.079174,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00243.jpg"
+    },
+    {
+      "at": 18.146076,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00244.jpg"
+    },
+    {
+      "at": 18.213201,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00245.jpg"
+    },
+    {
+      "at": 18.278307,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00246.jpg"
+    },
+    {
+      "at": 18.345143,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00247.jpg"
+    },
+    {
+      "at": 18.41137,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00248.jpg"
+    },
+    {
+      "at": 18.47783,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00249.jpg"
+    },
+    {
+      "at": 18.544628,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00250.jpg"
+    },
+    {
+      "at": 18.611385,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00251.jpg"
+    },
+    {
+      "at": 18.67843,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00252.jpg"
+    },
+    {
+      "at": 18.746384,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00253.jpg"
+    },
+    {
+      "at": 18.809506,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00254.jpg"
+    },
+    {
+      "at": 18.876849,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00255.jpg"
+    },
+    {
+      "at": 18.94297,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00256.jpg"
+    },
+    {
+      "at": 19.009355,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00257.jpg"
+    },
+    {
+      "at": 19.076283,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00258.jpg"
+    },
+    {
+      "at": 19.143694,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00259.jpg"
+    },
+    {
+      "at": 19.210003,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00260.jpg"
+    },
+    {
+      "at": 19.277919,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00261.jpg"
+    },
+    {
+      "at": 19.345184,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00262.jpg"
+    },
+    {
+      "at": 19.412436,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00263.jpg"
+    },
+    {
+      "at": 19.478845,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00264.jpg"
+    },
+    {
+      "at": 19.545479,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00265.jpg"
+    },
+    {
+      "at": 19.612137,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00266.jpg"
+    },
+    {
+      "at": 19.678824,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00267.jpg"
+    },
+    {
+      "at": 19.745618,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00268.jpg"
+    },
+    {
+      "at": 19.81221,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00269.jpg"
+    },
+    {
+      "at": 19.878988,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00270.jpg"
+    },
+    {
+      "at": 19.94553,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00271.jpg"
+    },
+    {
+      "at": 20.012149,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00272.jpg"
+    },
+    {
+      "at": 20.079001,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00273.jpg"
+    },
+    {
+      "at": 20.142618,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00274.jpg"
+    },
+    {
+      "at": 20.209404,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00275.jpg"
+    },
+    {
+      "at": 20.276431,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00276.jpg"
+    },
+    {
+      "at": 20.345291,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00277.jpg"
+    },
+    {
+      "at": 20.412079,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00278.jpg"
+    },
+    {
+      "at": 20.478715,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00279.jpg"
+    },
+    {
+      "at": 20.543037,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00280.jpg"
+    },
+    {
+      "at": 20.609843,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00281.jpg"
+    },
+    {
+      "at": 20.679756,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00282.jpg"
+    },
+    {
+      "at": 20.757126,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00283.jpg"
+    },
+    {
+      "at": 20.822405,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00284.jpg"
+    },
+    {
+      "at": 20.889514,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00285.jpg"
+    },
+    {
+      "at": 20.95853,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00286.jpg"
+    },
+    {
+      "at": 21.025432,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00287.jpg"
+    },
+    {
+      "at": 21.091755,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00288.jpg"
+    },
+    {
+      "at": 21.159029,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00289.jpg"
+    },
+    {
+      "at": 21.224703,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00290.jpg"
+    },
+    {
+      "at": 21.291246,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00291.jpg"
+    },
+    {
+      "at": 21.324723,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00292.jpg"
+    },
+    {
+      "at": 21.390536,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00293.jpg"
+    },
+    {
+      "at": 21.457379,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00294.jpg"
+    },
+    {
+      "at": 21.523917,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00295.jpg"
+    },
+    {
+      "at": 21.590367,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00296.jpg"
+    },
+    {
+      "at": 21.657205,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00297.jpg"
+    },
+    {
+      "at": 21.724227,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00298.jpg"
+    },
+    {
+      "at": 21.790872,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00299.jpg"
+    },
+    {
+      "at": 21.858061,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00300.jpg"
+    },
+    {
+      "at": 21.924574,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00301.jpg"
+    },
+    {
+      "at": 21.99059,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00302.jpg"
+    },
+    {
+      "at": 22.057342,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00303.jpg"
+    },
+    {
+      "at": 22.123846,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00304.jpg"
+    },
+    {
+      "at": 22.190616,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00305.jpg"
+    },
+    {
+      "at": 22.257231,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00306.jpg"
+    },
+    {
+      "at": 22.32413,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00307.jpg"
+    },
+    {
+      "at": 22.390775,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00308.jpg"
+    },
+    {
+      "at": 22.457186,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00309.jpg"
+    },
+    {
+      "at": 22.523805,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00310.jpg"
+    },
+    {
+      "at": 22.590936,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00311.jpg"
+    },
+    {
+      "at": 22.657641,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00312.jpg"
+    },
+    {
+      "at": 22.724056,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00313.jpg"
+    },
+    {
+      "at": 22.79053,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00314.jpg"
+    },
+    {
+      "at": 22.857463,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00315.jpg"
+    },
+    {
+      "at": 22.926267,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00316.jpg"
+    },
+    {
+      "at": 22.988361,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00317.jpg"
+    },
+    {
+      "at": 23.055804,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00318.jpg"
+    },
+    {
+      "at": 23.124269,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00319.jpg"
+    },
+    {
+      "at": 23.191919,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00320.jpg"
+    },
+    {
+      "at": 23.258067,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00321.jpg"
+    },
+    {
+      "at": 23.324066,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00322.jpg"
+    },
+    {
+      "at": 23.391003,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00323.jpg"
+    },
+    {
+      "at": 23.457842,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00324.jpg"
+    },
+    {
+      "at": 23.524425,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00325.jpg"
+    },
+    {
+      "at": 23.590689,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00326.jpg"
+    },
+    {
+      "at": 23.657759,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00327.jpg"
+    },
+    {
+      "at": 23.724008,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00328.jpg"
+    },
+    {
+      "at": 23.788301,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00329.jpg"
+    },
+    {
+      "at": 23.855702,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00330.jpg"
+    },
+    {
+      "at": 23.923717,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00331.jpg"
+    },
+    {
+      "at": 23.99113,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00332.jpg"
+    },
+    {
+      "at": 24.057453,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00333.jpg"
+    },
+    {
+      "at": 24.124835,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00334.jpg"
+    },
+    {
+      "at": 24.191242,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00335.jpg"
+    },
+    {
+      "at": 24.257387,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00336.jpg"
+    },
+    {
+      "at": 24.324841,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00337.jpg"
+    },
+    {
+      "at": 24.391496,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00338.jpg"
+    },
+    {
+      "at": 24.458032,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00339.jpg"
+    },
+    {
+      "at": 24.52467,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00340.jpg"
+    },
+    {
+      "at": 24.596175,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00341.jpg"
+    },
+    {
+      "at": 24.657163,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00342.jpg"
+    },
+    {
+      "at": 24.724107,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00343.jpg"
+    },
+    {
+      "at": 24.790835,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00344.jpg"
+    },
+    {
+      "at": 24.857189,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00345.jpg"
+    },
+    {
+      "at": 24.923566,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00346.jpg"
+    },
+    {
+      "at": 24.98828,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00347.jpg"
+    },
+    {
+      "at": 25.055405,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00348.jpg"
+    },
+    {
+      "at": 25.123624,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00349.jpg"
+    },
+    {
+      "at": 25.190545,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00350.jpg"
+    },
+    {
+      "at": 25.257008,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00351.jpg"
+    },
+    {
+      "at": 25.323659,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00352.jpg"
+    },
+    {
+      "at": 25.390306,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00353.jpg"
+    },
+    {
+      "at": 25.457722,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00354.jpg"
+    },
+    {
+      "at": 25.526041,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00355.jpg"
+    },
+    {
+      "at": 25.615833,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00356.jpg"
+    },
+    {
+      "at": 25.682427,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00357.jpg"
+    },
+    {
+      "at": 25.748845,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00358.jpg"
+    },
+    {
+      "at": 25.816951,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00359.jpg"
+    },
+    {
+      "at": 25.882626,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00360.jpg"
+    },
+    {
+      "at": 25.949346,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00361.jpg"
+    },
+    {
+      "at": 26.016726,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00362.jpg"
+    },
+    {
+      "at": 26.081998,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00363.jpg"
+    },
+    {
+      "at": 26.148785,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00364.jpg"
+    },
+    {
+      "at": 26.182317,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00365.jpg"
+    },
+    {
+      "at": 26.249262,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00366.jpg"
+    },
+    {
+      "at": 26.315501,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00367.jpg"
+    },
+    {
+      "at": 26.382212,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00368.jpg"
+    },
+    {
+      "at": 26.448849,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00369.jpg"
+    },
+    {
+      "at": 26.515294,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00370.jpg"
+    },
+    {
+      "at": 26.582024,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00371.jpg"
+    },
+    {
+      "at": 26.648951,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00372.jpg"
+    },
+    {
+      "at": 26.713689,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00373.jpg"
+    },
+    {
+      "at": 26.782156,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00374.jpg"
+    },
+    {
+      "at": 26.849488,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00375.jpg"
+    },
+    {
+      "at": 26.916373,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00376.jpg"
+    },
+    {
+      "at": 26.982412,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00377.jpg"
+    },
+    {
+      "at": 27.047453,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00378.jpg"
+    },
+    {
+      "at": 27.114051,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00379.jpg"
+    },
+    {
+      "at": 27.180408,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00380.jpg"
+    },
+    {
+      "at": 27.248627,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00381.jpg"
+    },
+    {
+      "at": 27.31386,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00382.jpg"
+    },
+    {
+      "at": 27.382545,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00383.jpg"
+    },
+    {
+      "at": 27.447301,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00384.jpg"
+    },
+    {
+      "at": 27.514863,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00385.jpg"
+    },
+    {
+      "at": 27.58083,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00386.jpg"
+    },
+    {
+      "at": 27.648971,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00387.jpg"
+    },
+    {
+      "at": 27.715928,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00388.jpg"
+    },
+    {
+      "at": 27.782561,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00389.jpg"
+    },
+    {
+      "at": 27.849613,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00390.jpg"
+    },
+    {
+      "at": 27.916934,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00391.jpg"
+    },
+    {
+      "at": 27.983854,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00392.jpg"
+    },
+    {
+      "at": 28.04703,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00393.jpg"
+    },
+    {
+      "at": 28.115839,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00394.jpg"
+    },
+    {
+      "at": 28.182738,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00395.jpg"
+    },
+    {
+      "at": 28.249471,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00396.jpg"
+    },
+    {
+      "at": 28.316281,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00397.jpg"
+    },
+    {
+      "at": 28.384076,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00398.jpg"
+    },
+    {
+      "at": 28.461413,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00399.jpg"
+    },
+    {
+      "at": 28.525825,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00400.jpg"
+    },
+    {
+      "at": 28.593512,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00401.jpg"
+    },
+    {
+      "at": 28.662419,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00402.jpg"
+    },
+    {
+      "at": 28.728669,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00403.jpg"
+    },
+    {
+      "at": 28.795413,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00404.jpg"
+    },
+    {
+      "at": 28.861722,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00405.jpg"
+    },
+    {
+      "at": 28.928108,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00406.jpg"
+    },
+    {
+      "at": 28.994933,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00407.jpg"
+    },
+    {
+      "at": 29.062005,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00408.jpg"
+    },
+    {
+      "at": 29.128401,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00409.jpg"
+    },
+    {
+      "at": 29.194593,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00410.jpg"
+    },
+    {
+      "at": 29.261236,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00411.jpg"
+    },
+    {
+      "at": 29.32822,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00412.jpg"
+    },
+    {
+      "at": 29.394925,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00413.jpg"
+    },
+    {
+      "at": 29.46572,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00414.jpg"
+    },
+    {
+      "at": 29.532298,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00415.jpg"
+    },
+    {
+      "at": 29.59659,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00416.jpg"
+    },
+    {
+      "at": 29.663596,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00417.jpg"
+    },
+    {
+      "at": 29.729886,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00418.jpg"
+    },
+    {
+      "at": 29.79726,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00419.jpg"
+    },
+    {
+      "at": 29.863228,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00420.jpg"
+    },
+    {
+      "at": 29.930445,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00421.jpg"
+    },
+    {
+      "at": 29.996435,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00422.jpg"
+    },
+    {
+      "at": 30.063762,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00423.jpg"
+    },
+    {
+      "at": 30.129503,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00424.jpg"
+    },
+    {
+      "at": 30.196903,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00425.jpg"
+    },
+    {
+      "at": 30.263294,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00426.jpg"
+    },
+    {
+      "at": 30.330583,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00427.jpg"
+    },
+    {
+      "at": 30.396685,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00428.jpg"
+    },
+    {
+      "at": 30.464528,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00429.jpg"
+    },
+    {
+      "at": 30.532722,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00430.jpg"
+    },
+    {
+      "at": 30.599507,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00431.jpg"
+    },
+    {
+      "at": 30.666035,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00432.jpg"
+    },
+    {
+      "at": 30.732982,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00433.jpg"
+    },
+    {
+      "at": 30.799603,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00434.jpg"
+    },
+    {
+      "at": 30.866226,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00435.jpg"
+    },
+    {
+      "at": 30.932502,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00436.jpg"
+    },
+    {
+      "at": 30.999771,
+      "file": "/tmp/monsoon-canvas-v3-43463/frame-00437.jpg"
+    }
+  ],
+  "stages": [
+    {
+      "label": "right-roll",
+      "time": 0.000011
+    },
+    {
+      "label": "right-unroll",
+      "time": 6.774025
+    },
+    {
+      "label": "left-roll",
+      "time": 11.612096
+    },
+    {
+      "label": "left-unroll",
+      "time": 16.444844
+    },
+    {
+      "label": "rear-roll",
+      "time": 21.291282
+    },
+    {
+      "label": "rear-unroll",
+      "time": 26.148814
+    }
+  ]
+}

@@ -1,0 +1,861 @@
+{
+  "inputs": {
+    "outputs/monsoon-jeep/bridge/reference-shake.mjs": {
+      "bytes": 4227925,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/plants.ts": {
+      "bytes": 2408,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/tyre.ts": {
+      "bytes": 19190,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "./plants.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts": {
+      "bytes": 15097,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../../tyre.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts": {
+      "bytes": 11296,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../../plants.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/units.ts": {
+      "bytes": 538,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/clutch.ts": {
+      "bytes": 2822,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/suspension.ts": {
+      "bytes": 17716,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../plants.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/wading.ts": {
+      "bytes": 7042,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../plants.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts": {
+      "bytes": 48780,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../../plants.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../../tyre.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/clutch.ts",
+          "kind": "import-statement",
+          "original": "../clutch.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/suspension.ts",
+          "kind": "import-statement",
+          "original": "../suspension.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "../units.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/wading.ts",
+          "kind": "import-statement",
+          "original": "../wading.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts",
+          "kind": "import-statement",
+          "original": "./single-track.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/crash.ts": {
+      "bytes": 21855,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "./plants.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/dents.ts": {
+      "bytes": 5480,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/gauges.ts": {
+      "bytes": 3382,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/engine-curve.ts": {
+      "bytes": 3701,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/engine.ts": {
+      "bytes": 5916,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/engine-curve.ts",
+          "kind": "import-statement",
+          "original": "../engine-curve.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/diesel.ts": {
+      "bytes": 5879,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/engine-curve.ts",
+          "kind": "import-statement",
+          "original": "../engine-curve.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/engine.ts",
+          "kind": "import-statement",
+          "original": "./engine.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/jeep-load.ts": {
+      "bytes": 2604,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "./specs/jeep.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/obstacles.ts": {
+      "bytes": 1510,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/crash.ts": {
+      "bytes": 11371,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/crash.ts",
+          "kind": "import-statement",
+          "original": "../../crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/dents.ts",
+          "kind": "import-statement",
+          "original": "../../dents.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/obstacles.ts",
+          "kind": "import-statement",
+          "original": "../obstacles.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/jeep-crash.ts": {
+      "bytes": 5439,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/crash.ts",
+          "kind": "import-statement",
+          "original": "../crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/dents.ts",
+          "kind": "import-statement",
+          "original": "../dents.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-load.ts",
+          "kind": "import-statement",
+          "original": "./jeep-load.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/crash.ts",
+          "kind": "import-statement",
+          "original": "./kit/crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts",
+          "kind": "import-statement",
+          "original": "./kit/four-wheel-drive.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "./specs/jeep.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/auto-clutch.ts": {
+      "bytes": 5878,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/cooling.ts": {
+      "bytes": 3977,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/electrics.ts": {
+      "bytes": 5837,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/fuel.ts": {
+      "bytes": 7327,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/starter.ts": {
+      "bytes": 499,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/powertrain.ts": {
+      "bytes": 25537,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/auto-clutch.ts",
+          "kind": "import-statement",
+          "original": "./auto-clutch.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/clutch.ts",
+          "kind": "import-statement",
+          "original": "./clutch.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/cooling.ts",
+          "kind": "import-statement",
+          "original": "./cooling.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/electrics.ts",
+          "kind": "import-statement",
+          "original": "./electrics.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/engine.ts",
+          "kind": "import-statement",
+          "original": "./engine.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/fuel.ts",
+          "kind": "import-statement",
+          "original": "./fuel.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/starter.ts",
+          "kind": "import-statement",
+          "original": "./starter.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/resistance.ts": {
+      "bytes": 792,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../tyre.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/tyres.ts": {
+      "bytes": 12055,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/crash.ts",
+          "kind": "import-statement",
+          "original": "../crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../tyre.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel.ts": {
+      "bytes": 46485,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../../plants.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../../tyre.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/powertrain.ts",
+          "kind": "import-statement",
+          "original": "../powertrain.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/resistance.ts",
+          "kind": "import-statement",
+          "original": "../resistance.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/suspension.ts",
+          "kind": "import-statement",
+          "original": "../suspension.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/tyres.ts",
+          "kind": "import-statement",
+          "original": "../tyres.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "../units.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/wading.ts",
+          "kind": "import-statement",
+          "original": "../wading.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts",
+          "kind": "import-statement",
+          "original": "./single-track.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/rider.ts": {
+      "bytes": 4629,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/auto-clutch.ts",
+          "kind": "import-statement",
+          "original": "../auto-clutch.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "../units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/gearbox.ts": {
+      "bytes": 2340,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/vibration.ts": {
+      "bytes": 6505,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/stages.ts": {
+      "bytes": 10811,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "../../tyre.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/auto-clutch.ts",
+          "kind": "import-statement",
+          "original": "../auto-clutch.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/gauges.ts",
+          "kind": "import-statement",
+          "original": "../gauges.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/gearbox.ts",
+          "kind": "import-statement",
+          "original": "../gearbox.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "../units.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/vibration.ts",
+          "kind": "import-statement",
+          "original": "../vibration.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/wading.ts",
+          "kind": "import-statement",
+          "original": "../wading.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/jeep-definition.ts": {
+      "bytes": 17335,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/diesel.ts",
+          "kind": "import-statement",
+          "original": "./diesel.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/engine.ts",
+          "kind": "import-statement",
+          "original": "./engine.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-crash.ts",
+          "kind": "import-statement",
+          "original": "./jeep-crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel.ts",
+          "kind": "import-statement",
+          "original": "./kit/four-wheel.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts",
+          "kind": "import-statement",
+          "original": "./kit/four-wheel-drive.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/rider.ts",
+          "kind": "import-statement",
+          "original": "./kit/rider.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/stages.ts",
+          "kind": "import-statement",
+          "original": "./kit/stages.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "./specs/jeep.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../plants.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./units.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/definition.ts": {
+      "bytes": 6496,
+      "imports": [],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/vehicle/kit/pipeline.ts": {
+      "bytes": 3559,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/plants.ts",
+          "kind": "import-statement",
+          "original": "../../plants.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "../units.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/definition.ts",
+          "kind": "import-statement",
+          "original": "./definition.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/source/simulation/jeep.ts": {
+      "bytes": 13268,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/crash.ts",
+          "kind": "import-statement",
+          "original": "./crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/dents.ts",
+          "kind": "import-statement",
+          "original": "./dents.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/gauges.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/gauges.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "./tyre.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/diesel.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/diesel.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-definition.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/jeep-definition.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-load.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/jeep-load.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/pipeline.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/kit/pipeline.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/kit/four-wheel-drive.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/specs/jeep.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/units.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/units.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/specs/jeep.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-load.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/jeep-load.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-crash.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/jeep-crash.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/jeep-definition.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/jeep-definition.js"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts",
+          "kind": "import-statement",
+          "original": "./vehicle/kit/four-wheel-drive.js"
+        }
+      ],
+      "format": "esm"
+    },
+    "outputs/monsoon-jeep/bridge/model.ts": {
+      "bytes": 13373,
+      "imports": [
+        {
+          "path": "outputs/monsoon-jeep/bridge/reference-shake.mjs",
+          "kind": "import-statement",
+          "original": "./reference-shake.mjs"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts",
+          "kind": "import-statement",
+          "original": "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts",
+          "kind": "import-statement",
+          "original": "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/tyre.ts",
+          "kind": "import-statement",
+          "original": "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/source/simulation/tyre.ts"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts",
+          "kind": "import-statement",
+          "original": "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts"
+        },
+        {
+          "path": "outputs/monsoon-jeep/source/simulation/jeep.ts",
+          "kind": "import-statement",
+          "original": "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/source/simulation/jeep.ts"
+        }
+      ],
+      "format": "esm"
+    }
+  },
+  "outputs": {
+    "outputs/monsoon-jeep/bridge/model.mjs": {
+      "imports": [],
+      "exports": [
+        "SPEC",
+        "acceptInput",
+        "advance",
+        "createSession",
+        "heightAt",
+        "interact",
+        "obstacles",
+        "presentation",
+        "restore",
+        "snapshot",
+        "world"
+      ],
+      "entryPoint": "outputs/monsoon-jeep/bridge/model.ts",
+      "inputs": {
+        "outputs/monsoon-jeep/bridge/reference-shake.mjs": {
+          "bytesInOutput": 4207243
+        },
+        "outputs/monsoon-jeep/source/simulation/plants.ts": {
+          "bytesInOutput": 21
+        },
+        "outputs/monsoon-jeep/source/simulation/tyre.ts": {
+          "bytesInOutput": 6376
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/specs/jeep.ts": {
+          "bytesInOutput": 8849
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/single-track.ts": {
+          "bytesInOutput": 4186
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/units.ts": {
+          "bytesInOutput": 193
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/clutch.ts": {
+          "bytesInOutput": 527
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/suspension.ts": {
+          "bytesInOutput": 1108
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/wading.ts": {
+          "bytesInOutput": 3142
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel-drive.ts": {
+          "bytesInOutput": 24370
+        },
+        "outputs/monsoon-jeep/source/simulation/crash.ts": {
+          "bytesInOutput": 9306
+        },
+        "outputs/monsoon-jeep/source/simulation/dents.ts": {
+          "bytesInOutput": 3504
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/gauges.ts": {
+          "bytesInOutput": 1205
+        },
+        "outputs/monsoon-jeep/source/simulation/engine-curve.ts": {
+          "bytesInOutput": 1299
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/engine.ts": {
+          "bytesInOutput": 369
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/diesel.ts": {
+          "bytesInOutput": 1505
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/jeep-load.ts": {
+          "bytesInOutput": 1137
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/obstacles.ts": {
+          "bytesInOutput": 778
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/crash.ts": {
+          "bytesInOutput": 4474
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/jeep-crash.ts": {
+          "bytesInOutput": 2609
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/auto-clutch.ts": {
+          "bytesInOutput": 2239
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/fuel.ts": {
+          "bytesInOutput": 79
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/powertrain.ts": {
+          "bytesInOutput": 126
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/tyres.ts": {
+          "bytesInOutput": 3467
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/four-wheel.ts": {
+          "bytesInOutput": 3299
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/rider.ts": {
+          "bytesInOutput": 1037
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/vibration.ts": {
+          "bytesInOutput": 1269
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/stages.ts": {
+          "bytesInOutput": 1404
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/jeep-definition.ts": {
+          "bytesInOutput": 10841
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/definition.ts": {
+          "bytesInOutput": 171
+        },
+        "outputs/monsoon-jeep/source/simulation/vehicle/kit/pipeline.ts": {
+          "bytesInOutput": 1934
+        },
+        "outputs/monsoon-jeep/source/simulation/jeep.ts": {
+          "bytesInOutput": 3158
+        },
+        "outputs/monsoon-jeep/bridge/model.ts": {
+          "bytesInOutput": 14120
+        }
+      },
+      "bytes": 4327610
+    }
+  }
+}

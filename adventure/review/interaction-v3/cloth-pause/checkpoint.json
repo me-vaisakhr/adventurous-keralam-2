@@ -1,0 +1,60 @@
+{
+  "status": "paused_at_user_request",
+  "date": "2026-11-27",
+  "installed": false,
+  "live_game": "Previous verified knee/hand build remains in use; no candidate cloth assets installed.",
+  "sources_sha256": {
+    "adventure/source/wrap_route.py": "82252a7ad4e67c617739098aee8e69aaa5c45e64ace95b27777fcc8c2fe2972f",
+    "adventure/source/bake_boarding_wrap.py": "5b1d565b2e590797d8a89be1924e0cbbbe169dfea2d236c233201fd34ccd6a34",
+    "adventure/source/tests/test_wrap_route.py": "131b174a4bff5f81c18d4ef17e60acaaa57fd094c9133adbfe9bf125afe52f3d",
+    "adventure/tests/cloth_candidate_audit.gd": "4b5417254e224ef6282d99ddea85acec6d24bf41dadd69abf8dce68bda7b6d8a",
+    "adventure/tests/cloth_cache_motion_audit.py": "726d4d09e19b6b252c074ab2f98fb6be2fa9ec719a31787a6127e7c96b0a7c14",
+    "adventure/boarding_motion.gd": "8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729",
+    "adventure/person_visual.gd": "4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574"
+  },
+  "input": "/tmp/monsoon-natural-cloth-input/manifest.json",
+  "reference": "/tmp/monsoon-chair-guide-input",
+  "base_cache": "/tmp/monsoon-natural-stable-base-cache",
+  "accepted_final_cloth": false,
+  "progress": [
+    "Hem release closed measured lower boundary holes without widening garment.",
+    "Joint body/wheel key155 and180 passed seven native views before stable waist change.",
+    "Stable anatomical waist-offset frame removed large driver/passenger anchor flips (residual now6.0/4.7mm).",
+    "Eight focused unit tests pass after original outer-contact repair, but whole-pose cloth remains RED."
+  ],
+  "remaining": [
+    "Latest stable key130 exposes628px upper skin; stable1809px.",
+    "Free-hem body-relative motion witnesses30.2/35.5mm exceed25mm audit threshold; review/smooth with coverage preserved.",
+    "Full accepted six-profile contact bake and actual-controller/intermediate-phase validation still required."
+  ],
+  "latest_contact_witness": {
+    "profile": "enter_driver",
+    "frame": 130,
+    "body_residual_m": 0.0067159009940922255,
+    "material_vertices": [
+      730,
+      828,
+      828
+    ],
+    "original_body_distance_m": -0.029916541650891304,
+    "target_body_distance_m": 0.0018,
+    "current_body_distance_m": -0.004915900994092226,
+    "vertex_horizontal_delta_m": 0.025,
+    "cause": "The 25mm horizontal correction cap is active. A roughly30mm original outer penetration needs at least31.7mm displacement. Do not globally inflate the wrap; permit only the measured inside-body correction then recheck independent actual-body contour bounds."
+  },
+  "resume_notes": [
+    "No owned agents are running. No approved data under adventure/assets/supported-cloth.",
+    "bake_boarding_wrap.py is a WIP and still invokes the rejected down-only route; update it to the accepted joint fit before any final bake.",
+    "Original body/vehicle GLBs and corrected knee/hand runtime remain unchanged.",
+    "Existing frozen input can be regenerated using adventure/source/export_supported_cloth.gd if temporary data is unavailable.",
+    "Final entry/exit exports are exact bitwise181-frame reverses for both seats, so accepted contact caches may be reused in reverse."
+  ],
+  "evidence": [
+    "stable-key130.json",
+    "stable-key180.json",
+    "stable-driver-motion.json",
+    "stable-passenger-motion.json",
+    "waist-driver-regression.json",
+    "waist-passenger-regression.json"
+  ]
+}

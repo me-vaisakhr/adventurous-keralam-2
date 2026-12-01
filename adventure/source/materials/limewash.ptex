@@ -1,0 +1,197 @@
+{
+  "name": "limewash",
+  "label": "limewash",
+  "type": "graph",
+  "shortdesc": "Weathered cream limewash with vertical damp variations",
+  "node_position": {
+    "x": 0,
+    "y": 0
+  },
+  "parameters": {},
+  "nodes": [
+    {
+      "name": "Weathering",
+      "type": "perlin",
+      "label": "Weathering",
+      "node_position": {
+        "x": 0,
+        "y": 0
+      },
+      "parameters": {
+        "scale_x": 5,
+        "scale_y": 2,
+        "iterations": 5,
+        "persistence": 0.46
+      }
+    },
+    {
+      "name": "Grain",
+      "type": "perlin",
+      "label": "Grain",
+      "node_position": {
+        "x": 0,
+        "y": 250
+      },
+      "parameters": {
+        "scale_x": 22,
+        "scale_y": 36,
+        "iterations": 3,
+        "persistence": 0.42
+      }
+    },
+    {
+      "name": "Relief",
+      "type": "blend",
+      "label": "Relief",
+      "node_position": {
+        "x": 225,
+        "y": 135
+      },
+      "parameters": {
+        "amount": 0.38,
+        "blend_type": 0
+      }
+    },
+    {
+      "name": "Palette",
+      "type": "colorize",
+      "label": "Palette",
+      "node_position": {
+        "x": 455,
+        "y": -60
+      },
+      "parameters": {
+        "gradient": {
+          "type": "Gradient",
+          "interpolation": 1,
+          "points": [
+            {
+              "pos": 0.18,
+              "r": 0.763,
+              "g": 0.708,
+              "b": 0.612,
+              "a": 1
+            },
+            {
+              "pos": 0.82,
+              "r": 0.869,
+              "g": 0.828,
+              "b": 0.712,
+              "a": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Microsurface",
+      "type": "colorize",
+      "label": "Microsurface",
+      "node_position": {
+        "x": 455,
+        "y": 140
+      },
+      "parameters": {
+        "gradient": {
+          "type": "Gradient",
+          "interpolation": 1,
+          "points": [
+            {
+              "pos": 0.18,
+              "r": 0.77,
+              "g": 0.77,
+              "b": 0.77,
+              "a": 1
+            },
+            {
+              "pos": 0.82,
+              "r": 0.93,
+              "g": 0.93,
+              "b": 0.93,
+              "a": 1
+            }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Normal",
+      "type": "normal_map",
+      "label": "Normal",
+      "node_position": {
+        "x": 455,
+        "y": 340
+      },
+      "parameters": {
+        "amount": 0.19,
+        "size": 2
+      }
+    },
+    {
+      "name": "Material",
+      "type": "material",
+      "label": "Material",
+      "node_position": {
+        "x": 720,
+        "y": 30
+      },
+      "parameters": {
+        "size": 9,
+        "roughness": 1,
+        "normal": 1,
+        "metallic": 0
+      }
+    }
+  ],
+  "connections": [
+    {
+      "from": "Weathering",
+      "from_port": 0,
+      "to": "Relief",
+      "to_port": 0
+    },
+    {
+      "from": "Grain",
+      "from_port": 0,
+      "to": "Relief",
+      "to_port": 1
+    },
+    {
+      "from": "Relief",
+      "from_port": 0,
+      "to": "Palette",
+      "to_port": 0
+    },
+    {
+      "from": "Relief",
+      "from_port": 0,
+      "to": "Microsurface",
+      "to_port": 0
+    },
+    {
+      "from": "Relief",
+      "from_port": 0,
+      "to": "Normal",
+      "to_port": 0
+    },
+    {
+      "from": "Palette",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 0
+    },
+    {
+      "from": "Microsurface",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 2
+    },
+    {
+      "from": "Normal",
+      "from_port": 0,
+      "to": "Material",
+      "to_port": 4
+    }
+  ],
+  "seed_int": 611
+}

@@ -1,0 +1,18 @@
+{
+  "label": "Walk",
+  "file": "walk-cloth.bin",
+  "cols": 97,
+  "rows": 49,
+  "frames": 69,
+  "duration": 1.1333333333333333,
+  "seam_rms": 0.0,
+  "inner_columns": 0,
+  "folded": false,
+  "front_return_only": false,
+  "construction": "single-rectangular-wrap",
+  "drape_revision": "03: video-led continuous wrap",
+  "raw_seam_rms": 0.019306554362769696,
+  "loop_conditioned": true,
+  "maximum_contact_cleanup": 0.02113319375976101,
+  "maximum_shirt_layer_cleanup": 0.03746854532688408
+}

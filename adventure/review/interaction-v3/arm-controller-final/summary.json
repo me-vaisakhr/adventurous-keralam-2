@@ -1,0 +1,139 @@
+{
+  "exit_code": 0,
+  "passes": 156,
+  "failures": 0,
+  "sources": {
+    "boarding": "8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729",
+    "director": "52a0d57d1ebe23b6bc841c8ac13a35a21b001062be3546acb63b87dc8b37c883",
+    "grips": "edc8a1e1c3422d0486e10dd300af4a83ccb14f4761b38c942f7cf6ad6c32f779",
+    "person": "4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574"
+  },
+  "sources_still_match": true,
+  "maximum_seam_skin_m": 5.97906193888775e-07,
+  "maximum_seam_joint_m": 2.42573321429518e-07,
+  "maximum_loaded_door_error_change_m": 3.86501092393132e-05,
+  "pillar_cases": [
+    {
+      "action": "enter",
+      "doors": false,
+      "loaded_frames": 105,
+      "maximum_palm_error_m": 2.66560078898692e-07,
+      "maximum_target_surface_distance_m": 1.19209289550781e-07,
+      "phases": 181,
+      "seat": "driver",
+      "window": "pillar",
+      "worst_at": {
+        "goal": "(0.71, 1.439788, -0.24)",
+        "palm": "(0.71, 1.439788, -0.24)",
+        "progress": 0.655555555555556
+      }
+    },
+    {
+      "action": "enter",
+      "doors": false,
+      "loaded_frames": 105,
+      "maximum_palm_error_m": 2.4978896817629e-07,
+      "maximum_target_surface_distance_m": 1.49011611938477e-08,
+      "phases": 181,
+      "seat": "passenger",
+      "window": "pillar",
+      "worst_at": {
+        "goal": "(-0.71, 1.451752, -0.24)",
+        "palm": "(-0.71, 1.451752, -0.24)",
+        "progress": 0.533333333333333
+      }
+    }
+  ],
+  "early_motion": [
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.0333333333333333,
+      "max_joint_step_m": 0.0416529253125191,
+      "max_skin_step_m": 0.04297935962677,
+      "seat": "driver",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.5822741294108,
+        "contacts": []
+      }
+    },
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.0166666666666667,
+      "max_joint_step_m": 0.0212222188711166,
+      "max_skin_step_m": 0.0218594539910555,
+      "seat": "driver",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.54894079607747,
+        "contacts": []
+      }
+    },
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.00833333333333333,
+      "max_joint_step_m": 0.0106167001649737,
+      "max_skin_step_m": 0.0109394090250134,
+      "seat": "driver",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.54894079607747,
+        "contacts": []
+      }
+    },
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.0333333333333333,
+      "max_joint_step_m": 0.0538663826882839,
+      "max_skin_step_m": 0.0562217235565186,
+      "seat": "passenger",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.54894079607747,
+        "contacts": []
+      }
+    },
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.0166666666666667,
+      "max_joint_step_m": 0.0302207469940186,
+      "max_skin_step_m": 0.0309468507766724,
+      "seat": "passenger",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.49894079607747,
+        "contacts": []
+      }
+    },
+    {
+      "action": "enter",
+      "door_error_change_m": 0.0,
+      "door_target_motion_m": 0.0,
+      "doors": false,
+      "dt": 0.00833333333333333,
+      "max_joint_step_m": 0.0156119149178267,
+      "max_skin_step_m": 0.0160407889634371,
+      "seat": "passenger",
+      "window": "early",
+      "worst_at": {
+        "clock": 3.49894079607747,
+        "contacts": []
+      }
+    }
+  ]
+}

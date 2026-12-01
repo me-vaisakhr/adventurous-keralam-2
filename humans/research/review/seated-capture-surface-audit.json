@@ -1,0 +1,16 @@
+[
+  {
+    "profile": "Floor-folded",
+    "sampled_frames": 1,
+    "skin_edge_crossings": 85,
+    "visible_edge_crossings": 0,
+    "examples": []
+  },
+  {
+    "profile": "Floor-long",
+    "sampled_frames": 1,
+    "skin_edge_crossings": 80,
+    "visible_edge_crossings": 0,
+    "examples": []
+  }
+]

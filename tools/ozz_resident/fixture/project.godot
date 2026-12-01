@@ -1,0 +1,5 @@
+config_version=5
+[application]
+config/name="Keralam Ozz Resident Lab"
+[rendering]
+renderer/rendering_method="forward_plus"

@@ -1,0 +1,32 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+Metal 4.0 - Forward+ - Using Device #0: Apple - Apple M3 Pro (Apple9)
+
+PASS: new Jeep connects to its own mechanical simulation
+PASS: manual keyboard cold start catches
+PASS: keyboard throttle moves the new Jeep
+PASS: side exhaust emits under engine load
+PASS: dashboard odometer follows travelled metres in kilometres
+PASS: accelerator articulates with throttle
+PASS: A changes the actual trajectory left
+PASS: visible body follows its real trajectory
+PASS: steering wheel moves on its authored pivot
+PASS: deep-tread road wheel spins
+PASS: D changes the actual trajectory right
+PASS: brakes stop the Jeep
+PASS: bonnet, two doors and tailgate respond independently
+PASS: bonnet lifts on its rear hinge
+PASS: framed soft door swings on the forward post
+PASS: padutha can be let down with clear windows
+PASS: lowered padutha exported mesh is visible
+PASS: lowered padutha exported mesh is visible
+PASS: lowered padutha exported mesh is visible
+PASS: lowered padutha exported mesh is visible
+PASS: lowered padutha exported mesh is visible
+PASS: padutha rolls up into the strapped bundle
+PASS: battery circuit and loose cable respond together
+PASS: reconnecting battery restores the circuit and cable
+PASS: four live leaf packs and telescopic shocks exist
+PASS: suspension draws its attachment-driven geometry
+PASS: assisted starting finishes and returns control
+RUNTIME_FAILURES []
+RUNTIME_FPS 68.0

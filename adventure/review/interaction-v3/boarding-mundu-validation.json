@@ -1,0 +1,125 @@
+{
+  "scope": "Folded mundu, driver and front passenger, native Godot. Tests retain the whole body. Outside, front, rear, cabin and low-side depth checks include a lower-leg visibility control. Rechecked edited pose intervals supersede their earlier renders.",
+  "baked_front_seat_entries": {
+    "poses": 362,
+    "views": 2534,
+    "maximum_visible_upper_skin_pixels": 0,
+    "contour_limit_violations": 0,
+    "maximum_seam_gap_m": 0.0,
+    "minimum_best_lower_leg_fraction": 0.866503153468816
+  },
+  "live_entry_and_exit_midpoints": {
+    "poses": 126,
+    "views": 618,
+    "maximum_visible_upper_skin_pixels": 0,
+    "contour_limit_violations": 0,
+    "maximum_seam_gap_m": 0.0,
+    "minimum_best_lower_leg_fraction": 0.874913134120917
+  },
+  "live_quarter_frames_at_seat_transfer": {
+    "0.25": {
+      "poses": 10,
+      "views": 50,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.968443197755961
+    },
+    "0.75": {
+      "poses": 10,
+      "views": 50,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.966412742382271
+    }
+  },
+  "seated_pedal_and_passenger_states": {
+    "poses": 6,
+    "views": 42,
+    "maximum_visible_upper_skin_pixels": 0,
+    "contour_limit_violations": 0,
+    "maximum_seam_gap_m": 0.0,
+    "minimum_best_lower_leg_fraction": 0.926267281105991
+  },
+  "cache_contract": "Passed all six profiles, zero gap between matched seam vertices and zero position change at both seat handoffs.",
+  "minimum_sampled_steering_clearance_m": 0.00024001157269750472,
+  "wheel_sampling": "4 mm spacing on potentially affected face interiors and edges, with both neutral and pedal poses. Exit reverses the same vertices.",
+  "motion_witnesses": [
+    {
+      "profile": "enter_driver",
+      "body_relative_residual_m": 0.019408442232655757
+    },
+    {
+      "profile": "exit_driver",
+      "body_relative_residual_m": 0.019685401374610886
+    },
+    {
+      "profile": "enter_passenger",
+      "body_relative_residual_m": 0.01620846163987676
+    },
+    {
+      "profile": "exit_passenger",
+      "body_relative_residual_m": 0.01621416589991123
+    }
+  ],
+  "controller": {
+    "stages": [
+      "Driver entry \u00b7 blue foot first",
+      "Interior hand contact",
+      "Driver exit \u00b7 reverse support order"
+    ],
+    "failures": [],
+    "video": "boarding-mundu.mp4"
+  },
+  "asset_hashes": {
+    "driver-waist-ref.f32": "9ec6ac9cd46281a3ff886ba52b4cd83267fe13de383b7bf04a4d1d24a2ea69b7",
+    "driver.positions.f32": "bef7cecd2c983ab6eee5d0ecc731d9703c03286f579f97047a9f64689cd9bf2d",
+    "enter_driver-waist-ref.f32": "eea7721574516b6377e57228da34c7f3a59fa4886092bef58ed93cc1d81c7005",
+    "enter_driver.positions.f32": "5aa97f5bf12af1d988fd5ed24f4073480fa94678cef7f28af9987cbf2845cae6",
+    "enter_passenger-waist-ref.f32": "3c9c62360ccc7a41eeb722b21ebbe8aefaaca7df3ce525ba2832693db2c1a3a0",
+    "enter_passenger.positions.f32": "f3b189d0e1c9014eae7b3d6e15fc22022e2fbfa5dc24a84046cd77d219e20aae",
+    "exit_driver-waist-ref.f32": "183afab909979f4efe75c571926f0f5abcb072a722027f0ee1d9571518d32a8f",
+    "exit_driver.positions.f32": "a78562f9e431a277df34445e6cd826a182a4cadb3ea96bedf00847b33f033c5f",
+    "exit_passenger-waist-ref.f32": "3a693bd7772470cb037a84de2f69ec1e65de24ad94e2f46578485ad5b7808991",
+    "exit_passenger.positions.f32": "419771ad00924039bf6a2b55ff30a14998dac505b76fc3b17d4394012fd9cf2f",
+    "passenger-waist-ref.f32": "df009a8cf3b66369a28d0ce5461e8345f6aa032e9c997de2751ec64a3e7e180c",
+    "passenger.positions.f32": "200ad193d234ba36002e5efe1e6dd2ef2944b033535b7ed83207295b8a7713c6",
+    "waist-weights.f32": "aec346c68c48ffa6884a8bb96b9c965bdf01511f575ee6f96df50982d00d3cb0"
+  },
+  "bake_assembly_sha256": "e8436de17fd3ca56a0526ea8a8f692d1c0dd1157822e1af597fedaa6008f053b",
+  "final_fold_onset_checks": {
+    "0": {
+      "poses": 18,
+      "views": 126,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.904219691895512
+    },
+    "0.25": {
+      "poses": 18,
+      "views": 126,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.903755868544601
+    },
+    "0.5": {
+      "poses": 18,
+      "views": 126,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.903878301571381
+    },
+    "0.75": {
+      "poses": 18,
+      "views": 126,
+      "maximum_visible_upper_skin_pixels": 0,
+      "contour_limit_violations": 0,
+      "maximum_seam_gap_m": 0.0,
+      "minimum_best_lower_leg_fraction": 0.903755868544601
+    }
+  }
+}

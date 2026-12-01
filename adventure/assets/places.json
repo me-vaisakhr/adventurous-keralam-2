@@ -1,0 +1,6 @@
+[
+  {"id":"workshop","name":"Estate Motor Works","position":[-5,0,-8.5],"role":"recovery"},
+  {"id":"tea_depot","name":"Kurinji Tea Collection Depot","position":[-27.5,0,-7.2],"role":"pickup"},
+  {"id":"tea_shed","name":"Valley Tea Delivery Shed","position":[73,0,6.7],"role":"delivery"},
+  {"id":"hill_track","name":"Laterite Hill Track","position":[35,0,25],"role":"exploration"}
+]

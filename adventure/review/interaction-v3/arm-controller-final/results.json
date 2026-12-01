@@ -1,0 +1,700 @@
+[
+  {
+    "action": "enter",
+    "doors": false,
+    "loaded_frames": 105,
+    "maximum_palm_error_m": 2.66560078898692e-07,
+    "maximum_target_surface_distance_m": 1.19209289550781e-07,
+    "phases": 181,
+    "seat": "driver",
+    "window": "pillar",
+    "worst_at": {
+      "goal": "(0.71, 1.439788, -0.24)",
+      "palm": "(0.71, 1.439788, -0.24)",
+      "progress": 0.655555555555556
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.0416529253125191,
+    "max_skin_step_m": 0.04297935962677,
+    "seat": "driver",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.5822741294108,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0212222188711166,
+    "max_skin_step_m": 0.0218594539910555,
+    "seat": "driver",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.54894079607747,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0106167001649737,
+    "max_skin_step_m": 0.0109394090250134,
+    "seat": "driver",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.54894079607747,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "doors": false,
+    "history": "Standing",
+    "seam_joints_m": 8.42936955791629e-08,
+    "seam_skin_m": 3.8426509263445e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "enter",
+    "doors": false,
+    "history": "Chair",
+    "seam_joints_m": 8.42936955791629e-08,
+    "seam_skin_m": 3.8426509263445e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.000156466237967834,
+    "max_skin_step_m": 0.000159867398906499,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.24666666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.000164917291840538,
+    "max_skin_step_m": 0.000186972523806617,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.19666666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.000168925602338277,
+    "max_skin_step_m": 0.000172811778611504,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.24666666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "doors": true,
+    "history": "Standing",
+    "seam_joints_m": 8.42936955791629e-08,
+    "seam_skin_m": 3.8426509263445e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "enter",
+    "doors": true,
+    "history": "Chair",
+    "seam_joints_m": 8.42936955791629e-08,
+    "seam_skin_m": 3.8426509263445e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 9.34848824130086e-06,
+    "door_target_motion_m": 0.0880818964214996,
+    "doors": true,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0869406312704086,
+    "max_skin_step_m": 0.10592108219862,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.56333333333333,
+      "contacts": [
+        {
+          "error": 0.312290161848068,
+          "side": "r",
+          "target": "(0.927124, 1.16, -0.261922)",
+          "weight": 0.599407407407393
+        }
+      ],
+      "normal_direction_dot": -0.909635782241821
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 1.54060515455967e-07,
+    "door_target_motion_m": 0.0764337439322844,
+    "doors": true,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.170176923274994,
+    "max_skin_step_m": 0.200614213943481,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.59666666666666,
+      "contacts": [
+        {
+          "error": 0.153102070093155,
+          "side": "r",
+          "target": "(0.927124, 1.16, -0.261922)",
+          "weight": 0.82459259259258
+        }
+      ],
+      "normal_direction_dot": -0.921122491359711
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 9.25196084011759e-06,
+    "door_target_motion_m": 0.0940055384708103,
+    "doors": true,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0437604822218418,
+    "max_skin_step_m": 0.0542846396565437,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.56333333333335,
+      "contacts": [
+        {
+          "error": 0.312333017587662,
+          "side": "r",
+          "target": "(0.927124, 1.16, -0.261922)",
+          "weight": 0.599407407407563
+        }
+      ],
+      "normal_direction_dot": -0.909635782241821
+    }
+  },
+  {
+    "action": "exit",
+    "doors": false,
+    "history": "Standing",
+    "seam_joints_m": 1.43701598176449e-07,
+    "seam_skin_m": 3.63249228030327e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "exit",
+    "doors": false,
+    "history": "Chair",
+    "seam_joints_m": 1.43701598176449e-07,
+    "seam_skin_m": 3.63249228030327e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0313645079731941,
+    "max_skin_step_m": 0.0316784046590328,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.03,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.0624311156570911,
+    "max_skin_step_m": 0.0630525201559067,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.04666666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0157296825200319,
+    "max_skin_step_m": 0.0158868040889502,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.03,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "doors": true,
+    "history": "Standing",
+    "seam_joints_m": 1.43701598176449e-07,
+    "seam_skin_m": 3.63249228030327e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "exit",
+    "doors": true,
+    "history": "Chair",
+    "seam_joints_m": 1.43701598176449e-07,
+    "seam_skin_m": 3.63249228030327e-07,
+    "seat": "driver"
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 5.96046447753906e-08,
+    "door_target_motion_m": 0.316519871354103,
+    "doors": true,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0799138322472572,
+    "max_skin_step_m": 0.0801553130149841,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.830000000000001,
+      "contacts": [
+        {
+          "error": 0.546595990657806,
+          "side": "r",
+          "target": "(1.334277, 1.16, -0.123289)",
+          "weight": 0.450074074074066
+        }
+      ]
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 8.94069671630859e-08,
+    "door_target_motion_m": 0.316408760845661,
+    "doors": true,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.158157646656036,
+    "max_skin_step_m": 0.158484280109406,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.846666666666667,
+      "contacts": [
+        {
+          "error": 0.625823497772217,
+          "side": "r",
+          "target": "(1.335161, 1.16, -0.126247)",
+          "weight": 0.289360768175583
+        }
+      ]
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 1.49011611938477e-07,
+    "door_target_motion_m": 0.316547710448503,
+    "doors": true,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0406056717038155,
+    "max_skin_step_m": 0.0407023727893829,
+    "seat": "driver",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.829999999999999,
+      "contacts": [
+        {
+          "error": 0.546596467494965,
+          "side": "r",
+          "target": "(1.334277, 1.16, -0.123289)",
+          "weight": 0.450074074074082
+        }
+      ]
+    }
+  },
+  {
+    "action": "enter",
+    "doors": false,
+    "loaded_frames": 105,
+    "maximum_palm_error_m": 2.4978896817629e-07,
+    "maximum_target_surface_distance_m": 1.49011611938477e-08,
+    "phases": 181,
+    "seat": "passenger",
+    "window": "pillar",
+    "worst_at": {
+      "goal": "(-0.71, 1.451752, -0.24)",
+      "palm": "(-0.71, 1.451752, -0.24)",
+      "progress": 0.533333333333333
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.0538663826882839,
+    "max_skin_step_m": 0.0562217235565186,
+    "seat": "passenger",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.54894079607747,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0302207469940186,
+    "max_skin_step_m": 0.0309468507766724,
+    "seat": "passenger",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.49894079607747,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0156119149178267,
+    "max_skin_step_m": 0.0160407889634371,
+    "seat": "passenger",
+    "window": "early",
+    "worst_at": {
+      "clock": 3.49894079607747,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "doors": false,
+    "history": "Standing",
+    "seam_joints_m": 2.38883785641519e-07,
+    "seam_skin_m": 5.97209464103798e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "enter",
+    "doors": false,
+    "history": "Chair",
+    "seam_joints_m": 2.38883785641519e-07,
+    "seam_skin_m": 5.97209464103798e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0003807318280451,
+    "max_skin_step_m": 0.000403604237362742,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.16333333333333,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.000538481224793941,
+    "max_skin_step_m": 0.000568572781048715,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.16333333333333,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.000246102164965123,
+    "max_skin_step_m": 0.000259632681263611,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.155,
+      "contacts": []
+    }
+  },
+  {
+    "action": "enter",
+    "doors": true,
+    "history": "Standing",
+    "seam_joints_m": 2.38883785641519e-07,
+    "seam_skin_m": 5.97209464103798e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "enter",
+    "doors": true,
+    "history": "Chair",
+    "seam_joints_m": 2.38883785641519e-07,
+    "seam_skin_m": 5.97209464103798e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 3.86242245440371e-05,
+    "door_target_motion_m": 0.0880818964214996,
+    "doors": true,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.113186329603195,
+    "max_skin_step_m": 0.126300185918808,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.58,
+      "contacts": [
+        {
+          "error": 0.298231244087219,
+          "side": "l",
+          "target": "(-0.927124, 1.16, -0.261922)",
+          "weight": 0.718249999999986
+        }
+      ],
+      "normal_direction_dot": -0.895651936531067
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 1.73633985411925e-07,
+    "door_target_motion_m": 0.0764337439322844,
+    "doors": true,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.221355646848679,
+    "max_skin_step_m": 0.246202573180199,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.59666666666666,
+      "contacts": [
+        {
+          "error": 0.194025680422783,
+          "side": "l",
+          "target": "(-0.927124, 1.16, -0.261922)",
+          "weight": 0.82459259259258
+        }
+      ],
+      "normal_direction_dot": -0.900744140148163
+    }
+  },
+  {
+    "action": "enter",
+    "door_error_change_m": 3.86501092393132e-05,
+    "door_target_motion_m": 0.0940055384708103,
+    "doors": true,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0587243549525738,
+    "max_skin_step_m": 0.0652522444725037,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 4.58000000000002,
+      "contacts": [
+        {
+          "error": 0.298276960849762,
+          "side": "l",
+          "target": "(-0.927124, 1.16, -0.261922)",
+          "weight": 0.71825000000015
+        }
+      ],
+      "normal_direction_dot": -0.895651936531067
+    }
+  },
+  {
+    "action": "exit",
+    "doors": false,
+    "history": "Standing",
+    "seam_joints_m": 2.42573321429518e-07,
+    "seam_skin_m": 5.97906193888775e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "exit",
+    "doors": false,
+    "history": "Chair",
+    "seam_joints_m": 2.42573321429518e-07,
+    "seam_skin_m": 5.97906193888775e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0268727988004684,
+    "max_skin_step_m": 0.0282824691385031,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.03,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.0527506172657013,
+    "max_skin_step_m": 0.0556943044066429,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.04666666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 0.0,
+    "door_target_motion_m": 0.0,
+    "doors": false,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0135033344849944,
+    "max_skin_step_m": 0.0141913406550884,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 1.02166666666667,
+      "contacts": []
+    }
+  },
+  {
+    "action": "exit",
+    "doors": true,
+    "history": "Standing",
+    "seam_joints_m": 2.42573321429518e-07,
+    "seam_skin_m": 5.97906193888775e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "exit",
+    "doors": true,
+    "history": "Chair",
+    "seam_joints_m": 2.42573321429518e-07,
+    "seam_skin_m": 5.97906193888775e-07,
+    "seat": "passenger"
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 1.19209289550781e-07,
+    "door_target_motion_m": 0.316519871354103,
+    "doors": true,
+    "dt": 0.0166666666666667,
+    "max_joint_step_m": 0.0984379276633263,
+    "max_skin_step_m": 0.106148891150951,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.830000000000001,
+      "contacts": [
+        {
+          "error": 0.605656504631042,
+          "side": "l",
+          "target": "(-1.334277, 1.16, -0.123289)",
+          "weight": 0.450074074074066
+        }
+      ]
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 1.19209289550781e-07,
+    "door_target_motion_m": 0.316408760845661,
+    "doors": true,
+    "dt": 0.0333333333333333,
+    "max_joint_step_m": 0.189652368426323,
+    "max_skin_step_m": 0.204677075147629,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.846666666666667,
+      "contacts": [
+        {
+          "error": 0.698980271816254,
+          "side": "l",
+          "target": "(-1.335161, 1.16, -0.126247)",
+          "weight": 0.289360768175583
+        }
+      ]
+    }
+  },
+  {
+    "action": "exit",
+    "door_error_change_m": 1.78813934326172e-07,
+    "door_target_motion_m": 0.316547710448503,
+    "doors": true,
+    "dt": 0.00833333333333333,
+    "max_joint_step_m": 0.0494044497609138,
+    "max_skin_step_m": 0.0533686950802803,
+    "seat": "passenger",
+    "window": "boundary",
+    "worst_at": {
+      "clock": 0.829999999999999,
+      "contacts": [
+        {
+          "error": 0.605656266212463,
+          "side": "l",
+          "target": "(-1.334277, 1.16, -0.123289)",
+          "weight": 0.450074074074082
+        }
+      ]
+    }
+  }
+]

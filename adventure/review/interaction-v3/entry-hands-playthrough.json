@@ -1,0 +1,1185 @@
+{
+  "audio": "/tmp/monsoon-playthrough-73749/audio.wav",
+  "directory": "/tmp/monsoon-playthrough-73749",
+  "duration": 15.553938,
+  "failures": [],
+  "frames": [
+    {
+      "at": 0.023164,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00000.jpg"
+    },
+    {
+      "at": 0.105033,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00001.jpg"
+    },
+    {
+      "at": 0.169979,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00002.jpg"
+    },
+    {
+      "at": 0.261067,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00003.jpg"
+    },
+    {
+      "at": 0.340282,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00004.jpg"
+    },
+    {
+      "at": 0.414933,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00005.jpg"
+    },
+    {
+      "at": 0.482947,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00006.jpg"
+    },
+    {
+      "at": 0.554211,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00007.jpg"
+    },
+    {
+      "at": 0.618554,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00008.jpg"
+    },
+    {
+      "at": 0.683409,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00009.jpg"
+    },
+    {
+      "at": 0.751245,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00010.jpg"
+    },
+    {
+      "at": 0.820384,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00011.jpg"
+    },
+    {
+      "at": 0.888013,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00012.jpg"
+    },
+    {
+      "at": 0.957469,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00013.jpg"
+    },
+    {
+      "at": 1.033049,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00014.jpg"
+    },
+    {
+      "at": 1.100928,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00015.jpg"
+    },
+    {
+      "at": 1.178819,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00016.jpg"
+    },
+    {
+      "at": 1.259203,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00017.jpg"
+    },
+    {
+      "at": 1.337359,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00018.jpg"
+    },
+    {
+      "at": 1.408697,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00019.jpg"
+    },
+    {
+      "at": 1.483673,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00020.jpg"
+    },
+    {
+      "at": 1.549891,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00021.jpg"
+    },
+    {
+      "at": 1.617412,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00022.jpg"
+    },
+    {
+      "at": 1.69314,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00023.jpg"
+    },
+    {
+      "at": 1.769724,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00024.jpg"
+    },
+    {
+      "at": 1.852113,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00025.jpg"
+    },
+    {
+      "at": 1.947209,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00026.jpg"
+    },
+    {
+      "at": 2.021304,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00027.jpg"
+    },
+    {
+      "at": 2.104748,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00028.jpg"
+    },
+    {
+      "at": 2.176627,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00029.jpg"
+    },
+    {
+      "at": 2.24456,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00030.jpg"
+    },
+    {
+      "at": 2.570283,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00031.jpg"
+    },
+    {
+      "at": 2.655562,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00032.jpg"
+    },
+    {
+      "at": 2.731321,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00033.jpg"
+    },
+    {
+      "at": 3.030436,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00034.jpg"
+    },
+    {
+      "at": 3.13341,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00035.jpg"
+    },
+    {
+      "at": 3.207324,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00036.jpg"
+    },
+    {
+      "at": 3.281639,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00037.jpg"
+    },
+    {
+      "at": 3.360024,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00038.jpg"
+    },
+    {
+      "at": 3.442181,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00039.jpg"
+    },
+    {
+      "at": 3.713206,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00040.jpg"
+    },
+    {
+      "at": 3.795836,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00041.jpg"
+    },
+    {
+      "at": 3.870197,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00042.jpg"
+    },
+    {
+      "at": 3.942748,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00043.jpg"
+    },
+    {
+      "at": 4.022898,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00044.jpg"
+    },
+    {
+      "at": 4.099443,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00045.jpg"
+    },
+    {
+      "at": 4.169805,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00046.jpg"
+    },
+    {
+      "at": 4.253332,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00047.jpg"
+    },
+    {
+      "at": 4.340351,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00048.jpg"
+    },
+    {
+      "at": 4.413261,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00049.jpg"
+    },
+    {
+      "at": 4.638099,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00050.jpg"
+    },
+    {
+      "at": 4.716443,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00051.jpg"
+    },
+    {
+      "at": 4.790516,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00052.jpg"
+    },
+    {
+      "at": 4.866595,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00053.jpg"
+    },
+    {
+      "at": 4.939886,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00054.jpg"
+    },
+    {
+      "at": 5.012599,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00055.jpg"
+    },
+    {
+      "at": 5.082421,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00056.jpg"
+    },
+    {
+      "at": 5.146919,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00057.jpg"
+    },
+    {
+      "at": 5.212386,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00058.jpg"
+    },
+    {
+      "at": 5.280629,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00059.jpg"
+    },
+    {
+      "at": 5.349224,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00060.jpg"
+    },
+    {
+      "at": 5.418024,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00061.jpg"
+    },
+    {
+      "at": 5.486145,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00062.jpg"
+    },
+    {
+      "at": 5.556795,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00063.jpg"
+    },
+    {
+      "at": 5.629673,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00064.jpg"
+    },
+    {
+      "at": 5.708451,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00065.jpg"
+    },
+    {
+      "at": 5.779243,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00066.jpg"
+    },
+    {
+      "at": 5.854203,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00067.jpg"
+    },
+    {
+      "at": 5.936396,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00068.jpg"
+    },
+    {
+      "at": 6.000766,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00069.jpg"
+    },
+    {
+      "at": 6.10123,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00070.jpg"
+    },
+    {
+      "at": 6.169121,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00071.jpg"
+    },
+    {
+      "at": 6.235267,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00072.jpg"
+    },
+    {
+      "at": 6.318366,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00073.jpg"
+    },
+    {
+      "at": 6.387312,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00074.jpg"
+    },
+    {
+      "at": 6.608671,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00075.jpg"
+    },
+    {
+      "at": 6.703752,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00076.jpg"
+    },
+    {
+      "at": 6.782098,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00077.jpg"
+    },
+    {
+      "at": 6.859266,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00078.jpg"
+    },
+    {
+      "at": 6.941832,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00079.jpg"
+    },
+    {
+      "at": 7.01808,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00080.jpg"
+    },
+    {
+      "at": 7.084798,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00081.jpg"
+    },
+    {
+      "at": 7.155151,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00082.jpg"
+    },
+    {
+      "at": 7.399082,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00083.jpg"
+    },
+    {
+      "at": 7.481176,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00084.jpg"
+    },
+    {
+      "at": 7.550044,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00085.jpg"
+    },
+    {
+      "at": 7.626205,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00086.jpg"
+    },
+    {
+      "at": 7.696573,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00087.jpg"
+    },
+    {
+      "at": 7.775381,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00088.jpg"
+    },
+    {
+      "at": 7.846551,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00089.jpg"
+    },
+    {
+      "at": 7.918581,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00090.jpg"
+    },
+    {
+      "at": 7.987493,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00091.jpg"
+    },
+    {
+      "at": 8.239455,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00092.jpg"
+    },
+    {
+      "at": 8.330682,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00093.jpg"
+    },
+    {
+      "at": 8.402783,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00094.jpg"
+    },
+    {
+      "at": 8.478281,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00095.jpg"
+    },
+    {
+      "at": 8.551148,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00096.jpg"
+    },
+    {
+      "at": 8.628668,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00097.jpg"
+    },
+    {
+      "at": 8.702264,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00098.jpg"
+    },
+    {
+      "at": 8.781296,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00099.jpg"
+    },
+    {
+      "at": 8.85092,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00100.jpg"
+    },
+    {
+      "at": 9.072281,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00101.jpg"
+    },
+    {
+      "at": 9.154212,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00102.jpg"
+    },
+    {
+      "at": 9.229389,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00103.jpg"
+    },
+    {
+      "at": 9.297539,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00104.jpg"
+    },
+    {
+      "at": 9.376203,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00105.jpg"
+    },
+    {
+      "at": 9.443503,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00106.jpg"
+    },
+    {
+      "at": 9.51209,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00107.jpg"
+    },
+    {
+      "at": 9.584265,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00108.jpg"
+    },
+    {
+      "at": 9.655559,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00109.jpg"
+    },
+    {
+      "at": 9.738727,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00110.jpg"
+    },
+    {
+      "at": 9.810786,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00111.jpg"
+    },
+    {
+      "at": 9.878501,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00112.jpg"
+    },
+    {
+      "at": 9.946934,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00113.jpg"
+    },
+    {
+      "at": 10.015866,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00114.jpg"
+    },
+    {
+      "at": 10.087047,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00115.jpg"
+    },
+    {
+      "at": 10.157588,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00116.jpg"
+    },
+    {
+      "at": 10.225407,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00117.jpg"
+    },
+    {
+      "at": 10.291995,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00118.jpg"
+    },
+    {
+      "at": 10.35953,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00119.jpg"
+    },
+    {
+      "at": 10.427156,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00120.jpg"
+    },
+    {
+      "at": 10.494694,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00121.jpg"
+    },
+    {
+      "at": 10.567704,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00122.jpg"
+    },
+    {
+      "at": 10.635131,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00123.jpg"
+    },
+    {
+      "at": 10.701948,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00124.jpg"
+    },
+    {
+      "at": 10.770016,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00125.jpg"
+    },
+    {
+      "at": 10.843749,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00126.jpg"
+    },
+    {
+      "at": 10.928386,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00127.jpg"
+    },
+    {
+      "at": 10.999032,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00128.jpg"
+    },
+    {
+      "at": 11.072579,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00129.jpg"
+    },
+    {
+      "at": 11.150827,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00130.jpg"
+    },
+    {
+      "at": 11.234499,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00131.jpg"
+    },
+    {
+      "at": 11.309384,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00132.jpg"
+    },
+    {
+      "at": 11.386941,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00133.jpg"
+    },
+    {
+      "at": 11.462164,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00134.jpg"
+    },
+    {
+      "at": 11.544747,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00135.jpg"
+    },
+    {
+      "at": 11.615573,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00136.jpg"
+    },
+    {
+      "at": 11.68671,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00137.jpg"
+    },
+    {
+      "at": 11.756532,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00138.jpg"
+    },
+    {
+      "at": 11.824628,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00139.jpg"
+    },
+    {
+      "at": 11.896498,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00140.jpg"
+    },
+    {
+      "at": 11.971866,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00141.jpg"
+    },
+    {
+      "at": 12.053583,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00142.jpg"
+    },
+    {
+      "at": 12.125029,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00143.jpg"
+    },
+    {
+      "at": 12.191967,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00144.jpg"
+    },
+    {
+      "at": 12.277137,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00145.jpg"
+    },
+    {
+      "at": 12.342575,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00146.jpg"
+    },
+    {
+      "at": 12.424474,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00147.jpg"
+    },
+    {
+      "at": 12.488699,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00148.jpg"
+    },
+    {
+      "at": 12.557468,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00149.jpg"
+    },
+    {
+      "at": 12.624972,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00150.jpg"
+    },
+    {
+      "at": 12.69026,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00151.jpg"
+    },
+    {
+      "at": 12.7557,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00152.jpg"
+    },
+    {
+      "at": 12.824033,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00153.jpg"
+    },
+    {
+      "at": 12.888199,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00154.jpg"
+    },
+    {
+      "at": 12.961898,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00155.jpg"
+    },
+    {
+      "at": 13.186727,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00156.jpg"
+    },
+    {
+      "at": 13.277888,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00157.jpg"
+    },
+    {
+      "at": 13.345339,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00158.jpg"
+    },
+    {
+      "at": 13.418687,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00159.jpg"
+    },
+    {
+      "at": 13.503347,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00160.jpg"
+    },
+    {
+      "at": 13.593671,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00161.jpg"
+    },
+    {
+      "at": 13.665099,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00162.jpg"
+    },
+    {
+      "at": 13.731443,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00163.jpg"
+    },
+    {
+      "at": 13.806913,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00164.jpg"
+    },
+    {
+      "at": 13.876638,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00165.jpg"
+    },
+    {
+      "at": 13.948545,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00166.jpg"
+    },
+    {
+      "at": 14.016707,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00167.jpg"
+    },
+    {
+      "at": 14.081139,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00168.jpg"
+    },
+    {
+      "at": 14.151216,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00169.jpg"
+    },
+    {
+      "at": 14.230084,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00170.jpg"
+    },
+    {
+      "at": 14.297999,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00171.jpg"
+    },
+    {
+      "at": 14.365914,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00172.jpg"
+    },
+    {
+      "at": 14.433042,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00173.jpg"
+    },
+    {
+      "at": 14.499392,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00174.jpg"
+    },
+    {
+      "at": 14.563819,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00175.jpg"
+    },
+    {
+      "at": 14.639126,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00176.jpg"
+    },
+    {
+      "at": 14.708574,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00177.jpg"
+    },
+    {
+      "at": 14.800566,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00178.jpg"
+    },
+    {
+      "at": 14.868043,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00179.jpg"
+    },
+    {
+      "at": 14.940327,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00180.jpg"
+    },
+    {
+      "at": 15.008773,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00181.jpg"
+    },
+    {
+      "at": 15.083376,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00182.jpg"
+    },
+    {
+      "at": 15.152115,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00183.jpg"
+    },
+    {
+      "at": 15.223735,
+      "file": "/tmp/monsoon-playthrough-73749/frame-00184.jpg"
+    }
+  ],
+  "observations": [
+    {
+      "cloth_profile": "enter_driver",
+      "grips": {},
+      "joints": {
+        "l": {
+          "ankle": "(-0.214701, 0.576336, 0.940762)",
+          "forward_bend_m": 0.294422000646591,
+          "hip": "(-0.225696, 1.047285, 1.126893)",
+          "knee": "(-0.261026, 0.936927, 0.743792)"
+        },
+        "r": {
+          "ankle": "(-0.019709, 0.580806, 1.031808)",
+          "forward_bend_m": 0.324448615312576,
+          "hip": "(-0.016141, 1.036674, 1.126847)",
+          "knee": "(0.022415, 0.887334, 0.757518)"
+        }
+      },
+      "label": "first-step",
+      "mode": 1,
+      "progress": 0.297979857043496
+    },
+    {
+      "cloth_profile": "enter_driver",
+      "grips": {},
+      "joints": {
+        "l": {
+          "ankle": "(-0.214701, 0.576336, 0.940763)",
+          "forward_bend_m": 0.130430996417999,
+          "hip": "(-0.226213, 1.33989, 1.035432)",
+          "knee": "(-0.23656, 0.980983, 0.858593)"
+        },
+        "r": {
+          "ankle": "(-0.039701, 0.576645, 0.940762)",
+          "forward_bend_m": 0.144674256443977,
+          "hip": "(-0.016658, 1.329279, 1.035387)",
+          "knee": "(-0.009948, 0.977631, 0.844357)"
+        }
+      },
+      "label": "upright-on-peg",
+      "mode": 1,
+      "progress": 0.450182694700242
+    },
+    {
+      "cloth_profile": "enter_driver",
+      "grips": {},
+      "joints": {
+        "l": {
+          "ankle": "(-0.079939, 0.711087, 0.58132)",
+          "forward_bend_m": 0.303741902112961,
+          "hip": "(-0.288445, 0.98575, 0.418218)",
+          "knee": "(-0.073523, 0.756449, 0.170381)"
+        },
+        "r": {
+          "ankle": "(-0.039701, 0.576645, 0.940762)",
+          "forward_bend_m": 0.239908173680305,
+          "hip": "(-0.147536, 0.98561, 0.573687)",
+          "knee": "(0.194096, 0.831835, 0.71452)"
+        }
+      },
+      "label": "blue-inside",
+      "mode": 1,
+      "progress": 0.699537828881407
+    },
+    {
+      "cloth_profile": "enter_driver",
+      "grips": {},
+      "joints": {
+        "l": {
+          "ankle": "(0.038619, 0.712921, 0.191323)",
+          "forward_bend_m": 0.183978825807571,
+          "hip": "(-0.279096, 0.971497, 0.267578)",
+          "knee": "(0.053413, 1.115339, 0.097458)"
+        },
+        "r": {
+          "ankle": "(0.026399, 0.711563, 0.512172)",
+          "forward_bend_m": 0.188429325819016,
+          "hip": "(-0.278094, 0.971664, 0.477399)",
+          "knee": "(0.051999, 1.093689, 0.668035)"
+        }
+      },
+      "label": "red-enters-last",
+      "mode": 1,
+      "progress": 0.957438495007944
+    },
+    {
+      "cloth_profile": "driver",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": 0.0,
+        "auxiliary_readiness": 0.0,
+        "forced_anchor": "",
+        "l": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.520833333333333,
+          "planted": true,
+          "point": "(-0.204, 0.025, 0.0)",
+          "radial": "(-1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, 1.0)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.145833333333333,
+          "planted": true,
+          "point": "(0.204, 0.025, 0.0)",
+          "radial": "(1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, -1.0)"
+        },
+        "replant_l": 1.0,
+        "replant_r": 1.0,
+        "wheel_angle": 0.0
+      },
+      "joints": {
+        "l": {
+          "ankle": "(0.038619, 0.712921, 0.191323)",
+          "forward_bend_m": 0.18280154466629,
+          "hip": "(-0.281322, 0.971493, 0.267578)",
+          "knee": "(0.051134, 1.115406, 0.097414)"
+        },
+        "r": {
+          "ankle": "(0.030928, 0.711617, 0.50132)",
+          "forward_bend_m": 0.194485604763031,
+          "hip": "(-0.28032, 0.97166, 0.477399)",
+          "knee": "(0.059195, 1.097075, 0.648263)"
+        }
+      },
+      "label": "interior-neutral",
+      "mode": 2,
+      "progress": 0.999999897144324
+    },
+    {
+      "cloth_profile": "driver",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": 0.0,
+        "auxiliary_readiness": 0.0,
+        "forced_anchor": "",
+        "l": {
+          "curl": 0.8,
+          "direction": "(0.717356, 0.0, -0.696707)",
+          "grip": 1.0,
+          "hand_angle": -0.799999999999999,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.1875,
+          "planted": true,
+          "point": "(-0.142128, 0.025, -0.146341)",
+          "radial": "(-0.696707, 0.0, -0.717356)",
+          "release": 0.0,
+          "tangent": "(-0.717356, 0.0, 0.696707)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.25,
+          "direction": "(-0.627497, 0.0, -0.778619)",
+          "grip": 0.0,
+          "hand_angle": 0.678334045410155,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.8125,
+          "planted": false,
+          "point": "(0.207522, 0.087526, -0.167244)",
+          "radial": "(0.778619, 0.0, -0.627497)",
+          "release": 0.4375,
+          "tangent": "(-0.627497, 0.0, -0.778619)"
+        },
+        "replant_l": 0.0,
+        "replant_r": 0.0,
+        "wheel_angle": 6.4
+      },
+      "joints": {
+        "l": {
+          "ankle": "(0.038619, 0.712921, 0.191323)",
+          "forward_bend_m": 0.18280154466629,
+          "hip": "(-0.281322, 0.971493, 0.267578)",
+          "knee": "(0.051134, 1.115406, 0.097414)"
+        },
+        "r": {
+          "ankle": "(0.030928, 0.711617, 0.50132)",
+          "forward_bend_m": 0.194485604763031,
+          "hip": "(-0.28032, 0.97166, 0.477399)",
+          "knee": "(0.059195, 1.097075, 0.648263)"
+        }
+      },
+      "label": "interior-left",
+      "mode": 2,
+      "progress": 0.999999897144324
+    },
+    {
+      "cloth_profile": "driver",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": -20.4660472234368,
+        "auxiliary_readiness": 0.0,
+        "forced_anchor": "",
+        "l": {
+          "curl": 0.260796213681173,
+          "direction": "(0.909517, 0.0, -0.415668)",
+          "grip": 0.0196294794203148,
+          "hand_angle": -1.14211955250358,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.906428,
+          "planted": false,
+          "point": "(-0.100896, 0.063733, -0.22077)",
+          "radial": "(-0.415668, 0.0, -0.909517)",
+          "release": 0.719284,
+          "tangent": "(-0.909517, 0.0, 0.415668)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.8,
+          "direction": "(-0.798878, 0.0, -0.601493)",
+          "grip": 1.0,
+          "hand_angle": 0.9254272,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.531428,
+          "planted": true,
+          "point": "(0.122705, 0.025, -0.162971)",
+          "radial": "(0.601493, 0.0, -0.798878)",
+          "release": 0.0,
+          "tangent": "(-0.798878, 0.0, -0.601493)"
+        },
+        "replant_l": 0.0,
+        "replant_r": 0.0,
+        "wheel_angle": -3.8745728
+      },
+      "joints": {
+        "l": {
+          "ankle": "(0.038619, 0.712921, 0.191323)",
+          "forward_bend_m": 0.18280154466629,
+          "hip": "(-0.281322, 0.971493, 0.267578)",
+          "knee": "(0.051134, 1.115406, 0.097414)"
+        },
+        "r": {
+          "ankle": "(0.030928, 0.711617, 0.50132)",
+          "forward_bend_m": 0.194485604763031,
+          "hip": "(-0.28032, 0.97166, 0.477399)",
+          "knee": "(0.059195, 1.097075, 0.648263)"
+        }
+      },
+      "label": "interior-right",
+      "mode": 2,
+      "progress": 0.999999897144324
+    },
+    {
+      "cloth_profile": "driver",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": 0.0,
+        "auxiliary_readiness": 1.0,
+        "forced_anchor": "r",
+        "l": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.520833333333333,
+          "planted": true,
+          "point": "(-0.204, 0.025, 0.0)",
+          "radial": "(-1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, 1.0)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.145833333333333,
+          "planted": true,
+          "point": "(0.204, 0.025, 0.0)",
+          "radial": "(1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, -1.0)"
+        },
+        "replant_l": 0.499655555555556,
+        "replant_r": 1.0,
+        "wheel_angle": 0.0
+      },
+      "joints": {
+        "l": {
+          "ankle": "(0.038619, 0.712921, 0.191323)",
+          "forward_bend_m": 0.18280154466629,
+          "hip": "(-0.281322, 0.971493, 0.267578)",
+          "knee": "(0.051134, 1.115406, 0.097414)"
+        },
+        "r": {
+          "ankle": "(0.030928, 0.711617, 0.50132)",
+          "forward_bend_m": 0.194485604763031,
+          "hip": "(-0.28032, 0.97166, 0.477399)",
+          "knee": "(0.059195, 1.097075, 0.648263)"
+        }
+      },
+      "label": "interior-gear",
+      "mode": 2,
+      "progress": 0.999999897144324
+    },
+    {
+      "cloth_profile": "exit_driver",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": 0.0,
+        "auxiliary_readiness": 0.0,
+        "forced_anchor": "",
+        "l": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.520833333333333,
+          "planted": true,
+          "point": "(-0.204, 0.025, 0.0)",
+          "radial": "(-1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, 1.0)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.145833333333333,
+          "planted": true,
+          "point": "(0.204, 0.025, 0.0)",
+          "radial": "(1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, -1.0)"
+        },
+        "replant_l": 1.0,
+        "replant_r": 1.0,
+        "wheel_angle": 0.0
+      },
+      "joints": {
+        "l": {
+          "ankle": "(-0.214701, 0.576335, 0.940763)",
+          "forward_bend_m": 0.292592644691467,
+          "hip": "(-0.225474, 0.921751, 1.165549)",
+          "knee": "(-0.268048, 0.94841, 0.768472)"
+        },
+        "r": {
+          "ankle": "(-0.019317, 0.358788, 1.128425)",
+          "forward_bend_m": 0.295397520065308,
+          "hip": "(-0.015919, 0.91114, 1.165503)",
+          "knee": "(0.018071, 0.664279, 0.852297)"
+        }
+      },
+      "label": "exit-forward-knee",
+      "mode": 3,
+      "progress": 0.26904818130694
+    },
+    {
+      "cloth_profile": "",
+      "grips": {
+        "anchor_ready": true,
+        "angular_velocity": 0.0,
+        "auxiliary_readiness": 0.0,
+        "forced_anchor": "",
+        "l": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.520833333333333,
+          "planted": true,
+          "point": "(-0.204, 0.025, 0.0)",
+          "radial": "(-1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, 1.0)"
+        },
+        "left_support": false,
+        "r": {
+          "curl": 0.8,
+          "direction": "(0.0, 0.0, -1.0)",
+          "grip": 1.0,
+          "hand_angle": 0.0,
+          "normal": "(0.0, 1.0, 0.0)",
+          "phase": 0.145833333333333,
+          "planted": true,
+          "point": "(0.204, 0.025, 0.0)",
+          "radial": "(1.0, 0.0, 0.0)",
+          "release": 0.0,
+          "tangent": "(0.0, 0.0, -1.0)"
+        },
+        "replant_l": 1.0,
+        "replant_r": 1.0,
+        "wheel_angle": 0.0
+      },
+      "joints": {
+        "l": {
+          "ankle": "(-0.363605, 0.061755, 1.466658)",
+          "forward_bend_m": 0.0201145689934492,
+          "hip": "(-0.295827, 0.871407, 1.486487)",
+          "knee": "(-0.327835, 0.473567, 1.45662)"
+        },
+        "r": {
+          "ankle": "(0.00628, 0.061722, 1.491655)",
+          "forward_bend_m": 0.0624686218798161,
+          "hip": "(-0.086291, 0.860426, 1.486486)",
+          "knee": "(-0.04242, 0.467135, 1.426558)"
+        }
+      },
+      "label": "on-foot",
+      "mode": 0,
+      "progress": 0.000024368719283574
+    }
+  ],
+  "scope": "Live driver entry, steering, gear selection and exit with the fitted mundu. Actor staged at doorway.",
+  "stages": [
+    {
+      "label": "Driver entry · blue foot first",
+      "time": 0.000003
+    },
+    {
+      "label": "Interior hand contact",
+      "time": 6.054624
+    },
+    {
+      "label": "Driver exit · reverse support order",
+      "time": 9.620817
+    }
+  ]
+}

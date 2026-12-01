@@ -1,0 +1,78 @@
+[
+  {
+    "profile": "Vault-folded",
+    "sampled_frames": 361,
+    "skin_edge_crossings": 604417,
+    "visible_edge_crossings": 40407,
+    "examples": [
+      [
+        24,
+        4301,
+        4399
+      ],
+      [
+        25,
+        4301,
+        4399
+      ],
+      [
+        26,
+        4301,
+        4399
+      ],
+      [
+        27,
+        4301,
+        4399
+      ],
+      [
+        27,
+        4302,
+        4400
+      ],
+      [
+        28,
+        4302,
+        4399
+      ]
+    ]
+  },
+  {
+    "profile": "Vault-long",
+    "sampled_frames": 361,
+    "skin_edge_crossings": 469781,
+    "visible_edge_crossings": 42041,
+    "examples": [
+      [
+        0,
+        322,
+        420
+      ],
+      [
+        0,
+        3463,
+        3560
+      ],
+      [
+        0,
+        323,
+        421
+      ],
+      [
+        0,
+        322,
+        419
+      ],
+      [
+        0,
+        3462,
+        3560
+      ],
+      [
+        0,
+        323,
+        420
+      ]
+    ]
+  }
+]

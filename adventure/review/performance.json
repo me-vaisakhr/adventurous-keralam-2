@@ -1,0 +1,45 @@
+{
+  "driving_chase": {
+    "average_fps": 59.7,
+    "draw_calls": 2521,
+    "frames": 239,
+    "median_frame_ms": 17.2,
+    "p95_frame_ms": 22.4
+  },
+  "driving_interior": {
+    "average_fps": 59.8,
+    "draw_calls": 2882,
+    "frames": 240,
+    "median_frame_ms": 16.8,
+    "p95_frame_ms": 22.2
+  },
+  "environment": {
+    "captures_during_measurement": false,
+    "godot": "4.7.2-stable (official)",
+    "gpu": "Apple M3 Pro (Apple9)",
+    "renderer": "Forward+ / Metal",
+    "sample_seconds": 4,
+    "viewport": "(1440, 900)"
+  },
+  "on_foot_walking": {
+    "average_fps": 59.8,
+    "draw_calls": 3019,
+    "frames": 240,
+    "median_frame_ms": 16.7,
+    "p95_frame_ms": 19.2
+  },
+  "rain_interior": {
+    "average_fps": 55.7,
+    "draw_calls": 3146,
+    "frames": 223,
+    "median_frame_ms": 13.6,
+    "p95_frame_ms": 26.2
+  },
+  "rain_on_foot": {
+    "average_fps": 59.0,
+    "draw_calls": 2022,
+    "frames": 236,
+    "median_frame_ms": 13.3,
+    "p95_frame_ms": 25.8
+  }
+}

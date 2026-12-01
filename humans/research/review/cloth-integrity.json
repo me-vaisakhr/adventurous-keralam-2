@@ -1,0 +1,22 @@
+[
+  {
+    "label": "Walk",
+    "raw_loop_rms_m": 0.019306554362769696,
+    "maximum_raw_endpoint_difference_m": 0.0820844889780616,
+    "contact_corrections": 1063,
+    "maximum_contact_correction_m": 0.02113319375976101,
+    "loop_endpoint_rms_m": 0,
+    "shirt_layer_corrections": 39133,
+    "maximum_shirt_layer_correction_m": 0.03746854532688408
+  },
+  {
+    "label": "Jog",
+    "raw_loop_rms_m": 0.014782954729895784,
+    "maximum_raw_endpoint_difference_m": 0.07245349423735384,
+    "contact_corrections": 405,
+    "maximum_contact_correction_m": 0.014936423030712513,
+    "loop_endpoint_rms_m": 0,
+    "shirt_layer_corrections": 63161,
+    "maximum_shirt_layer_correction_m": 0.05119174590546388
+  }
+]

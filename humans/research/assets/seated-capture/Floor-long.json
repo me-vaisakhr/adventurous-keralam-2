@@ -1,0 +1,79 @@
+{
+  "label": "Floor",
+  "file": "seated-capture/floor-long.bin",
+  "cols": 97,
+  "rows": 49,
+  "frames": 271,
+  "duration": 4.5,
+  "folded": false,
+  "inner_columns": 0,
+  "kara_at_start": false,
+  "secured_wrap": true,
+  "construction": "open-rectangular-wrap",
+  "loop": false,
+  "solver": "Authored static open-sheet drape with 2% local rest ease, weak retention guides and body contacts",
+  "motion_digest": "18ff97d9c30efcf77474aa1cbf9f8cfa0b00391c11a2e0c995ac424f44e98deb",
+  "static_pose_digest": "3e6dee1cb4846741adfa943be7814c61dc6645734e358d3055d56ebde6fe5a7b",
+  "capture": {
+    "dataset": "Database Covering the Previously Excluded Daily Life Activities",
+    "doi": "10.48623/aperta.252313",
+    "license": "CC-BY-4.0",
+    "file": "S0055_M_A27_B25_CLS_S.bvh",
+    "frame": 646,
+    "frame_time": 0.01,
+    "source_sha256": "aed7aae6ee88ec4fff7508d3b2f079a942e8072d5de6efe5018b15f4cbab20f7",
+    "adaptation": "Actor-length retargeting; ground alignment; hands fitted separately",
+    "contact_cleanup": {
+      "pole_offsets": {
+        "l": [
+          0.029999999329447746,
+          -0.019999999552965164,
+          0.11999999731779099
+        ],
+        "r": [
+          -0.029999999329447746,
+          0.019999999552965164,
+          0.05999999865889549
+        ]
+      },
+      "ankle_offsets": {
+        "l": [
+          0.029999999329447746,
+          -0.05000000074505806,
+          0.0
+        ],
+        "r": [
+          -0.029999999329447746,
+          0.05000000074505806,
+          0.0
+        ]
+      },
+      "foot_orientations_preserved": true,
+      "skin_intersections": 0,
+      "source_sha256": "e5306382cb1b58ac6985d70654cc3d761f5f11c3c764c389cba27c4b5fa4163b"
+    },
+    "floor_support": {
+      "source_sha256": "ba9914f60b06ac0b1a9a4d3044fe53ce242a08e8660b72ee1a960869d4c8cec7",
+      "skin_intersections": 0,
+      "constraint": "Gluteal contact patch and nonpenetrating fixed ankle targets"
+    }
+  },
+  "actor_asset": "seated-capture-long.glb",
+  "animation_key": "SeatedFull",
+  "unpressed_file": "seated-capture/floor-long-unpressed.bin",
+  "static_pose_phase": 0.85,
+  "static_drape": true,
+  "total_mass_kg": 0.45,
+  "physical_hem_border": true,
+  "experimental": true,
+  "rest_metric": "authored seated surface plus 2% local ease",
+  "max_contact_projection_m": 0.025000003795139204,
+  "max_shape_offset_m": 0.08094055817507914,
+  "drape_source_sha256": "d2aa6dedc4f3fa1f16682ee536a4c7d2cebdc89b243a23f1007e1afb2aa42a05",
+  "hand_pressure_limit_m": 0.006,
+  "hand_pressure_actual_m": 0.00016543269157409668,
+  "hand_fit_source_sha256": "1bc08b5d35663ec2255a7ea652d892581969e253f3fee7a1117799c93bd393fa",
+  "cloth_binary_sha256": "c57332d1643fc5532e25f8f9c6c01d4a8bfc93da9dad68dde2d74f328c2c56f8",
+  "static_actor": true,
+  "static_pose_file": "seated-capture/pose-long.json"
+}

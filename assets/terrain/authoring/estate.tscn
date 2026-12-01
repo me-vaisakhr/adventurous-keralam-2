@@ -1,0 +1,11 @@
+[gd_scene load_steps=3 format=3]
+
+[ext_resource type="Terrain3DAssets" path="res://assets/terrain/authoring/estate_assets.res" id="assets"]
+[ext_resource type="Terrain3DMaterial" path="res://assets/terrain/authoring/estate_material.tres" id="mat"]
+
+[node name="NorthernEstate" type="Terrain3D"]
+region_size = 64
+data_directory = "res://assets/terrain/authoring/regions"
+material = ExtResource("mat")
+assets = ExtResource("assets")
+collision_mode = 0

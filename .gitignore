@@ -1,0 +1,14 @@
+.godot/
+logs/
+jeep-progress.json
+jeep-progress.json.tmp
+
+# Machine-local play sessions and generated artifacts
+*progress*.json
+*progress*.json.tmp
+.DS_Store
+__pycache__/
+*.pyc
+.env
+.env.local
+/build/web/

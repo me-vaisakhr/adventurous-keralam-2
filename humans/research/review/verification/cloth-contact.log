@@ -1,0 +1,22 @@
+00:00.880  blend            | Read blend: "/Users/vaisakhrkrishnan/Documents/Codex/2026-11-23/i-fo/outputs/monsoon-jeep/humans/research/source/study-motion.blend"
+[INFO ] services.locationservice ...............: Not adding link to MakeHuman user data, since neither explicit path nor auto-discovery is set in preferences.
+[INFO ] mpfb.init ..............................: Build info 20260722
+[INFO ] mpfb.init ..............................: MPFB initialization has finished.
+BlenderMCP addon registered
+Reloading external rigs...
+Reloading external metarigs...
+MUNDU_STRIDE_ADAPTED Walk 69
+WALK_POSTURE {'source_mean_trunk_lean_degrees': 6.831104621389849, 'backward_spine_adjustment_degrees': 4.850837175956631, 'head_lift_degrees': 12.000000000000002, 'purpose': 'Relaxed upright walking; authored adjustment, not unmodified capture'}
+SHIRT_HEM_BINDING corrected 179 vertices
+LOWER_CLOTH_COLLIDER 3831 anatomical vertices; hand collision excluded
+CONTACT_DIAGNOSTIC Walk raw rms 0.019306554362769696 raw max delta 0.0820844889780616 false inside 4 worst {'frame': 40, 'vertex': 4683, 'from': [0.09634766727685928, -0.21177762746810913, 0.11510655283927917], 'to': [0.11193034797906876, -0.22595858573913574, 0.11674739420413971], 'signed': -0.02012821816606447}
+SHIRT_LAYER_DIAGNOSTIC Walk 0.03746854532688408 {'frame': 39, 'row': 5, 'column': 68, 'from': [-0.13066323101520538, 0.12344435602426529, 0.860870361328125], 'to': [-0.10432682931423187, 0.09679316729307175, 0.860870361328125]}
+CLOTH_CONDITIONED {'label': 'Walk', 'raw_loop_rms_m': 0.019306554362769696, 'maximum_raw_endpoint_difference_m': 0.0820844889780616, 'contact_corrections': 1063, 'maximum_contact_correction_m': 0.02113319375976101, 'loop_endpoint_rms_m': 0, 'shirt_layer_corrections': 39133, 'maximum_shirt_layer_correction_m': 0.03746854532688408}
+CONTACT_DIAGNOSTIC Jog raw rms 0.014782954729895784 raw max delta 0.07245349423735384 false inside 0 worst {'frame': 29, 'vertex': 1714, 'from': [-0.11038675159215927, 0.018346618860960007, 0.6790396571159363], 'to': [-0.12322491407394409, 0.012244878336787224, 0.6744519472122192], 'signed': -0.013929110486060381}
+SHIRT_LAYER_DIAGNOSTIC Jog 0.05119174590546388 {'frame': 31, 'row': 43, 'column': 32, 'from': [0.031099485233426094, 0.14795440435409546, 0.8897748589515686], 'to': [0.024954356253147125, 0.09713283181190491, 0.8897748589515686]}
+CLOTH_CONDITIONED {'label': 'Jog', 'raw_loop_rms_m': 0.014782954729895784, 'maximum_raw_endpoint_difference_m': 0.07245349423735384, 'contact_corrections': 405, 'maximum_contact_correction_m': 0.014936423030712513, 'loop_endpoint_rms_m': 0, 'shirt_layer_corrections': 63161, 'maximum_shirt_layer_correction_m': 0.05119174590546388}
+CLOTH_CONDITIONING_READY
+BlenderMCP addon unregistered
+Blender 5.2.0 LTS (hash fbe6228777e7 built 2026-07-14 01:31:22)
+
+Blender quit

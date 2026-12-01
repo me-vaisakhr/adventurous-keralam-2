@@ -1,0 +1,57 @@
+{
+  "status": "entry_knees_and_steering_hands_verified; garment_fit_incomplete",
+  "sources_sha256": {
+    "boarding": "8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729",
+    "person": "4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574",
+    "director": "52a0d57d1ebe23b6bc841c8ac13a35a21b001062be3546acb63b87dc8b37c883",
+    "grips": "edc8a1e1c3422d0486e10dd300af4a83ccb14f4761b38c942f7cf6ad6c32f779"
+  },
+  "reference_review": {
+    "driver_order": "BLUE/anatomical left peg and cabin first; RED/right supports until seated, then enters last. Exit reverses support phases.",
+    "knee_correction": "Anatomical forward bend planes replace backward world-down/sweeping poles; earlier coordinated pelvis and foot rotation prevents crossed ankles."
+  },
+  "checks": {
+    "natural_boarding": {
+      "passed": true,
+      "checks": 92,
+      "sampled_phases_per_seat": 181,
+      "seats": [
+        "driver",
+        "passenger"
+      ],
+      "backward_knees": 0,
+      "crossed_ankles": 0,
+      "minimum_wheel_clearance_m": 0.00555750179291,
+      "evidence": "natural-boarding/validation.json"
+    },
+    "controller_arm_handoff": {
+      "passed": true,
+      "checks": 156,
+      "failures": 0,
+      "evidence": "arm-controller-final/summary.json",
+      "scope": "Actual director lifecycle, both seats, reverse exit, moving door and pillar contacts; 30/60/120 Hz arm continuity."
+    },
+    "native_entry_exit_controller": {
+      "passed": true,
+      "failures": [],
+      "evidence": "entry-hands-playthrough.json",
+      "scope": "Actual native game entering and exiting; actor staged at doorway. Interior neutral hand visibility confirmed. This harness did not establish nonzero A/D steering and is not used as held-turn proof."
+    },
+    "native_held_steering_visibility": {
+      "passed": true,
+      "captures": 7,
+      "evidence": "driving-visibility/final/evidence.json",
+      "scope": "Actual interior CameraRig/first-person body; staged neutral, held 1.6 rad turn, ignition, gear and parking-brake pose states."
+    }
+  },
+  "approved_supported_cloth_assets": false,
+  "pending": [
+    "Mundu/skin clipping and garment fit during seat descent and exit; no accepted supported cloth bake installed.",
+    "Existing high/splayed steady driving lower-body posture needs a separate seated-fit review."
+  ],
+  "superseded_evidence": {
+    "file": "validation-pre-natural-boarding.json",
+    "scope": "Earlier v3 checks and old body/cache inputs. Old supported boarding exports do not describe the corrected knees; regenerate before cloth acceptance."
+  },
+  "scope": "This update repairs backward entry/exit knees and steering/auxiliary hand contact. It does not certify complete cloth or all game systems."
+}

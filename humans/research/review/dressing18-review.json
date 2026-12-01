@@ -1,0 +1,30 @@
+{
+  "status": "WIP; not accepted",
+  "actions": [
+    "Wear",
+    "Fold",
+    "Unfold"
+  ],
+  "references": [
+    "work/humans/research/mundu-video/actual-wearing-sequence.jpg",
+    "work/humans/research/mundu-fold-video/white-red-method.jpg",
+    "work/humans/research/mundu-fold-video/dark-method.jpg"
+  ],
+  "provenance": "Authored choreography from saved reference frames; not motion capture",
+  "passes": [
+    "Data dimensions and 30 fps action/cache clocks",
+    "Actual held material matches skin contacts within floating-point tolerance",
+    "Temporal motion bound below 10 cm per frame",
+    "Fold/unfold radial silhouette below 27 cm",
+    "699 native hand holds, maximum wrist bend 16.93 degrees",
+    "Three shirt sleeve variants retain DressingLift and facial morph controls"
+  ],
+  "failed": [
+    "Actual rendered skin, shorts, shirt and self-intersection audit",
+    "Front gather rises too high at intermediate material regrips",
+    "Front tuck and shoulder posture still require reference correction"
+  ],
+  "accepted_previews_modified": false,
+  "runtime": "Preview mundu dressing WIP.command",
+  "cache_contact_validated": false
+}

@@ -1,0 +1,27 @@
+{
+  "revision": 16,
+  "scope": "Fixed adult study: relaxed/crossed arms and the forward/reverse crossing path",
+  "samples": 161,
+  "shirt_styles": [
+    "long",
+    "rolled",
+    "short"
+  ],
+  "detected_surface_intersections": 0,
+  "checks": [
+    "hand/opposite arm",
+    "hand/all shirt styles",
+    "finger/finger within each hand"
+  ],
+  "sleeve_gap_m": {
+    "left": 0.0060569653,
+    "right": 0.0032880416
+  },
+  "native_max_joint_step_radians_per_frame": 0.11654123663902,
+  "native_finger_joints_animated": 30,
+  "assets": {
+    "standing-gestures.json": "6ffc57e61e75d47c9a65fe7eb62e718e60b96c28b96031ecd86f09e7bff0555b",
+    "crossed-transition.json": "2217ffa3cc1064d8303df39bb5416a5a824ce91158a5e5fefa73575fa02d3a8e",
+    "transition-actor-gestures.glb": "6e3e623b7de897e5e487fd0132bcd6567632def55ba7e37a248df21b168a4bb4"
+  }
+}

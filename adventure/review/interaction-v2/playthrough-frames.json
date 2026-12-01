@@ -1,0 +1,3438 @@
+{
+  "audio": "/tmp/monsoon-playthrough-26375/audio.wav",
+  "capture": "Native Forward+ real-time viewport and audio, live controller input, no teleports",
+  "directory": "/tmp/monsoon-playthrough-26375",
+  "duration": 64.449721,
+  "frames": [
+    {
+      "at": 0.171472,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00000.jpg"
+    },
+    {
+      "at": 0.258887,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00001.jpg"
+    },
+    {
+      "at": 0.343671,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00002.jpg"
+    },
+    {
+      "at": 0.412102,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00003.jpg"
+    },
+    {
+      "at": 0.477266,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00004.jpg"
+    },
+    {
+      "at": 0.542099,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00005.jpg"
+    },
+    {
+      "at": 0.607814,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00006.jpg"
+    },
+    {
+      "at": 0.674872,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00007.jpg"
+    },
+    {
+      "at": 0.739224,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00008.jpg"
+    },
+    {
+      "at": 0.808168,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00009.jpg"
+    },
+    {
+      "at": 0.872589,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00010.jpg"
+    },
+    {
+      "at": 0.939386,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00011.jpg"
+    },
+    {
+      "at": 1.005895,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00012.jpg"
+    },
+    {
+      "at": 1.072074,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00013.jpg"
+    },
+    {
+      "at": 1.443566,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00014.jpg"
+    },
+    {
+      "at": 1.511487,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00015.jpg"
+    },
+    {
+      "at": 1.575825,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00016.jpg"
+    },
+    {
+      "at": 1.6407,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00017.jpg"
+    },
+    {
+      "at": 1.723369,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00018.jpg"
+    },
+    {
+      "at": 1.789961,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00019.jpg"
+    },
+    {
+      "at": 1.856162,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00020.jpg"
+    },
+    {
+      "at": 1.925118,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00021.jpg"
+    },
+    {
+      "at": 1.989998,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00022.jpg"
+    },
+    {
+      "at": 2.055938,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00023.jpg"
+    },
+    {
+      "at": 2.122625,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00024.jpg"
+    },
+    {
+      "at": 2.189225,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00025.jpg"
+    },
+    {
+      "at": 2.256482,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00026.jpg"
+    },
+    {
+      "at": 2.324058,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00027.jpg"
+    },
+    {
+      "at": 2.393849,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00028.jpg"
+    },
+    {
+      "at": 2.472988,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00029.jpg"
+    },
+    {
+      "at": 2.540697,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00030.jpg"
+    },
+    {
+      "at": 2.606106,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00031.jpg"
+    },
+    {
+      "at": 2.672572,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00032.jpg"
+    },
+    {
+      "at": 2.738851,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00033.jpg"
+    },
+    {
+      "at": 2.805689,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00034.jpg"
+    },
+    {
+      "at": 2.87259,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00035.jpg"
+    },
+    {
+      "at": 3.232903,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00036.jpg"
+    },
+    {
+      "at": 3.29987,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00037.jpg"
+    },
+    {
+      "at": 3.374959,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00038.jpg"
+    },
+    {
+      "at": 3.455804,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00039.jpg"
+    },
+    {
+      "at": 3.522274,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00040.jpg"
+    },
+    {
+      "at": 3.58908,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00041.jpg"
+    },
+    {
+      "at": 3.655423,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00042.jpg"
+    },
+    {
+      "at": 3.722282,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00043.jpg"
+    },
+    {
+      "at": 3.788967,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00044.jpg"
+    },
+    {
+      "at": 3.855813,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00045.jpg"
+    },
+    {
+      "at": 3.922122,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00046.jpg"
+    },
+    {
+      "at": 3.98872,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00047.jpg"
+    },
+    {
+      "at": 4.05586,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00048.jpg"
+    },
+    {
+      "at": 4.122127,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00049.jpg"
+    },
+    {
+      "at": 4.189064,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00050.jpg"
+    },
+    {
+      "at": 4.255706,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00051.jpg"
+    },
+    {
+      "at": 4.32251,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00052.jpg"
+    },
+    {
+      "at": 4.388844,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00053.jpg"
+    },
+    {
+      "at": 4.455878,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00054.jpg"
+    },
+    {
+      "at": 4.522322,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00055.jpg"
+    },
+    {
+      "at": 4.588965,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00056.jpg"
+    },
+    {
+      "at": 4.655644,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00057.jpg"
+    },
+    {
+      "at": 4.722052,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00058.jpg"
+    },
+    {
+      "at": 4.789029,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00059.jpg"
+    },
+    {
+      "at": 4.855504,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00060.jpg"
+    },
+    {
+      "at": 4.924518,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00061.jpg"
+    },
+    {
+      "at": 4.991881,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00062.jpg"
+    },
+    {
+      "at": 5.056121,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00063.jpg"
+    },
+    {
+      "at": 5.12265,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00064.jpg"
+    },
+    {
+      "at": 5.189015,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00065.jpg"
+    },
+    {
+      "at": 5.256201,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00066.jpg"
+    },
+    {
+      "at": 5.322439,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00067.jpg"
+    },
+    {
+      "at": 5.389054,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00068.jpg"
+    },
+    {
+      "at": 5.455367,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00069.jpg"
+    },
+    {
+      "at": 5.522717,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00070.jpg"
+    },
+    {
+      "at": 5.588973,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00071.jpg"
+    },
+    {
+      "at": 5.655805,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00072.jpg"
+    },
+    {
+      "at": 5.722052,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00073.jpg"
+    },
+    {
+      "at": 5.789137,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00074.jpg"
+    },
+    {
+      "at": 5.855602,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00075.jpg"
+    },
+    {
+      "at": 5.922523,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00076.jpg"
+    },
+    {
+      "at": 5.9895,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00077.jpg"
+    },
+    {
+      "at": 6.055515,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00078.jpg"
+    },
+    {
+      "at": 6.122256,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00079.jpg"
+    },
+    {
+      "at": 6.18874,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00080.jpg"
+    },
+    {
+      "at": 6.25538,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00081.jpg"
+    },
+    {
+      "at": 6.322114,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00082.jpg"
+    },
+    {
+      "at": 6.389061,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00083.jpg"
+    },
+    {
+      "at": 6.747613,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00084.jpg"
+    },
+    {
+      "at": 6.814626,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00085.jpg"
+    },
+    {
+      "at": 6.889058,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00086.jpg"
+    },
+    {
+      "at": 6.955632,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00087.jpg"
+    },
+    {
+      "at": 7.022195,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00088.jpg"
+    },
+    {
+      "at": 7.088784,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00089.jpg"
+    },
+    {
+      "at": 7.155318,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00090.jpg"
+    },
+    {
+      "at": 7.222471,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00091.jpg"
+    },
+    {
+      "at": 7.288922,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00092.jpg"
+    },
+    {
+      "at": 7.355869,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00093.jpg"
+    },
+    {
+      "at": 7.422326,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00094.jpg"
+    },
+    {
+      "at": 7.489194,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00095.jpg"
+    },
+    {
+      "at": 7.555796,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00096.jpg"
+    },
+    {
+      "at": 7.622478,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00097.jpg"
+    },
+    {
+      "at": 7.689072,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00098.jpg"
+    },
+    {
+      "at": 7.75539,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00099.jpg"
+    },
+    {
+      "at": 7.822534,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00100.jpg"
+    },
+    {
+      "at": 7.888963,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00101.jpg"
+    },
+    {
+      "at": 7.956041,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00102.jpg"
+    },
+    {
+      "at": 8.022049,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00103.jpg"
+    },
+    {
+      "at": 8.089058,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00104.jpg"
+    },
+    {
+      "at": 8.155566,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00105.jpg"
+    },
+    {
+      "at": 8.222407,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00106.jpg"
+    },
+    {
+      "at": 8.288952,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00107.jpg"
+    },
+    {
+      "at": 8.355745,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00108.jpg"
+    },
+    {
+      "at": 8.422377,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00109.jpg"
+    },
+    {
+      "at": 8.488948,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00110.jpg"
+    },
+    {
+      "at": 8.555729,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00111.jpg"
+    },
+    {
+      "at": 8.622252,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00112.jpg"
+    },
+    {
+      "at": 8.689304,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00113.jpg"
+    },
+    {
+      "at": 8.755377,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00114.jpg"
+    },
+    {
+      "at": 8.822317,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00115.jpg"
+    },
+    {
+      "at": 8.88888,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00116.jpg"
+    },
+    {
+      "at": 8.955582,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00117.jpg"
+    },
+    {
+      "at": 9.022252,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00118.jpg"
+    },
+    {
+      "at": 9.088949,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00119.jpg"
+    },
+    {
+      "at": 9.155369,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00120.jpg"
+    },
+    {
+      "at": 9.222832,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00121.jpg"
+    },
+    {
+      "at": 9.289518,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00122.jpg"
+    },
+    {
+      "at": 9.355612,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00123.jpg"
+    },
+    {
+      "at": 9.422157,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00124.jpg"
+    },
+    {
+      "at": 9.488857,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00125.jpg"
+    },
+    {
+      "at": 9.555635,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00126.jpg"
+    },
+    {
+      "at": 9.62217,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00127.jpg"
+    },
+    {
+      "at": 9.689147,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00128.jpg"
+    },
+    {
+      "at": 9.755368,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00129.jpg"
+    },
+    {
+      "at": 9.822585,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00130.jpg"
+    },
+    {
+      "at": 9.888756,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00131.jpg"
+    },
+    {
+      "at": 9.956101,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00132.jpg"
+    },
+    {
+      "at": 10.021673,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00133.jpg"
+    },
+    {
+      "at": 10.088461,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00134.jpg"
+    },
+    {
+      "at": 10.155095,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00135.jpg"
+    },
+    {
+      "at": 10.221811,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00136.jpg"
+    },
+    {
+      "at": 10.288641,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00137.jpg"
+    },
+    {
+      "at": 10.354867,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00138.jpg"
+    },
+    {
+      "at": 10.421483,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00139.jpg"
+    },
+    {
+      "at": 10.48835,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00140.jpg"
+    },
+    {
+      "at": 10.554784,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00141.jpg"
+    },
+    {
+      "at": 10.621973,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00142.jpg"
+    },
+    {
+      "at": 10.688173,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00143.jpg"
+    },
+    {
+      "at": 10.755424,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00144.jpg"
+    },
+    {
+      "at": 10.822302,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00145.jpg"
+    },
+    {
+      "at": 10.888767,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00146.jpg"
+    },
+    {
+      "at": 10.955553,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00147.jpg"
+    },
+    {
+      "at": 11.022196,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00148.jpg"
+    },
+    {
+      "at": 11.088754,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00149.jpg"
+    },
+    {
+      "at": 11.155418,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00150.jpg"
+    },
+    {
+      "at": 11.22209,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00151.jpg"
+    },
+    {
+      "at": 11.288655,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00152.jpg"
+    },
+    {
+      "at": 11.355717,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00153.jpg"
+    },
+    {
+      "at": 11.422607,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00154.jpg"
+    },
+    {
+      "at": 11.489141,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00155.jpg"
+    },
+    {
+      "at": 11.555458,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00156.jpg"
+    },
+    {
+      "at": 11.622339,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00157.jpg"
+    },
+    {
+      "at": 11.688798,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00158.jpg"
+    },
+    {
+      "at": 11.755415,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00159.jpg"
+    },
+    {
+      "at": 11.822276,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00160.jpg"
+    },
+    {
+      "at": 11.888772,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00161.jpg"
+    },
+    {
+      "at": 11.95566,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00162.jpg"
+    },
+    {
+      "at": 12.022194,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00163.jpg"
+    },
+    {
+      "at": 12.088868,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00164.jpg"
+    },
+    {
+      "at": 12.155407,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00165.jpg"
+    },
+    {
+      "at": 12.222272,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00166.jpg"
+    },
+    {
+      "at": 12.291971,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00167.jpg"
+    },
+    {
+      "at": 12.373153,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00168.jpg"
+    },
+    {
+      "at": 12.443493,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00169.jpg"
+    },
+    {
+      "at": 12.522441,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00170.jpg"
+    },
+    {
+      "at": 12.589371,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00171.jpg"
+    },
+    {
+      "at": 12.655737,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00172.jpg"
+    },
+    {
+      "at": 12.722173,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00173.jpg"
+    },
+    {
+      "at": 12.788681,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00174.jpg"
+    },
+    {
+      "at": 12.855427,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00175.jpg"
+    },
+    {
+      "at": 12.922048,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00176.jpg"
+    },
+    {
+      "at": 12.988983,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00177.jpg"
+    },
+    {
+      "at": 13.056286,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00178.jpg"
+    },
+    {
+      "at": 13.12245,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00179.jpg"
+    },
+    {
+      "at": 13.188792,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00180.jpg"
+    },
+    {
+      "at": 13.255541,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00181.jpg"
+    },
+    {
+      "at": 13.322144,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00182.jpg"
+    },
+    {
+      "at": 13.388856,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00183.jpg"
+    },
+    {
+      "at": 13.456073,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00184.jpg"
+    },
+    {
+      "at": 13.52269,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00185.jpg"
+    },
+    {
+      "at": 13.589344,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00186.jpg"
+    },
+    {
+      "at": 13.65537,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00187.jpg"
+    },
+    {
+      "at": 13.722246,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00188.jpg"
+    },
+    {
+      "at": 13.788988,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00189.jpg"
+    },
+    {
+      "at": 13.855342,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00190.jpg"
+    },
+    {
+      "at": 13.922051,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00191.jpg"
+    },
+    {
+      "at": 13.98925,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00192.jpg"
+    },
+    {
+      "at": 14.055663,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00193.jpg"
+    },
+    {
+      "at": 14.122241,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00194.jpg"
+    },
+    {
+      "at": 14.189009,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00195.jpg"
+    },
+    {
+      "at": 14.255283,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00196.jpg"
+    },
+    {
+      "at": 14.322536,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00197.jpg"
+    },
+    {
+      "at": 14.389101,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00198.jpg"
+    },
+    {
+      "at": 14.45592,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00199.jpg"
+    },
+    {
+      "at": 14.522534,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00200.jpg"
+    },
+    {
+      "at": 14.589224,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00201.jpg"
+    },
+    {
+      "at": 14.655833,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00202.jpg"
+    },
+    {
+      "at": 14.722429,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00203.jpg"
+    },
+    {
+      "at": 14.789071,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00204.jpg"
+    },
+    {
+      "at": 14.855713,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00205.jpg"
+    },
+    {
+      "at": 14.922265,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00206.jpg"
+    },
+    {
+      "at": 14.98948,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00207.jpg"
+    },
+    {
+      "at": 15.055855,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00208.jpg"
+    },
+    {
+      "at": 15.122477,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00209.jpg"
+    },
+    {
+      "at": 15.188943,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00210.jpg"
+    },
+    {
+      "at": 15.255495,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00211.jpg"
+    },
+    {
+      "at": 15.322374,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00212.jpg"
+    },
+    {
+      "at": 15.405485,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00213.jpg"
+    },
+    {
+      "at": 15.473514,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00214.jpg"
+    },
+    {
+      "at": 15.539281,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00215.jpg"
+    },
+    {
+      "at": 15.605569,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00216.jpg"
+    },
+    {
+      "at": 15.671725,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00217.jpg"
+    },
+    {
+      "at": 15.739528,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00218.jpg"
+    },
+    {
+      "at": 15.805836,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00219.jpg"
+    },
+    {
+      "at": 15.872181,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00220.jpg"
+    },
+    {
+      "at": 15.938568,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00221.jpg"
+    },
+    {
+      "at": 16.00552,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00222.jpg"
+    },
+    {
+      "at": 16.071872,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00223.jpg"
+    },
+    {
+      "at": 16.139174,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00224.jpg"
+    },
+    {
+      "at": 16.49735,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00225.jpg"
+    },
+    {
+      "at": 16.568314,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00226.jpg"
+    },
+    {
+      "at": 16.638279,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00227.jpg"
+    },
+    {
+      "at": 16.70503,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00228.jpg"
+    },
+    {
+      "at": 16.771557,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00229.jpg"
+    },
+    {
+      "at": 16.838463,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00230.jpg"
+    },
+    {
+      "at": 16.904939,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00231.jpg"
+    },
+    {
+      "at": 16.971757,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00232.jpg"
+    },
+    {
+      "at": 17.038358,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00233.jpg"
+    },
+    {
+      "at": 17.105213,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00234.jpg"
+    },
+    {
+      "at": 17.171732,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00235.jpg"
+    },
+    {
+      "at": 17.238295,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00236.jpg"
+    },
+    {
+      "at": 17.305395,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00237.jpg"
+    },
+    {
+      "at": 17.371736,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00238.jpg"
+    },
+    {
+      "at": 17.438966,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00239.jpg"
+    },
+    {
+      "at": 17.505235,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00240.jpg"
+    },
+    {
+      "at": 17.571662,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00241.jpg"
+    },
+    {
+      "at": 17.638893,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00242.jpg"
+    },
+    {
+      "at": 17.705745,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00243.jpg"
+    },
+    {
+      "at": 17.771778,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00244.jpg"
+    },
+    {
+      "at": 17.839198,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00245.jpg"
+    },
+    {
+      "at": 17.905753,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00246.jpg"
+    },
+    {
+      "at": 17.972424,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00247.jpg"
+    },
+    {
+      "at": 18.038955,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00248.jpg"
+    },
+    {
+      "at": 18.105881,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00249.jpg"
+    },
+    {
+      "at": 18.17172,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00250.jpg"
+    },
+    {
+      "at": 18.239044,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00251.jpg"
+    },
+    {
+      "at": 18.30577,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00252.jpg"
+    },
+    {
+      "at": 18.372347,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00253.jpg"
+    },
+    {
+      "at": 18.438881,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00254.jpg"
+    },
+    {
+      "at": 18.505169,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00255.jpg"
+    },
+    {
+      "at": 18.57243,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00256.jpg"
+    },
+    {
+      "at": 18.639316,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00257.jpg"
+    },
+    {
+      "at": 18.705774,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00258.jpg"
+    },
+    {
+      "at": 18.772307,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00259.jpg"
+    },
+    {
+      "at": 18.838972,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00260.jpg"
+    },
+    {
+      "at": 18.905592,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00261.jpg"
+    },
+    {
+      "at": 18.972371,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00262.jpg"
+    },
+    {
+      "at": 19.039013,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00263.jpg"
+    },
+    {
+      "at": 19.105327,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00264.jpg"
+    },
+    {
+      "at": 19.172532,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00265.jpg"
+    },
+    {
+      "at": 19.238795,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00266.jpg"
+    },
+    {
+      "at": 19.305291,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00267.jpg"
+    },
+    {
+      "at": 19.37242,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00268.jpg"
+    },
+    {
+      "at": 19.438567,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00269.jpg"
+    },
+    {
+      "at": 19.505635,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00270.jpg"
+    },
+    {
+      "at": 19.572479,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00271.jpg"
+    },
+    {
+      "at": 19.639328,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00272.jpg"
+    },
+    {
+      "at": 19.704812,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00273.jpg"
+    },
+    {
+      "at": 19.772363,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00274.jpg"
+    },
+    {
+      "at": 19.839017,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00275.jpg"
+    },
+    {
+      "at": 19.905086,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00276.jpg"
+    },
+    {
+      "at": 19.986889,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00277.jpg"
+    },
+    {
+      "at": 20.065923,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00278.jpg"
+    },
+    {
+      "at": 20.143775,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00279.jpg"
+    },
+    {
+      "at": 20.215795,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00280.jpg"
+    },
+    {
+      "at": 20.286568,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00281.jpg"
+    },
+    {
+      "at": 20.359203,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00282.jpg"
+    },
+    {
+      "at": 20.437938,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00283.jpg"
+    },
+    {
+      "at": 20.517886,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00284.jpg"
+    },
+    {
+      "at": 20.595885,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00285.jpg"
+    },
+    {
+      "at": 20.678698,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00286.jpg"
+    },
+    {
+      "at": 20.76497,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00287.jpg"
+    },
+    {
+      "at": 20.848767,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00288.jpg"
+    },
+    {
+      "at": 20.930715,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00289.jpg"
+    },
+    {
+      "at": 21.013653,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00290.jpg"
+    },
+    {
+      "at": 21.095215,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00291.jpg"
+    },
+    {
+      "at": 21.182294,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00292.jpg"
+    },
+    {
+      "at": 21.268179,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00293.jpg"
+    },
+    {
+      "at": 21.357969,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00294.jpg"
+    },
+    {
+      "at": 21.444436,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00295.jpg"
+    },
+    {
+      "at": 21.532227,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00296.jpg"
+    },
+    {
+      "at": 21.623993,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00297.jpg"
+    },
+    {
+      "at": 21.716684,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00298.jpg"
+    },
+    {
+      "at": 22.114362,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00299.jpg"
+    },
+    {
+      "at": 22.186204,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00300.jpg"
+    },
+    {
+      "at": 22.256213,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00301.jpg"
+    },
+    {
+      "at": 22.322507,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00302.jpg"
+    },
+    {
+      "at": 22.390392,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00303.jpg"
+    },
+    {
+      "at": 22.457888,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00304.jpg"
+    },
+    {
+      "at": 22.523738,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00305.jpg"
+    },
+    {
+      "at": 22.848386,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00306.jpg"
+    },
+    {
+      "at": 22.914599,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00307.jpg"
+    },
+    {
+      "at": 22.989604,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00308.jpg"
+    },
+    {
+      "at": 23.055834,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00309.jpg"
+    },
+    {
+      "at": 23.122476,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00310.jpg"
+    },
+    {
+      "at": 23.18903,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00311.jpg"
+    },
+    {
+      "at": 23.255802,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00312.jpg"
+    },
+    {
+      "at": 23.322565,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00313.jpg"
+    },
+    {
+      "at": 23.389312,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00314.jpg"
+    },
+    {
+      "at": 23.455943,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00315.jpg"
+    },
+    {
+      "at": 23.522808,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00316.jpg"
+    },
+    {
+      "at": 23.589234,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00317.jpg"
+    },
+    {
+      "at": 23.655781,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00318.jpg"
+    },
+    {
+      "at": 23.722656,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00319.jpg"
+    },
+    {
+      "at": 23.78924,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00320.jpg"
+    },
+    {
+      "at": 23.856083,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00321.jpg"
+    },
+    {
+      "at": 23.922628,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00322.jpg"
+    },
+    {
+      "at": 23.989224,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00323.jpg"
+    },
+    {
+      "at": 24.055825,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00324.jpg"
+    },
+    {
+      "at": 24.122703,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00325.jpg"
+    },
+    {
+      "at": 24.429933,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00326.jpg"
+    },
+    {
+      "at": 24.504191,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00327.jpg"
+    },
+    {
+      "at": 24.572333,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00328.jpg"
+    },
+    {
+      "at": 24.639129,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00329.jpg"
+    },
+    {
+      "at": 24.706115,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00330.jpg"
+    },
+    {
+      "at": 24.772563,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00331.jpg"
+    },
+    {
+      "at": 24.839206,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00332.jpg"
+    },
+    {
+      "at": 24.905854,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00333.jpg"
+    },
+    {
+      "at": 24.972494,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00334.jpg"
+    },
+    {
+      "at": 25.039748,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00335.jpg"
+    },
+    {
+      "at": 25.107353,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00336.jpg"
+    },
+    {
+      "at": 25.172702,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00337.jpg"
+    },
+    {
+      "at": 25.23953,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00338.jpg"
+    },
+    {
+      "at": 25.305905,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00339.jpg"
+    },
+    {
+      "at": 25.37295,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00340.jpg"
+    },
+    {
+      "at": 25.440968,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00341.jpg"
+    },
+    {
+      "at": 25.50776,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00342.jpg"
+    },
+    {
+      "at": 25.57402,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00343.jpg"
+    },
+    {
+      "at": 25.640333,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00344.jpg"
+    },
+    {
+      "at": 25.706101,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00345.jpg"
+    },
+    {
+      "at": 25.773571,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00346.jpg"
+    },
+    {
+      "at": 25.83944,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00347.jpg"
+    },
+    {
+      "at": 25.906547,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00348.jpg"
+    },
+    {
+      "at": 25.974893,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00349.jpg"
+    },
+    {
+      "at": 26.042916,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00350.jpg"
+    },
+    {
+      "at": 26.113061,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00351.jpg"
+    },
+    {
+      "at": 26.181297,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00352.jpg"
+    },
+    {
+      "at": 26.256491,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00353.jpg"
+    },
+    {
+      "at": 26.324857,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00354.jpg"
+    },
+    {
+      "at": 26.391265,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00355.jpg"
+    },
+    {
+      "at": 26.458368,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00356.jpg"
+    },
+    {
+      "at": 26.524172,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00357.jpg"
+    },
+    {
+      "at": 26.590786,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00358.jpg"
+    },
+    {
+      "at": 26.657841,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00359.jpg"
+    },
+    {
+      "at": 26.724518,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00360.jpg"
+    },
+    {
+      "at": 26.791411,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00361.jpg"
+    },
+    {
+      "at": 26.857988,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00362.jpg"
+    },
+    {
+      "at": 26.92397,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00363.jpg"
+    },
+    {
+      "at": 26.990755,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00364.jpg"
+    },
+    {
+      "at": 27.057041,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00365.jpg"
+    },
+    {
+      "at": 27.124219,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00366.jpg"
+    },
+    {
+      "at": 27.190105,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00367.jpg"
+    },
+    {
+      "at": 27.255848,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00368.jpg"
+    },
+    {
+      "at": 27.323171,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00369.jpg"
+    },
+    {
+      "at": 27.38983,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00370.jpg"
+    },
+    {
+      "at": 27.456734,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00371.jpg"
+    },
+    {
+      "at": 27.523083,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00372.jpg"
+    },
+    {
+      "at": 27.589074,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00373.jpg"
+    },
+    {
+      "at": 27.656027,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00374.jpg"
+    },
+    {
+      "at": 27.722869,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00375.jpg"
+    },
+    {
+      "at": 27.789145,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00376.jpg"
+    },
+    {
+      "at": 28.11114,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00377.jpg"
+    },
+    {
+      "at": 28.179251,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00378.jpg"
+    },
+    {
+      "at": 28.246091,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00379.jpg"
+    },
+    {
+      "at": 28.312271,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00380.jpg"
+    },
+    {
+      "at": 28.378563,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00381.jpg"
+    },
+    {
+      "at": 28.456329,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00382.jpg"
+    },
+    {
+      "at": 28.523117,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00383.jpg"
+    },
+    {
+      "at": 28.590842,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00384.jpg"
+    },
+    {
+      "at": 28.657677,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00385.jpg"
+    },
+    {
+      "at": 28.723848,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00386.jpg"
+    },
+    {
+      "at": 28.790689,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00387.jpg"
+    },
+    {
+      "at": 28.85839,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00388.jpg"
+    },
+    {
+      "at": 28.925555,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00389.jpg"
+    },
+    {
+      "at": 28.992354,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00390.jpg"
+    },
+    {
+      "at": 29.058739,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00391.jpg"
+    },
+    {
+      "at": 29.125156,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00392.jpg"
+    },
+    {
+      "at": 29.19005,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00393.jpg"
+    },
+    {
+      "at": 29.255558,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00394.jpg"
+    },
+    {
+      "at": 29.322641,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00395.jpg"
+    },
+    {
+      "at": 29.389147,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00396.jpg"
+    },
+    {
+      "at": 29.455535,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00397.jpg"
+    },
+    {
+      "at": 29.522134,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00398.jpg"
+    },
+    {
+      "at": 29.58896,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00399.jpg"
+    },
+    {
+      "at": 29.655401,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00400.jpg"
+    },
+    {
+      "at": 29.722006,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00401.jpg"
+    },
+    {
+      "at": 29.788447,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00402.jpg"
+    },
+    {
+      "at": 29.855309,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00403.jpg"
+    },
+    {
+      "at": 29.922117,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00404.jpg"
+    },
+    {
+      "at": 29.988664,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00405.jpg"
+    },
+    {
+      "at": 30.055373,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00406.jpg"
+    },
+    {
+      "at": 30.122259,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00407.jpg"
+    },
+    {
+      "at": 30.188548,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00408.jpg"
+    },
+    {
+      "at": 30.255395,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00409.jpg"
+    },
+    {
+      "at": 30.321766,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00410.jpg"
+    },
+    {
+      "at": 30.388585,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00411.jpg"
+    },
+    {
+      "at": 30.455184,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00412.jpg"
+    },
+    {
+      "at": 30.521982,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00413.jpg"
+    },
+    {
+      "at": 30.588818,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00414.jpg"
+    },
+    {
+      "at": 30.65514,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00415.jpg"
+    },
+    {
+      "at": 30.722201,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00416.jpg"
+    },
+    {
+      "at": 30.788475,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00417.jpg"
+    },
+    {
+      "at": 30.855479,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00418.jpg"
+    },
+    {
+      "at": 30.92174,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00419.jpg"
+    },
+    {
+      "at": 30.988558,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00420.jpg"
+    },
+    {
+      "at": 31.055234,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00421.jpg"
+    },
+    {
+      "at": 31.122059,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00422.jpg"
+    },
+    {
+      "at": 31.188287,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00423.jpg"
+    },
+    {
+      "at": 31.255075,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00424.jpg"
+    },
+    {
+      "at": 31.321853,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00425.jpg"
+    },
+    {
+      "at": 31.389061,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00426.jpg"
+    },
+    {
+      "at": 31.45519,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00427.jpg"
+    },
+    {
+      "at": 31.521866,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00428.jpg"
+    },
+    {
+      "at": 31.58889,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00429.jpg"
+    },
+    {
+      "at": 31.657265,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00430.jpg"
+    },
+    {
+      "at": 31.72229,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00431.jpg"
+    },
+    {
+      "at": 31.788714,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00432.jpg"
+    },
+    {
+      "at": 31.855218,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00433.jpg"
+    },
+    {
+      "at": 31.921849,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00434.jpg"
+    },
+    {
+      "at": 31.988834,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00435.jpg"
+    },
+    {
+      "at": 32.055343,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00436.jpg"
+    },
+    {
+      "at": 32.121914,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00437.jpg"
+    },
+    {
+      "at": 32.188358,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00438.jpg"
+    },
+    {
+      "at": 32.255248,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00439.jpg"
+    },
+    {
+      "at": 32.322431,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00440.jpg"
+    },
+    {
+      "at": 32.389308,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00441.jpg"
+    },
+    {
+      "at": 32.455104,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00442.jpg"
+    },
+    {
+      "at": 32.52194,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00443.jpg"
+    },
+    {
+      "at": 32.588562,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00444.jpg"
+    },
+    {
+      "at": 32.655224,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00445.jpg"
+    },
+    {
+      "at": 32.721833,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00446.jpg"
+    },
+    {
+      "at": 32.788645,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00447.jpg"
+    },
+    {
+      "at": 32.855531,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00448.jpg"
+    },
+    {
+      "at": 32.921792,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00449.jpg"
+    },
+    {
+      "at": 32.988898,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00450.jpg"
+    },
+    {
+      "at": 33.055549,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00451.jpg"
+    },
+    {
+      "at": 33.122038,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00452.jpg"
+    },
+    {
+      "at": 33.188391,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00453.jpg"
+    },
+    {
+      "at": 33.255094,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00454.jpg"
+    },
+    {
+      "at": 33.321622,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00455.jpg"
+    },
+    {
+      "at": 33.388767,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00456.jpg"
+    },
+    {
+      "at": 33.455595,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00457.jpg"
+    },
+    {
+      "at": 33.522333,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00458.jpg"
+    },
+    {
+      "at": 33.588603,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00459.jpg"
+    },
+    {
+      "at": 33.655199,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00460.jpg"
+    },
+    {
+      "at": 33.721925,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00461.jpg"
+    },
+    {
+      "at": 33.788156,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00462.jpg"
+    },
+    {
+      "at": 33.854972,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00463.jpg"
+    },
+    {
+      "at": 33.921628,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00464.jpg"
+    },
+    {
+      "at": 33.988687,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00465.jpg"
+    },
+    {
+      "at": 34.054864,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00466.jpg"
+    },
+    {
+      "at": 34.121796,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00467.jpg"
+    },
+    {
+      "at": 34.188494,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00468.jpg"
+    },
+    {
+      "at": 34.25561,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00469.jpg"
+    },
+    {
+      "at": 34.321776,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00470.jpg"
+    },
+    {
+      "at": 34.388089,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00471.jpg"
+    },
+    {
+      "at": 34.454706,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00472.jpg"
+    },
+    {
+      "at": 34.52141,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00473.jpg"
+    },
+    {
+      "at": 34.588085,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00474.jpg"
+    },
+    {
+      "at": 34.65509,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00475.jpg"
+    },
+    {
+      "at": 34.721725,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00476.jpg"
+    },
+    {
+      "at": 34.788369,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00477.jpg"
+    },
+    {
+      "at": 34.855119,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00478.jpg"
+    },
+    {
+      "at": 34.921476,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00479.jpg"
+    },
+    {
+      "at": 34.988363,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00480.jpg"
+    },
+    {
+      "at": 35.055066,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00481.jpg"
+    },
+    {
+      "at": 35.121199,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00482.jpg"
+    },
+    {
+      "at": 35.188605,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00483.jpg"
+    },
+    {
+      "at": 35.254651,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00484.jpg"
+    },
+    {
+      "at": 35.321357,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00485.jpg"
+    },
+    {
+      "at": 35.38811,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00486.jpg"
+    },
+    {
+      "at": 35.455033,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00487.jpg"
+    },
+    {
+      "at": 35.521961,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00488.jpg"
+    },
+    {
+      "at": 35.588559,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00489.jpg"
+    },
+    {
+      "at": 35.655076,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00490.jpg"
+    },
+    {
+      "at": 35.722536,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00491.jpg"
+    },
+    {
+      "at": 35.790624,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00492.jpg"
+    },
+    {
+      "at": 35.857402,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00493.jpg"
+    },
+    {
+      "at": 35.925715,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00494.jpg"
+    },
+    {
+      "at": 36.007214,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00495.jpg"
+    },
+    {
+      "at": 36.357564,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00496.jpg"
+    },
+    {
+      "at": 36.42303,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00497.jpg"
+    },
+    {
+      "at": 36.48774,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00498.jpg"
+    },
+    {
+      "at": 36.562729,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00499.jpg"
+    },
+    {
+      "at": 36.628092,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00500.jpg"
+    },
+    {
+      "at": 36.693617,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00501.jpg"
+    },
+    {
+      "at": 36.772318,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00502.jpg"
+    },
+    {
+      "at": 36.845786,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00503.jpg"
+    },
+    {
+      "at": 36.921928,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00504.jpg"
+    },
+    {
+      "at": 36.989149,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00505.jpg"
+    },
+    {
+      "at": 37.055574,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00506.jpg"
+    },
+    {
+      "at": 37.121955,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00507.jpg"
+    },
+    {
+      "at": 37.188556,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00508.jpg"
+    },
+    {
+      "at": 37.255517,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00509.jpg"
+    },
+    {
+      "at": 37.321829,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00510.jpg"
+    },
+    {
+      "at": 37.38881,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00511.jpg"
+    },
+    {
+      "at": 37.455303,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00512.jpg"
+    },
+    {
+      "at": 37.522539,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00513.jpg"
+    },
+    {
+      "at": 37.588615,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00514.jpg"
+    },
+    {
+      "at": 37.655684,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00515.jpg"
+    },
+    {
+      "at": 37.721707,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00516.jpg"
+    },
+    {
+      "at": 37.788609,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00517.jpg"
+    },
+    {
+      "at": 37.855367,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00518.jpg"
+    },
+    {
+      "at": 37.922265,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00519.jpg"
+    },
+    {
+      "at": 37.988818,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00520.jpg"
+    },
+    {
+      "at": 38.055424,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00521.jpg"
+    },
+    {
+      "at": 38.121837,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00522.jpg"
+    },
+    {
+      "at": 38.188987,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00523.jpg"
+    },
+    {
+      "at": 38.255701,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00524.jpg"
+    },
+    {
+      "at": 38.322021,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00525.jpg"
+    },
+    {
+      "at": 38.389131,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00526.jpg"
+    },
+    {
+      "at": 38.455531,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00527.jpg"
+    },
+    {
+      "at": 38.522294,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00528.jpg"
+    },
+    {
+      "at": 38.588987,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00529.jpg"
+    },
+    {
+      "at": 38.655829,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00530.jpg"
+    },
+    {
+      "at": 38.722465,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00531.jpg"
+    },
+    {
+      "at": 38.789083,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00532.jpg"
+    },
+    {
+      "at": 38.855595,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00533.jpg"
+    },
+    {
+      "at": 38.922445,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00534.jpg"
+    },
+    {
+      "at": 38.989121,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00535.jpg"
+    },
+    {
+      "at": 39.055601,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00536.jpg"
+    },
+    {
+      "at": 39.122316,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00537.jpg"
+    },
+    {
+      "at": 39.189634,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00538.jpg"
+    },
+    {
+      "at": 39.255585,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00539.jpg"
+    },
+    {
+      "at": 39.322356,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00540.jpg"
+    },
+    {
+      "at": 39.388803,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00541.jpg"
+    },
+    {
+      "at": 39.455473,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00542.jpg"
+    },
+    {
+      "at": 39.522529,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00543.jpg"
+    },
+    {
+      "at": 39.588912,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00544.jpg"
+    },
+    {
+      "at": 39.65541,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00545.jpg"
+    },
+    {
+      "at": 39.72177,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00546.jpg"
+    },
+    {
+      "at": 39.788713,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00547.jpg"
+    },
+    {
+      "at": 39.854915,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00548.jpg"
+    },
+    {
+      "at": 39.922035,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00549.jpg"
+    },
+    {
+      "at": 39.988498,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00550.jpg"
+    },
+    {
+      "at": 40.055436,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00551.jpg"
+    },
+    {
+      "at": 40.122302,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00552.jpg"
+    },
+    {
+      "at": 40.188874,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00553.jpg"
+    },
+    {
+      "at": 40.25502,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00554.jpg"
+    },
+    {
+      "at": 40.32179,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00555.jpg"
+    },
+    {
+      "at": 40.388454,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00556.jpg"
+    },
+    {
+      "at": 40.455317,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00557.jpg"
+    },
+    {
+      "at": 40.521788,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00558.jpg"
+    },
+    {
+      "at": 40.588517,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00559.jpg"
+    },
+    {
+      "at": 40.655575,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00560.jpg"
+    },
+    {
+      "at": 40.722517,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00561.jpg"
+    },
+    {
+      "at": 40.788774,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00562.jpg"
+    },
+    {
+      "at": 40.855604,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00563.jpg"
+    },
+    {
+      "at": 40.93882,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00564.jpg"
+    },
+    {
+      "at": 41.005573,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00565.jpg"
+    },
+    {
+      "at": 41.072349,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00566.jpg"
+    },
+    {
+      "at": 41.138763,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00567.jpg"
+    },
+    {
+      "at": 41.205252,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00568.jpg"
+    },
+    {
+      "at": 41.271962,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00569.jpg"
+    },
+    {
+      "at": 41.338751,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00570.jpg"
+    },
+    {
+      "at": 41.405475,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00571.jpg"
+    },
+    {
+      "at": 41.47216,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00572.jpg"
+    },
+    {
+      "at": 41.538737,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00573.jpg"
+    },
+    {
+      "at": 41.605641,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00574.jpg"
+    },
+    {
+      "at": 41.672306,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00575.jpg"
+    },
+    {
+      "at": 41.738557,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00576.jpg"
+    },
+    {
+      "at": 41.805594,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00577.jpg"
+    },
+    {
+      "at": 41.871932,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00578.jpg"
+    },
+    {
+      "at": 41.938624,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00579.jpg"
+    },
+    {
+      "at": 42.031943,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00580.jpg"
+    },
+    {
+      "at": 42.111039,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00581.jpg"
+    },
+    {
+      "at": 42.190005,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00582.jpg"
+    },
+    {
+      "at": 42.266838,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00583.jpg"
+    },
+    {
+      "at": 42.342195,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00584.jpg"
+    },
+    {
+      "at": 42.425838,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00585.jpg"
+    },
+    {
+      "at": 42.510446,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00586.jpg"
+    },
+    {
+      "at": 42.593609,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00587.jpg"
+    },
+    {
+      "at": 42.677646,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00588.jpg"
+    },
+    {
+      "at": 42.76187,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00589.jpg"
+    },
+    {
+      "at": 42.851693,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00590.jpg"
+    },
+    {
+      "at": 42.942564,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00591.jpg"
+    },
+    {
+      "at": 43.029004,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00592.jpg"
+    },
+    {
+      "at": 43.12413,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00593.jpg"
+    },
+    {
+      "at": 43.217076,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00594.jpg"
+    },
+    {
+      "at": 43.309779,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00595.jpg"
+    },
+    {
+      "at": 43.404875,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00596.jpg"
+    },
+    {
+      "at": 43.500378,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00597.jpg"
+    },
+    {
+      "at": 43.60404,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00598.jpg"
+    },
+    {
+      "at": 43.713029,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00599.jpg"
+    },
+    {
+      "at": 43.815468,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00600.jpg"
+    },
+    {
+      "at": 43.914504,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00601.jpg"
+    },
+    {
+      "at": 44.011975,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00602.jpg"
+    },
+    {
+      "at": 44.110538,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00603.jpg"
+    },
+    {
+      "at": 44.209246,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00604.jpg"
+    },
+    {
+      "at": 44.310686,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00605.jpg"
+    },
+    {
+      "at": 44.414081,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00606.jpg"
+    },
+    {
+      "at": 44.513933,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00607.jpg"
+    },
+    {
+      "at": 44.615673,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00608.jpg"
+    },
+    {
+      "at": 44.712367,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00609.jpg"
+    },
+    {
+      "at": 44.805589,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00610.jpg"
+    },
+    {
+      "at": 44.906731,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00611.jpg"
+    },
+    {
+      "at": 45.006398,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00612.jpg"
+    },
+    {
+      "at": 45.113858,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00613.jpg"
+    },
+    {
+      "at": 45.234945,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00614.jpg"
+    },
+    {
+      "at": 45.350166,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00615.jpg"
+    },
+    {
+      "at": 45.460688,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00616.jpg"
+    },
+    {
+      "at": 45.566438,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00617.jpg"
+    },
+    {
+      "at": 45.67008,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00618.jpg"
+    },
+    {
+      "at": 45.76755,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00619.jpg"
+    },
+    {
+      "at": 45.863192,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00620.jpg"
+    },
+    {
+      "at": 45.975525,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00621.jpg"
+    },
+    {
+      "at": 46.087651,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00622.jpg"
+    },
+    {
+      "at": 46.195329,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00623.jpg"
+    },
+    {
+      "at": 46.296372,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00624.jpg"
+    },
+    {
+      "at": 46.396822,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00625.jpg"
+    },
+    {
+      "at": 46.496505,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00626.jpg"
+    },
+    {
+      "at": 46.59401,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00627.jpg"
+    },
+    {
+      "at": 46.689705,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00628.jpg"
+    },
+    {
+      "at": 46.79238,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00629.jpg"
+    },
+    {
+      "at": 46.895097,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00630.jpg"
+    },
+    {
+      "at": 46.995202,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00631.jpg"
+    },
+    {
+      "at": 47.093579,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00632.jpg"
+    },
+    {
+      "at": 47.199271,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00633.jpg"
+    },
+    {
+      "at": 47.302993,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00634.jpg"
+    },
+    {
+      "at": 47.399907,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00635.jpg"
+    },
+    {
+      "at": 47.495572,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00636.jpg"
+    },
+    {
+      "at": 47.592714,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00637.jpg"
+    },
+    {
+      "at": 47.696979,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00638.jpg"
+    },
+    {
+      "at": 47.800704,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00639.jpg"
+    },
+    {
+      "at": 47.900215,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00640.jpg"
+    },
+    {
+      "at": 47.997357,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00641.jpg"
+    },
+    {
+      "at": 48.097973,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00642.jpg"
+    },
+    {
+      "at": 48.198366,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00643.jpg"
+    },
+    {
+      "at": 48.298977,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00644.jpg"
+    },
+    {
+      "at": 48.398661,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00645.jpg"
+    },
+    {
+      "at": 48.498026,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00646.jpg"
+    },
+    {
+      "at": 48.598324,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00647.jpg"
+    },
+    {
+      "at": 48.698035,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00648.jpg"
+    },
+    {
+      "at": 48.797683,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00649.jpg"
+    },
+    {
+      "at": 48.898061,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00650.jpg"
+    },
+    {
+      "at": 48.997701,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00651.jpg"
+    },
+    {
+      "at": 49.095973,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00652.jpg"
+    },
+    {
+      "at": 49.193638,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00653.jpg"
+    },
+    {
+      "at": 49.293637,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00654.jpg"
+    },
+    {
+      "at": 49.393881,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00655.jpg"
+    },
+    {
+      "at": 49.492308,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00656.jpg"
+    },
+    {
+      "at": 49.596913,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00657.jpg"
+    },
+    {
+      "at": 49.70141,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00658.jpg"
+    },
+    {
+      "at": 49.801652,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00659.jpg"
+    },
+    {
+      "at": 49.898121,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00660.jpg"
+    },
+    {
+      "at": 49.994217,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00661.jpg"
+    },
+    {
+      "at": 50.092222,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00662.jpg"
+    },
+    {
+      "at": 50.189408,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00663.jpg"
+    },
+    {
+      "at": 50.288716,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00664.jpg"
+    },
+    {
+      "at": 50.398801,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00665.jpg"
+    },
+    {
+      "at": 50.510459,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00666.jpg"
+    },
+    {
+      "at": 50.616046,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00667.jpg"
+    },
+    {
+      "at": 50.734776,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00668.jpg"
+    },
+    {
+      "at": 50.865945,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00669.jpg"
+    },
+    {
+      "at": 50.982478,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00670.jpg"
+    },
+    {
+      "at": 51.092068,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00671.jpg"
+    },
+    {
+      "at": 51.201122,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00672.jpg"
+    },
+    {
+      "at": 51.309007,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00673.jpg"
+    },
+    {
+      "at": 51.40674,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00674.jpg"
+    },
+    {
+      "at": 51.50096,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00675.jpg"
+    },
+    {
+      "at": 51.606248,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00676.jpg"
+    },
+    {
+      "at": 51.709911,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00677.jpg"
+    },
+    {
+      "at": 51.810223,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00678.jpg"
+    },
+    {
+      "at": 51.906569,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00679.jpg"
+    },
+    {
+      "at": 52.000365,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00680.jpg"
+    },
+    {
+      "at": 52.103339,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00681.jpg"
+    },
+    {
+      "at": 52.205434,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00682.jpg"
+    },
+    {
+      "at": 52.304499,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00683.jpg"
+    },
+    {
+      "at": 52.401616,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00684.jpg"
+    },
+    {
+      "at": 52.50523,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00685.jpg"
+    },
+    {
+      "at": 52.604424,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00686.jpg"
+    },
+    {
+      "at": 52.713627,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00687.jpg"
+    },
+    {
+      "at": 52.808657,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00688.jpg"
+    },
+    {
+      "at": 52.905656,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00689.jpg"
+    },
+    {
+      "at": 52.999532,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00690.jpg"
+    },
+    {
+      "at": 53.102787,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00691.jpg"
+    },
+    {
+      "at": 53.204249,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00692.jpg"
+    },
+    {
+      "at": 53.30344,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00693.jpg"
+    },
+    {
+      "at": 53.400965,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00694.jpg"
+    },
+    {
+      "at": 53.504558,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00695.jpg"
+    },
+    {
+      "at": 53.608473,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00696.jpg"
+    },
+    {
+      "at": 53.70834,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00697.jpg"
+    },
+    {
+      "at": 53.803257,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00698.jpg"
+    },
+    {
+      "at": 53.903643,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00699.jpg"
+    },
+    {
+      "at": 54.003335,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00700.jpg"
+    },
+    {
+      "at": 54.103251,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00701.jpg"
+    },
+    {
+      "at": 54.16937,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00702.jpg"
+    },
+    {
+      "at": 54.246324,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00703.jpg"
+    },
+    {
+      "at": 54.323735,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00704.jpg"
+    },
+    {
+      "at": 54.399857,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00705.jpg"
+    },
+    {
+      "at": 54.477252,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00706.jpg"
+    },
+    {
+      "at": 54.553058,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00707.jpg"
+    },
+    {
+      "at": 54.629713,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00708.jpg"
+    },
+    {
+      "at": 54.707096,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00709.jpg"
+    },
+    {
+      "at": 54.784106,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00710.jpg"
+    },
+    {
+      "at": 54.861507,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00711.jpg"
+    },
+    {
+      "at": 54.94023,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00712.jpg"
+    },
+    {
+      "at": 55.017437,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00713.jpg"
+    },
+    {
+      "at": 55.092646,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00714.jpg"
+    },
+    {
+      "at": 55.167518,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00715.jpg"
+    },
+    {
+      "at": 55.244017,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00716.jpg"
+    },
+    {
+      "at": 55.31939,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00717.jpg"
+    },
+    {
+      "at": 55.396778,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00718.jpg"
+    },
+    {
+      "at": 55.4714,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00719.jpg"
+    },
+    {
+      "at": 55.546586,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00720.jpg"
+    },
+    {
+      "at": 55.622072,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00721.jpg"
+    },
+    {
+      "at": 55.69746,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00722.jpg"
+    },
+    {
+      "at": 55.771837,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00723.jpg"
+    },
+    {
+      "at": 55.83805,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00724.jpg"
+    },
+    {
+      "at": 55.913085,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00725.jpg"
+    },
+    {
+      "at": 55.991069,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00726.jpg"
+    },
+    {
+      "at": 56.069917,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00727.jpg"
+    },
+    {
+      "at": 56.148109,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00728.jpg"
+    },
+    {
+      "at": 56.248915,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00729.jpg"
+    },
+    {
+      "at": 56.349954,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00730.jpg"
+    },
+    {
+      "at": 56.450809,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00731.jpg"
+    },
+    {
+      "at": 56.551323,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00732.jpg"
+    },
+    {
+      "at": 56.653771,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00733.jpg"
+    },
+    {
+      "at": 56.736261,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00734.jpg"
+    },
+    {
+      "at": 56.997313,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00735.jpg"
+    },
+    {
+      "at": 57.071339,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00736.jpg"
+    },
+    {
+      "at": 57.13802,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00737.jpg"
+    },
+    {
+      "at": 57.20502,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00738.jpg"
+    },
+    {
+      "at": 57.271448,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00739.jpg"
+    },
+    {
+      "at": 57.342859,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00740.jpg"
+    },
+    {
+      "at": 57.423011,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00741.jpg"
+    },
+    {
+      "at": 57.492941,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00742.jpg"
+    },
+    {
+      "at": 57.572403,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00743.jpg"
+    },
+    {
+      "at": 57.638008,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00744.jpg"
+    },
+    {
+      "at": 57.705361,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00745.jpg"
+    },
+    {
+      "at": 57.771951,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00746.jpg"
+    },
+    {
+      "at": 57.83856,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00747.jpg"
+    },
+    {
+      "at": 57.905413,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00748.jpg"
+    },
+    {
+      "at": 57.972226,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00749.jpg"
+    },
+    {
+      "at": 58.038686,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00750.jpg"
+    },
+    {
+      "at": 58.105038,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00751.jpg"
+    },
+    {
+      "at": 58.172009,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00752.jpg"
+    },
+    {
+      "at": 58.238972,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00753.jpg"
+    },
+    {
+      "at": 58.30524,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00754.jpg"
+    },
+    {
+      "at": 58.371824,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00755.jpg"
+    },
+    {
+      "at": 58.438416,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00756.jpg"
+    },
+    {
+      "at": 58.505029,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00757.jpg"
+    },
+    {
+      "at": 58.571589,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00758.jpg"
+    },
+    {
+      "at": 58.638467,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00759.jpg"
+    },
+    {
+      "at": 58.705315,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00760.jpg"
+    },
+    {
+      "at": 58.771867,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00761.jpg"
+    },
+    {
+      "at": 58.838434,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00762.jpg"
+    },
+    {
+      "at": 58.90488,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00763.jpg"
+    },
+    {
+      "at": 58.971594,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00764.jpg"
+    },
+    {
+      "at": 59.038267,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00765.jpg"
+    },
+    {
+      "at": 59.1049,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00766.jpg"
+    },
+    {
+      "at": 59.171677,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00767.jpg"
+    },
+    {
+      "at": 59.238426,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00768.jpg"
+    },
+    {
+      "at": 59.310486,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00769.jpg"
+    },
+    {
+      "at": 59.390197,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00770.jpg"
+    },
+    {
+      "at": 59.461149,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00771.jpg"
+    },
+    {
+      "at": 59.539276,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00772.jpg"
+    },
+    {
+      "at": 59.604924,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00773.jpg"
+    },
+    {
+      "at": 59.671518,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00774.jpg"
+    },
+    {
+      "at": 59.738483,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00775.jpg"
+    },
+    {
+      "at": 59.804871,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00776.jpg"
+    },
+    {
+      "at": 59.872121,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00777.jpg"
+    },
+    {
+      "at": 59.938267,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00778.jpg"
+    },
+    {
+      "at": 60.005182,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00779.jpg"
+    },
+    {
+      "at": 60.071582,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00780.jpg"
+    },
+    {
+      "at": 60.138277,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00781.jpg"
+    },
+    {
+      "at": 60.205048,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00782.jpg"
+    },
+    {
+      "at": 60.271569,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00783.jpg"
+    },
+    {
+      "at": 60.338317,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00784.jpg"
+    },
+    {
+      "at": 60.40498,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00785.jpg"
+    },
+    {
+      "at": 60.471693,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00786.jpg"
+    },
+    {
+      "at": 60.538319,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00787.jpg"
+    },
+    {
+      "at": 60.605158,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00788.jpg"
+    },
+    {
+      "at": 60.672099,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00789.jpg"
+    },
+    {
+      "at": 60.738535,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00790.jpg"
+    },
+    {
+      "at": 60.805728,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00791.jpg"
+    },
+    {
+      "at": 60.872717,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00792.jpg"
+    },
+    {
+      "at": 60.93882,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00793.jpg"
+    },
+    {
+      "at": 61.005047,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00794.jpg"
+    },
+    {
+      "at": 61.07175,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00795.jpg"
+    },
+    {
+      "at": 61.138615,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00796.jpg"
+    },
+    {
+      "at": 61.205099,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00797.jpg"
+    },
+    {
+      "at": 61.27173,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00798.jpg"
+    },
+    {
+      "at": 61.338504,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00799.jpg"
+    },
+    {
+      "at": 61.405261,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00800.jpg"
+    },
+    {
+      "at": 61.471667,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00801.jpg"
+    },
+    {
+      "at": 61.538384,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00802.jpg"
+    },
+    {
+      "at": 61.605156,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00803.jpg"
+    },
+    {
+      "at": 61.671734,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00804.jpg"
+    },
+    {
+      "at": 61.738223,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00805.jpg"
+    },
+    {
+      "at": 61.805644,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00806.jpg"
+    },
+    {
+      "at": 61.872866,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00807.jpg"
+    },
+    {
+      "at": 61.938302,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00808.jpg"
+    },
+    {
+      "at": 62.005263,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00809.jpg"
+    },
+    {
+      "at": 62.071565,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00810.jpg"
+    },
+    {
+      "at": 62.138578,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00811.jpg"
+    },
+    {
+      "at": 62.205449,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00812.jpg"
+    },
+    {
+      "at": 62.272037,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00813.jpg"
+    },
+    {
+      "at": 62.338863,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00814.jpg"
+    },
+    {
+      "at": 62.405654,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00815.jpg"
+    },
+    {
+      "at": 62.47155,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00816.jpg"
+    },
+    {
+      "at": 62.538553,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00817.jpg"
+    },
+    {
+      "at": 62.605275,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00818.jpg"
+    },
+    {
+      "at": 62.671842,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00819.jpg"
+    },
+    {
+      "at": 62.738563,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00820.jpg"
+    },
+    {
+      "at": 62.805296,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00821.jpg"
+    },
+    {
+      "at": 62.871962,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00822.jpg"
+    },
+    {
+      "at": 62.94045,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00823.jpg"
+    },
+    {
+      "at": 63.005296,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00824.jpg"
+    },
+    {
+      "at": 63.071925,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00825.jpg"
+    },
+    {
+      "at": 63.138283,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00826.jpg"
+    },
+    {
+      "at": 63.204933,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00827.jpg"
+    },
+    {
+      "at": 63.271874,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00828.jpg"
+    },
+    {
+      "at": 63.338739,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00829.jpg"
+    },
+    {
+      "at": 63.405972,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00830.jpg"
+    },
+    {
+      "at": 63.472252,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00831.jpg"
+    },
+    {
+      "at": 63.538369,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00832.jpg"
+    },
+    {
+      "at": 63.605445,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00833.jpg"
+    },
+    {
+      "at": 63.672032,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00834.jpg"
+    },
+    {
+      "at": 63.738701,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00835.jpg"
+    },
+    {
+      "at": 63.805625,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00836.jpg"
+    },
+    {
+      "at": 63.872232,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00837.jpg"
+    },
+    {
+      "at": 63.938855,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00838.jpg"
+    },
+    {
+      "at": 64.005532,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00839.jpg"
+    },
+    {
+      "at": 64.072627,
+      "file": "/tmp/monsoon-playthrough-26375/frame-00840.jpg"
+    }
+  ],
+  "stages": [
+    {
+      "label": "Actual driver-door highlight",
+      "time": 0.000343
+    },
+    {
+      "label": "Walk to the selected bonnet",
+      "time": 1.430571
+    },
+    {
+      "label": "Unlatch, support and lift the bonnet",
+      "time": 3.217281
+    },
+    {
+      "label": "Support, lower and fasten the bonnet",
+      "time": 6.734303
+    },
+    {
+      "label": "Step, turn, sit and pull the inner door rail",
+      "time": 10.652556
+    },
+    {
+      "label": "Glow heating with persistent progress",
+      "time": 15.377335
+    },
+    {
+      "label": "R selected: W backs up, S brakes",
+      "time": 22.832914
+    },
+    {
+      "label": "D selected: automatic forward drive",
+      "time": 25.06491
+    },
+    {
+      "label": "Wheel-synchronised push, pull and regrip",
+      "time": 26.751774
+    },
+    {
+      "label": "Park, stop diesel and step out",
+      "time": 29.092078
+    },
+    {
+      "label": "Actual tailgate highlight",
+      "time": 35.411088
+    },
+    {
+      "label": "Unlatch and follow the tailgate swing",
+      "time": 36.345032
+    },
+    {
+      "label": "Rear padutha unstrap and lower",
+      "time": 40.146614
+    },
+    {
+      "label": "Rear padutha roll and secure",
+      "time": 45.718695
+    },
+    {
+      "label": "Board the rear bench through the opened gate",
+      "time": 50.778448
+    },
+    {
+      "label": "Journey map and shared village",
+      "time": 62.895434
+    }
+  ]
+}

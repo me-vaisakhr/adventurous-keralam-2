@@ -1,0 +1,197 @@
+[
+  {
+    "action": "bonnet",
+    "commit_contact": {
+      "error": 0.0000000842936955791629,
+      "side": "l",
+      "target": "(0.925176, 0.929851, 0.581023)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00383370416238904,
+    "loaded_frames": 458,
+    "phase": 0.814990606060609
+  },
+  {
+    "action": "fuel-cap",
+    "commit_contact": {
+      "error": 0.000000133280039449346,
+      "side": "r",
+      "target": "(-1.530286, 1.076181, -0.779161)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.0320460237562656,
+    "loaded_frames": 408,
+    "phase": 0.770945478927203
+  },
+  {
+    "action": "rear-curtain",
+    "commit_contact": {
+      "error": 0.0000000298023223876953,
+      "side": "l",
+      "target": "(-1.840697, 1.138922, -0.2826)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00419368920847774,
+    "loaded_frames": 962,
+    "phase": 0.155384189814815
+  },
+  {
+    "action": "rear-curtain",
+    "commit_contact": {
+      "error": 0.0000000596046447753906,
+      "side": "l",
+      "target": "(-1.841854, 1.793661, -0.276654)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00440505612641573,
+    "loaded_frames": 962,
+    "phase": 0.155268125
+  },
+  {
+    "action": "curtains",
+    "commit_contact": {
+      "error": 0.0000000596046447753906,
+      "side": "l",
+      "target": "(-0.828428, 1.157495, -0.796827)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00714525859802961,
+    "loaded_frames": 964,
+    "phase": 0.15516
+  },
+  {
+    "action": "curtains",
+    "commit_contact": {
+      "error": 0.000000133280039449346,
+      "side": "l",
+      "target": "(-0.829559, 1.797602, -0.794161)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00729053653776646,
+    "loaded_frames": 962,
+    "phase": 0.846196666666663
+  },
+  {
+    "action": "hubs",
+    "commit_contact": {
+      "error": 0.0000000842936955791629,
+      "side": "r",
+      "target": "(1.1557, 0.349024, -0.813999)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00203967303968966,
+    "loaded_frames": 172,
+    "phase": 0.388889180327869
+  },
+  {
+    "action": "vent-left",
+    "commit_contact": {
+      "error": 0.0000000842936955791629,
+      "side": "r",
+      "target": "(0.319324, 0.959134, -0.703977)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00121143891010433,
+    "loaded_frames": 100,
+    "phase": 0.764829090909092
+  },
+  {
+    "action": "vent-right",
+    "commit_contact": {
+      "error": 0.0000000894069671630859,
+      "side": "r",
+      "target": "(0.319334, 0.95325, 0.708642)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.000933301693294197,
+    "loaded_frames": 99,
+    "phase": 0.351069090909091
+  },
+  {
+    "action": "battery",
+    "commit_contact": {
+      "error": 0.000000168587391158326,
+      "side": "l",
+      "target": "(0.469139, 1.063665, 0.672785)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00438937544822693,
+    "loaded_frames": 322,
+    "phase": 0.500325925925925
+  },
+  {
+    "action": "bonnet",
+    "commit_contact": {
+      "error": 0.000000146000971312787,
+      "side": "l",
+      "target": "(0.906516, 1.588351, 0.583766)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00577411614358425,
+    "loaded_frames": 412,
+    "phase": 0.173444848484848
+  },
+  {
+    "action": "tailgate",
+    "commit_contact": {
+      "error": 0.000000133280039449346,
+      "side": "r",
+      "target": "(-1.792865, 1.050374, 0.5036)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00157248775940388,
+    "loaded_frames": 273,
+    "phase": 0.694904615384611
+  },
+  {
+    "action": "tailgate",
+    "commit_contact": {
+      "error": 0.000000238418579101562,
+      "side": "l",
+      "target": "(-2.7493, 1.053814, -0.7279)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00148456241004169,
+    "loaded_frames": 273,
+    "phase": 0.213952820512821
+  },
+  {
+    "action": "door-right",
+    "commit_contact": {
+      "error": 0.000000292001942625575,
+      "side": "r",
+      "target": "(-0.321258, 1.151803, 0.784884)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.0040506855584681,
+    "loaded_frames": 165,
+    "phase": 0.69581938534279
+  },
+  {
+    "action": "door-right",
+    "commit_contact": {
+      "error": 0.0000000521540641784668,
+      "side": "r",
+      "target": "(0.115358, 1.15022, 1.350039)",
+      "weight": 1.0
+    },
+    "completed": true,
+    "error": 0.00196533440612257,
+    "loaded_frames": 165,
+    "phase": 0.214216170212766
+  }
+]

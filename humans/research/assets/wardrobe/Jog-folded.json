@@ -1,0 +1,18 @@
+{
+  "label": "Jog",
+  "file": "jog-cloth.bin",
+  "cols": 97,
+  "rows": 49,
+  "frames": 49,
+  "duration": 0.8,
+  "inner_columns": 65,
+  "folded": true,
+  "construction": "reference-front-drape",
+  "kara_at_start": true,
+  "fold_variants": {
+    "pouch": "jog-pouch.bin",
+    "gathered": "jog-gathered.bin"
+  },
+  "seam_rms": 0,
+  "drape_revision": "07: front pouch and gathered tuck; no waist ring"
+}

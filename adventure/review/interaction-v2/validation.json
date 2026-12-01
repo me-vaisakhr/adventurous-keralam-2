@@ -1,0 +1,304 @@
+{
+  "date": "2026-11-27",
+  "scene": "res://adventure/adventure.tscn",
+  "status": "Verified and reopened through the normal launcher; ADVENTURE_READY observed.",
+  "unit_contracts": [
+    {
+      "test": "occupant_policy_contract",
+      "exit": 0,
+      "pass_lines": 30,
+      "errors": [],
+      "log": "/tmp/monsoon-final-occupant_policy_contract-console.log"
+    },
+    {
+      "test": "occupant_motion_contract",
+      "exit": 0,
+      "pass_lines": 425,
+      "errors": [],
+      "log": "/tmp/monsoon-final-occupant_motion_contract-console.log"
+    },
+    {
+      "test": "steering_grips_contract",
+      "exit": 0,
+      "pass_lines": 28,
+      "errors": [],
+      "log": "/tmp/monsoon-final-steering_grips_contract-console.log"
+    },
+    {
+      "test": "cabin_clearance_contract",
+      "exit": 0,
+      "pass_lines": 3,
+      "errors": [],
+      "log": "/tmp/monsoon-final-cabin_clearance_contract-console.log"
+    },
+    {
+      "test": "person_contract",
+      "exit": 0,
+      "pass_lines": 16,
+      "errors": [],
+      "log": "/tmp/monsoon-final-person_contract-console.log"
+    },
+    {
+      "test": "canvas_action_contract",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "log": "/tmp/monsoon-final-canvas_action_contract-console.log"
+    },
+    {
+      "test": "contact_commit_contract",
+      "exit": 0,
+      "pass_lines": 8,
+      "errors": [],
+      "log": "/tmp/monsoon-final-contact_commit_contract-console.log"
+    },
+    {
+      "test": "highlight_contract",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "log": "/tmp/monsoon-final-highlight_contract-console.log"
+    },
+    {
+      "test": "ignition_feedback_contract",
+      "exit": 0,
+      "pass_lines": 89,
+      "errors": [],
+      "log": "/tmp/monsoon-final-ignition_feedback_contract-console.log"
+    },
+    {
+      "test": "drive_feedback_contract",
+      "exit": 0,
+      "pass_lines": 93,
+      "errors": [],
+      "log": "/tmp/monsoon-final-drive_feedback_contract-console.log"
+    },
+    {
+      "test": "hud_contract",
+      "exit": 0,
+      "pass_lines": 53,
+      "errors": [],
+      "log": "/tmp/monsoon-final-hud_contract-console.log"
+    },
+    {
+      "test": "pose_contract",
+      "exit": 0,
+      "pass_lines": 6,
+      "errors": [],
+      "log": "/tmp/monsoon-final-pose_contract-console.log"
+    },
+    {
+      "test": "state_contract",
+      "exit": 0,
+      "pass_lines": 18,
+      "errors": [],
+      "log": "/tmp/monsoon-final-state_contract-console.log"
+    },
+    {
+      "test": "world_contract",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "log": "/tmp/monsoon-final-world_contract-console.log"
+    },
+    {
+      "test": "audio_contract",
+      "exit": 0,
+      "pass_lines": 64,
+      "errors": [],
+      "log": "/tmp/monsoon-final-audio_contract-console.log"
+    },
+    {
+      "test": "snapshot_contract",
+      "exit": 0,
+      "pass_lines": 0,
+      "errors": [],
+      "log": "/tmp/monsoon-final-snapshot_contract-console.log"
+    }
+  ],
+  "integration_results": [
+    {
+      "name": "approach_and_rear_access",
+      "passed": true,
+      "checks_printed": 3,
+      "log": "/tmp/access-safety-green-console.log",
+      "errors": []
+    },
+    {
+      "name": "four_seat_occupancy",
+      "passed": true,
+      "checks_printed": 36,
+      "log": "/tmp/occupant-four-seats-final-console.log",
+      "errors": []
+    },
+    {
+      "name": "driver_usability",
+      "passed": true,
+      "checks_printed": 25,
+      "log": "/tmp/driver-usability-notices-final-console.log",
+      "errors": []
+    },
+    {
+      "name": "live_service_contacts",
+      "passed": true,
+      "checks_printed": 0,
+      "log": "/tmp/service-final-continuous-contacts-console.log",
+      "errors": []
+    },
+    {
+      "name": "service_continuity",
+      "passed": true,
+      "checks_printed": 28,
+      "log": "/tmp/service-continuity-green-console.log",
+      "errors": []
+    },
+    {
+      "name": "keyboard_drive_flow",
+      "passed": true,
+      "checks_printed": 22,
+      "log": "/tmp/occupant-keyboard-final-console.log",
+      "errors": []
+    },
+    {
+      "name": "input_map_and_menu",
+      "passed": true,
+      "checks_printed": 5,
+      "log": "/tmp/occupant-input-final-console.log",
+      "errors": []
+    },
+    {
+      "name": "save_cargo_delivery",
+      "passed": true,
+      "checks_printed": 14,
+      "log": "/tmp/occupant-cargo-fixture-console.log",
+      "errors": []
+    },
+    {
+      "name": "safety_interlocks",
+      "passed": true,
+      "checks_printed": 7,
+      "log": "/tmp/occupant-safety-final-console.log",
+      "errors": []
+    },
+    {
+      "name": "original_mechanics",
+      "passed": true,
+      "checks_printed": 0,
+      "log": "/tmp/occupant-mechanics-final-console.log",
+      "errors": []
+    }
+  ],
+  "contact_results": {
+    "service_actions": 15,
+    "all_completed": true,
+    "maximum_loaded_grip_error_m": 0.0322945564985275,
+    "minimum_commit_grip_weight": 1.0,
+    "maximum_commit_grip_error_m": 4.91512480493839e-07,
+    "criterion_m": 0.045
+  },
+  "boarding_results": [
+    {
+      "seat": "driver",
+      "max_loaded_support_m": 0.00281686405651271,
+      "rear_inside_head_skin_y_max": 1.84739983081818,
+      "max_foot_error_m": 2.19001449863754e-07
+    },
+    {
+      "seat": "passenger",
+      "max_loaded_support_m": 0.00278071803040802,
+      "rear_inside_head_skin_y_max": 1.84739983081818,
+      "max_foot_error_m": 2.73142802598159e-07
+    },
+    {
+      "seat": "rear-left",
+      "max_loaded_support_m": 0.000198698442545719,
+      "rear_inside_head_skin_y_max": 1.86749804019928,
+      "max_foot_error_m": 2.46207576992674e-07
+    },
+    {
+      "seat": "rear-right",
+      "max_loaded_support_m": 2.45756240246919e-07,
+      "rear_inside_head_skin_y_max": 1.86749804019928,
+      "max_foot_error_m": 2.73142802598159e-07
+    }
+  ],
+  "wheel_presented_angle_mismatch_degrees": 1.23521199686771e-05,
+  "native_performance": {
+    "driving_chase": {
+      "average_fps": 59.7,
+      "draw_calls": 2521,
+      "frames": 239,
+      "median_frame_ms": 17.2,
+      "p95_frame_ms": 22.4
+    },
+    "driving_interior": {
+      "average_fps": 59.8,
+      "draw_calls": 2882,
+      "frames": 240,
+      "median_frame_ms": 16.8,
+      "p95_frame_ms": 22.2
+    },
+    "environment": {
+      "captures_during_measurement": false,
+      "godot": "4.7.2-stable (official)",
+      "gpu": "Apple M3 Pro (Apple9)",
+      "renderer": "Forward+ / Metal",
+      "sample_seconds": 4,
+      "viewport": "(1440, 900)"
+    },
+    "on_foot_walking": {
+      "average_fps": 59.8,
+      "draw_calls": 3019,
+      "frames": 240,
+      "median_frame_ms": 16.7,
+      "p95_frame_ms": 19.2
+    },
+    "rain_interior": {
+      "average_fps": 55.7,
+      "draw_calls": 3146,
+      "frames": 223,
+      "median_frame_ms": 13.6,
+      "p95_frame_ms": 26.2
+    },
+    "rain_on_foot": {
+      "average_fps": 59.0,
+      "draw_calls": 2022,
+      "frames": 236,
+      "median_frame_ms": 13.3,
+      "p95_frame_ms": 25.8
+    }
+  },
+  "native_visual_review": {
+    "all_seats": "/tmp/occupant-native-review-final-console.log",
+    "playthrough": "/tmp/interaction-playthrough-v2-camera-console.log",
+    "real_time_duration_seconds": 64.449721,
+    "captured_native_frames": 841,
+    "camera": "Fixed review free-look; actual gameplay camera and live input/controller mechanics",
+    "video": "playthrough.mp4",
+    "video_streams": {
+      "video": "H.264 1440\u00d7900",
+      "audio": "AAC 48 kHz",
+      "encoded_duration_seconds": 64.433333,
+      "file_size_bytes": 32353834
+    },
+    "hint_consistency_probe": "/tmp/native-hint-render-check-console.log"
+  },
+  "review_closure": {
+    "occupant_spec": "no remaining verified findings after loaded contact, independent rear gate and scalar rank corrections",
+    "usability": "direction guards, manual range sync, highlights and notices verified; no remaining reported findings"
+  },
+  "limits": [
+    "Authored vehicle-specific trajectories and IK, not jeep mocap.",
+    "One fixed adult rig and frozen mundu caches; bounded runtime thigh adaptation, no new cloth simulator.",
+    "Rear access requires opened tailgate and rolled rear curtain; gate stays open after rear boarding/exit.",
+    "Hub service controls both front hubs together; only the driver can use vehicle controls.",
+    "A recording is not a performance benchmark.",
+    "Existing shutdown ObjectDB/certificate diagnostics can appear in headless tests; no in-game script errors in the native reviews."
+  ],
+  "live_reopen": {
+    "launcher": "Play Monsoon Adventure.command",
+    "log": "/tmp/monsoon-adventure.log",
+    "observed": "ADVENTURE_READY \u00b7 on foot \u00b7 live jeep \u00b7 Kerala village",
+    "save_preserved": true
+  }
+}

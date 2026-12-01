@@ -1,0 +1,24 @@
+{
+  "revision": 17,
+  "actor": "transition-actor-face.glb",
+  "actor_sha256": "c7fdd98beac877543c1147e6b40599f299b2d2492cc7fcb5c63138677f6fb0c4",
+  "blink_coverage_samples": 18,
+  "closed_samples_covered": 18,
+  "blinks_per_30_simulated_seconds": 7,
+  "maximum_gaze_control_length": 0.27361369132996,
+  "neutral_geometry_components_preserved": 10,
+  "neutral_geometry_tolerance_m": 2e-06,
+  "non_face_morph_displacement": 0,
+  "native_checks": [
+    "facial presence",
+    "paused playback and clip lifecycle",
+    "original toggle",
+    "crossed hand transition"
+  ],
+  "render_review": [
+    "original",
+    "attentive",
+    "blink",
+    "gaze"
+  ]
+}

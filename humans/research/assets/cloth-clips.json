@@ -1,0 +1,151 @@
+[
+  {
+    "label": "Walk",
+    "file": "walk-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 69,
+    "duration": 1.1333333333333333,
+    "seam_rms": 0.0,
+    "inner_columns": 0,
+    "folded": false,
+    "front_return_only": false,
+    "construction": "single-rectangular-wrap",
+    "drape_revision": "03: video-led continuous wrap",
+    "raw_seam_rms": 0.019306554362769696,
+    "loop_conditioned": true,
+    "maximum_contact_cleanup": 0.02113319375976101,
+    "maximum_shirt_layer_cleanup": 0.03746854532688408
+  },
+  {
+    "label": "Jog",
+    "file": "jog-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 49,
+    "duration": 0.8,
+    "inner_columns": 65,
+    "folded": true,
+    "construction": "reference-front-drape",
+    "kara_at_start": true,
+    "fold_variants": {
+      "pouch": "jog-pouch.bin",
+      "gathered": "jog-gathered.bin"
+    },
+    "seam_rms": 0,
+    "drape_revision": "07: front pouch and gathered tuck; no waist ring"
+  },
+  {
+    "label": "Standing",
+    "file": "standing-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 2,
+    "duration": 0.016666666666666666,
+    "inner_columns": 65,
+    "folded": true,
+    "construction": "reference-front-drape",
+    "kara_at_start": true,
+    "fold_variants": {
+      "pouch": "standing-pouch.bin",
+      "gathered": "standing-gathered.bin"
+    },
+    "seam_rms": 0,
+    "drape_revision": "07: front pouch and gathered tuck; no waist ring"
+  },
+  {
+    "label": "Chair",
+    "file": "chair-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 166,
+    "duration": 2.75,
+    "inner_columns": 65,
+    "folded": true,
+    "kara_at_start": true,
+    "loop": false,
+    "construction": "posed-thigh-envelope-drape",
+    "provenance": "CMU recorded 143_18; retargeted; preserved root travel",
+    "prop": {
+      "kind": "chair",
+      "position": [
+        -0.01510643120855093,
+        0.4215034544467926,
+        -0.3498348295688629
+      ],
+      "seat_height": 0.4215034544467926,
+      "width": 0.52,
+      "depth": 0.48
+    },
+    "review_phase": 0.6606060606060606,
+    "maximum_contact_projection_m": 0.0747827654738613
+  },
+  {
+    "label": "Floor",
+    "file": "floor-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 361,
+    "duration": 6.0,
+    "inner_columns": 65,
+    "folded": true,
+    "kara_at_start": true,
+    "loop": false,
+    "construction": "posed-thigh-envelope-drape",
+    "provenance": "Authored contact-keyed animation; not motion capture",
+    "prop": {
+      "kind": "mat",
+      "position": [
+        0,
+        0.005,
+        0.2
+      ]
+    },
+    "review_phase": 0.6,
+    "maximum_contact_projection_m": 0.05569007332739795
+  },
+  {
+    "label": "Jump",
+    "file": "jump-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 109,
+    "duration": 1.8,
+    "inner_columns": 65,
+    "folded": true,
+    "kara_at_start": true,
+    "loop": false,
+    "construction": "posed-thigh-envelope-drape",
+    "provenance": "CMU recorded 143_06; retargeted; preserved root travel",
+    "prop": {},
+    "review_phase": 0.51,
+    "maximum_contact_projection_m": 0.03930935711610845
+  },
+  {
+    "label": "Vault",
+    "file": "vault-cloth.bin",
+    "cols": 97,
+    "rows": 49,
+    "frames": 193,
+    "duration": 3.2,
+    "inner_columns": 0,
+    "folded": true,
+    "kara_at_start": true,
+    "loop": false,
+    "construction": "secured-open-work-fold",
+    "provenance": "Authored contact-keyed animation; not motion capture",
+    "prop": {
+      "kind": "table",
+      "position": [
+        0,
+        0.64,
+        0
+      ],
+      "width": 1.1,
+      "depth": 0.62,
+      "height": 0.64
+    },
+    "review_phase": 0.45,
+    "maximum_contact_projection_m": 0.08114380920716767
+  }
+]

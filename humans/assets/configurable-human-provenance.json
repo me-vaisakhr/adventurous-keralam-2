@@ -1,0 +1,54 @@
+{
+  "source": "MakeHuman/MPFB CC0 system assets",
+  "base": "hm08",
+  "rig": "game_engine",
+  "assets": [
+    {
+      "asset": "clothes/male_casualsuit01/male_casualsuit01.mhclo",
+      "sha256": "78503ed7f56c149843d85e06e1164bc6871ce7319b2ef689237046352cc90de4",
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "eyes/low-poly/low-poly.mhclo",
+      "sha256": "68582e28e9176cba7cfcf35208f671b6201b8d1bc95c32decff61a3160ec34d8",
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "eyebrows/eyebrow001/eyebrow001.mhclo",
+      "sha256": "54c8892c2ba577f4152d779ce1f20f7cd323beb8cbd9cb701796165c221b4f5b",
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "hair/short04/short04.mhclo",
+      "sha256": "d60640aa4c4ffce1aa269647ba436b6ee0bb21bb948f927b84e27a48d2107157",
+      "license": "CC0-1.0"
+    },
+    {
+      "asset": "hair/braid01/braid01.mhclo",
+      "sha256": "e350614dab32230c47d67e7747079b89859d36e62a890ca47890f068eca4f7a9",
+      "license": "CC0-1.0"
+    }
+  ],
+  "morphs": [
+    "BuildMinus",
+    "BuildPlus",
+    "MuscleMinus",
+    "MusclePlus",
+    "FrameMinus",
+    "FramePlus",
+    "MaturityMinus",
+    "MaturityPlus",
+    "ShouldersMinus",
+    "ShouldersPlus",
+    "WaistMinus",
+    "WaistPlus",
+    "HipsMinus",
+    "HipsPlus"
+  ],
+  "adult_only": true,
+  "adult_age_macro_range": [
+    0.5,
+    0.85
+  ],
+  "adult_age_macro_baseline": 0.55
+}

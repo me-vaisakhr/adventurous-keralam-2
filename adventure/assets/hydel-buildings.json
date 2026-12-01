@@ -1,0 +1,5 @@
+[
+ {"name":"Irrigation Section Office","board":"ജലസേചന വകുപ്പ്","x":-4,"z":144,"width":7.4,"depth":4.4,"height":3.1,"roof":"tile-gable","windows":2,"veranda":1.65},
+ {"name":"Kurinji Power House","board":"കുറിഞ്ഞി വൈദ്യുത നിലയം","x":-22,"z":211,"width":9.2,"depth":6.0,"height":4.7,"roof":"tile-gable","windows":4,"veranda":0},
+ {"name":"Substation Control Room","board":"കുറിഞ്ഞി ഉപകേന്ദ്രം","x":13,"z":203,"width":6.4,"depth":4.2,"height":3.2,"roof":"terrace","windows":2,"veranda":0.8}
+]

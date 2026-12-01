@@ -1,0 +1,17 @@
+[remap]
+
+importer="effekseer.effect"
+type="Resource"
+uid="uid://d03yeq7ug7l17"
+path="res://.godot/imported/bucket-spill.efkefc-0e82c9f366826411262ae86e37db4974.res"
+
+[deps]
+
+source_file="res://adventure/assets/water-effects/bucket-spill.efkefc"
+dest_files=["res://.godot/imported/bucket-spill.efkefc-0e82c9f366826411262ae86e37db4974.res"]
+
+[params]
+
+scale=1.0
+data_type=0
+compress=true

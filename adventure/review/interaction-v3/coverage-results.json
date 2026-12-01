@@ -1,0 +1,58 @@
+[
+  {
+    "exposed_upper_skin_pixels": 0,
+    "phase": "driver-enter-030-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.0000000421468477895814,
+      "right_foot": 0.0000000671586235512223
+    }
+  },
+  {
+    "exposed_upper_skin_pixels": 0,
+    "phase": "driver-enter-060-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.000000188486438901236,
+      "right_foot": 0.0000000636577865975596,
+      "support_r": 0.000000044703483581543
+    }
+  },
+  {
+    "exposed_upper_skin_pixels": 587,
+    "phase": "driver-enter-090-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.00000010563021390908,
+      "right_foot": 0.00000000745058059692383
+    }
+  },
+  {
+    "exposed_upper_skin_pixels": 587,
+    "phase": "driver-exit-030-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.00000010563021390908,
+      "right_foot": 0.00000000745058059692383
+    }
+  },
+  {
+    "exposed_upper_skin_pixels": 5971,
+    "phase": "driver-exit-060-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.000000188486438901236,
+      "right_foot": 0.0000000636577865975596,
+      "support_r": 0.000000044703483581543
+    }
+  },
+  {
+    "exposed_upper_skin_pixels": 0,
+    "phase": "driver-exit-090-right",
+    "pose_errors": {
+      "hips": 0.0,
+      "left_foot": 0.0000000421468477895814,
+      "right_foot": 0.0000000671586235512223
+    }
+  }
+]

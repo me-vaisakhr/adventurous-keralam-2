@@ -1,0 +1,30 @@
+{
+  "label": "Standing",
+  "file": "gesture-standing/folded-standing-cloth.bin",
+  "cols": 97,
+  "rows": 49,
+  "frames": 2,
+  "duration": 0.016666666666666666,
+  "inner_columns": 65,
+  "folded": true,
+  "construction": "reference-front-drape",
+  "kara_at_start": true,
+  "fold_variants": {
+    "pouch": "gesture-standing/folded-standing-pouch.bin",
+    "gathered": "gesture-standing/folded-standing-gathered.bin"
+  },
+  "seam_rms": 0,
+  "drape_revision": "07: front pouch and gathered tuck; no waist ring",
+  "motion_file": "gesture-standing-motion.json",
+  "validated_contacts": true,
+  "stance_revision": 15,
+  "local_fit_guard": {
+    "max_correction_m": 0.01367181153687155,
+    "area_ratio": 1.0014412825452883
+  },
+  "validation": {
+    "visible_skin_edge_crossings": 0,
+    "integer_and_midpoint_samples": 3,
+    "all_fold_variants_checked": true
+  }
+}

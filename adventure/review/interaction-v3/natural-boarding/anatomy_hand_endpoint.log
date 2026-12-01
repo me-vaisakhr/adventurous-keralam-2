@@ -1,0 +1,19 @@
+Godot Engine v4.7.2.stable.official.ed1daf0bf - https://godotengine.org
+
+PASS driver actual knees stay anatomically forward through all181 phases; min 0.02011454105377 at 0.0 l
+PASS driver actual left/right ankles retain anatomical order through all181 phases
+PASS driver preserves actual adult femur/calf lengths (0.00000020861626m)
+PASS driver actual hip/knee/ankle paths stay continuous at181 samples (0.05165581777692m)
+PASS driver full-weight support palm reaches the post throughout peg rise (0.00000026656008m)
+PASS driver sliding grip lies on actual windshield-pillar triangles (0.0m, {  })
+ANATOMICAL_KNEE_PATH { "seat": "driver", "backward_count": 0, "backward_first": [], "crossed_ankles": [], "max_joint_step_m": 0.05165581777692, "maximum_step_at": { "frame": 49, "bone": "foot_r" } }
+PASS driver final actual lower skin equals the existing seated pose (0.00000024191451m)
+PASS passenger actual knees stay anatomically forward through all181 phases; min 0.02011454105377 at 0.0 l
+PASS passenger actual left/right ankles retain anatomical order through all181 phases
+PASS passenger preserves actual adult femur/calf lengths (0.00000020861626m)
+PASS passenger actual hip/knee/ankle paths stay continuous at181 samples (0.05165557935834m)
+PASS passenger full-weight support palm reaches the post throughout peg rise (0.00000024978897m)
+PASS passenger sliding grip lies on actual windshield-pillar triangles (0.0m, {  })
+ANATOMICAL_KNEE_PATH { "seat": "passenger", "backward_count": 0, "backward_first": [], "crossed_ankles": [], "max_joint_step_m": 0.05165557935834, "maximum_step_at": { "frame": 49, "bone": "foot_l" } }
+PASS passenger final actual lower skin equals the existing seated pose (0.00000026578451m)
+BOARDING_ANATOMICAL_KNEE_FAILURES []

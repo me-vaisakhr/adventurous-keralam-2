@@ -1,0 +1,42 @@
+[
+  {
+    "clip": "Walk",
+    "style": "default",
+    "body_edge_hits": 0,
+    "examples": [],
+    "max_front_kara_angle": 0,
+    "buried_front_border_samples": 0
+  },
+  {
+    "clip": "Jog",
+    "style": "pouch",
+    "body_edge_hits": 0,
+    "examples": [],
+    "max_front_kara_angle": 0.025000025026031117,
+    "buried_front_border_samples": 0
+  },
+  {
+    "clip": "Jog",
+    "style": "gathered",
+    "body_edge_hits": 0,
+    "examples": [],
+    "max_front_kara_angle": 0.025000025026031117,
+    "buried_front_border_samples": 0
+  },
+  {
+    "clip": "Standing",
+    "style": "pouch",
+    "body_edge_hits": 0,
+    "examples": [],
+    "max_front_kara_angle": 0.025000002828309126,
+    "buried_front_border_samples": 0
+  },
+  {
+    "clip": "Standing",
+    "style": "gathered",
+    "body_edge_hits": 0,
+    "examples": [],
+    "max_front_kara_angle": 0.025000002828309126,
+    "buried_front_border_samples": 0
+  }
+]

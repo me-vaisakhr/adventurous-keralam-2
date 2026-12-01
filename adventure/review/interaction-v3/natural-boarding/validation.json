@@ -1,0 +1,123 @@
+{
+  "status": "natural boarding correction verified; root controller/arm integration review separate",
+  "sources_sha256": {
+    "boarding_motion.gd": "8a90e65225c36bc918450f1ebb53d34c0466f8d29cda1aeca62244888a90e729",
+    "person_visual.gd": "4fb750b60655df4c1cb8db7113e020e52b950ebbc82de4de23f4001d89896574",
+    "limb_pose.gd": "67b92b202cf7c550a2f6e1b6f3761bf52b170a073e7092f0908bd79b1e4f1640",
+    "occupant_layout.gd": "70d64b3224da7e470413be9759088aa03a4ba4fdc8fd4749211deb9b73f20ab2"
+  },
+  "checks": {
+    "anatomy_hand_endpoint": {
+      "passed": true,
+      "checks": 14,
+      "log": "anatomy_hand_endpoint.log"
+    },
+    "order_reverse": {
+      "passed": true,
+      "checks": 18,
+      "log": "order_reverse.log"
+    },
+    "panels_wheel": {
+      "passed": true,
+      "checks": 3,
+      "log": "panels_wheel.log"
+    },
+    "roof": {
+      "passed": true,
+      "checks": 2,
+      "log": "roof.log"
+    },
+    "standing_boundary": {
+      "passed": true,
+      "checks": 22,
+      "log": "standing_boundary.log"
+    },
+    "history_translation": {
+      "passed": true,
+      "checks": 33,
+      "log": "history_translation.log"
+    }
+  },
+  "sampled_phases_per_seat": 181,
+  "seats": [
+    "driver",
+    "passenger"
+  ],
+  "measurements": {
+    "backward_knees": 0,
+    "crossed_ankles": 0,
+    "minimum_anatomical_knee_forward_m": 0.02011454105377,
+    "maximum_limb_length_error_m": 2.0861626e-07,
+    "maximum_181_sample_joint_step_m": 0.05165581777692,
+    "driver_wheel_clearance_min_m": 0.00555750179291,
+    "driver_wheel_witness_phase": 0.91111111111111,
+    "driver_wheel_witness_part": "thigh_l vs conservative rim/spoke disk",
+    "maximum_support_palm_error_m": 2.6656008e-07,
+    "maximum_support_grip_to_actual_pillar_triangle_ray_m": 0.0,
+    "driver_lower_skin_seated_endpoint_difference_m": 2.4191451e-07,
+    "passenger_lower_skin_seated_endpoint_difference_m": 2.6578451e-07
+  },
+  "order": {
+    "BLUE_peg_first": 0.213,
+    "RED_peg_second": 0.297,
+    "upright_peg_stance": [
+      0.372,
+      0.468
+    ],
+    "BLUE_cabin_first": 0.591,
+    "pelvis_supported": 0.735,
+    "RED_cabin_last": 0.861,
+    "exit": "exact reversed ordering verified"
+  },
+  "rendered_images": [
+    {
+      "phase": 0.25,
+      "view": "user",
+      "file": "driver-045-user.png"
+    },
+    {
+      "phase": 0.25,
+      "view": "side",
+      "file": "driver-045-side.png"
+    },
+    {
+      "phase": 0.25,
+      "view": "front",
+      "file": "driver-045-front.png"
+    },
+    {
+      "phase": 0.3,
+      "view": "user",
+      "file": "driver-054-user.png"
+    },
+    {
+      "phase": 0.3,
+      "view": "side",
+      "file": "driver-054-side.png"
+    },
+    {
+      "phase": 0.3,
+      "view": "front",
+      "file": "driver-054-front.png"
+    },
+    {
+      "phase": 0.88,
+      "view": "user",
+      "file": "driver-158-user.png"
+    },
+    {
+      "phase": 0.88,
+      "view": "side",
+      "file": "driver-158-side.png"
+    },
+    {
+      "phase": 0.88,
+      "view": "front",
+      "file": "driver-158-front.png"
+    }
+  ],
+  "rendering": "live current rig; old supported cloth cache disabled; legacy drape used for review",
+  "cloth_cache_status": "Previous boarding caches/export inputs are invalid for these source hashes. No new cloth bake/export was performed.",
+  "seated_pose": "Existing pose_driver and pose_rider lower geometry preserved; high/splayed driving posture remains a separate review item.",
+  "known_visual_limitation": "Late isolated Boarding render uses the existing legacy drape, whose above-chest artifact is visible. These images validate the live rig; no cloth refit or controller arm-transfer preview is implied."
+}

@@ -1,0 +1,1942 @@
+{
+  "audio": "/tmp/monsoon-playthrough-9643/audio.wav",
+  "capture": "native Forward+ real-time frames, no staged teleports",
+  "directory": "/tmp/monsoon-playthrough-9643",
+  "duration": 38.072756,
+  "frames": [
+    {
+      "at": 0.165563,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00000.jpg"
+    },
+    {
+      "at": 0.283431,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00001.jpg"
+    },
+    {
+      "at": 0.353694,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00002.jpg"
+    },
+    {
+      "at": 0.424042,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00003.jpg"
+    },
+    {
+      "at": 0.493345,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00004.jpg"
+    },
+    {
+      "at": 0.557896,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00005.jpg"
+    },
+    {
+      "at": 0.623309,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00006.jpg"
+    },
+    {
+      "at": 0.690201,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00007.jpg"
+    },
+    {
+      "at": 0.756714,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00008.jpg"
+    },
+    {
+      "at": 0.824117,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00009.jpg"
+    },
+    {
+      "at": 0.890438,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00010.jpg"
+    },
+    {
+      "at": 0.957608,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00011.jpg"
+    },
+    {
+      "at": 1.023897,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00012.jpg"
+    },
+    {
+      "at": 1.090716,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00013.jpg"
+    },
+    {
+      "at": 1.157336,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00014.jpg"
+    },
+    {
+      "at": 1.223904,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00015.jpg"
+    },
+    {
+      "at": 1.290005,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00016.jpg"
+    },
+    {
+      "at": 1.356862,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00017.jpg"
+    },
+    {
+      "at": 1.423498,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00018.jpg"
+    },
+    {
+      "at": 1.490264,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00019.jpg"
+    },
+    {
+      "at": 1.556475,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00020.jpg"
+    },
+    {
+      "at": 1.623305,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00021.jpg"
+    },
+    {
+      "at": 1.690005,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00022.jpg"
+    },
+    {
+      "at": 1.75667,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00023.jpg"
+    },
+    {
+      "at": 1.823191,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00024.jpg"
+    },
+    {
+      "at": 1.889962,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00025.jpg"
+    },
+    {
+      "at": 1.956786,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00026.jpg"
+    },
+    {
+      "at": 2.023261,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00027.jpg"
+    },
+    {
+      "at": 2.089937,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00028.jpg"
+    },
+    {
+      "at": 2.156984,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00029.jpg"
+    },
+    {
+      "at": 2.224021,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00030.jpg"
+    },
+    {
+      "at": 2.290676,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00031.jpg"
+    },
+    {
+      "at": 2.357001,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00032.jpg"
+    },
+    {
+      "at": 2.423558,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00033.jpg"
+    },
+    {
+      "at": 2.490509,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00034.jpg"
+    },
+    {
+      "at": 2.556921,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00035.jpg"
+    },
+    {
+      "at": 2.62365,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00036.jpg"
+    },
+    {
+      "at": 2.690148,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00037.jpg"
+    },
+    {
+      "at": 2.756717,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00038.jpg"
+    },
+    {
+      "at": 2.823427,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00039.jpg"
+    },
+    {
+      "at": 2.890252,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00040.jpg"
+    },
+    {
+      "at": 2.957038,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00041.jpg"
+    },
+    {
+      "at": 3.023571,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00042.jpg"
+    },
+    {
+      "at": 3.090197,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00043.jpg"
+    },
+    {
+      "at": 3.156808,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00044.jpg"
+    },
+    {
+      "at": 3.223445,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00045.jpg"
+    },
+    {
+      "at": 3.290157,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00046.jpg"
+    },
+    {
+      "at": 3.356924,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00047.jpg"
+    },
+    {
+      "at": 3.42371,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00048.jpg"
+    },
+    {
+      "at": 3.49012,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00049.jpg"
+    },
+    {
+      "at": 3.556887,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00050.jpg"
+    },
+    {
+      "at": 3.623545,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00051.jpg"
+    },
+    {
+      "at": 3.69039,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00052.jpg"
+    },
+    {
+      "at": 3.756636,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00053.jpg"
+    },
+    {
+      "at": 3.823349,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00054.jpg"
+    },
+    {
+      "at": 3.890084,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00055.jpg"
+    },
+    {
+      "at": 3.957111,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00056.jpg"
+    },
+    {
+      "at": 4.023661,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00057.jpg"
+    },
+    {
+      "at": 4.090119,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00058.jpg"
+    },
+    {
+      "at": 4.156791,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00059.jpg"
+    },
+    {
+      "at": 4.223341,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00060.jpg"
+    },
+    {
+      "at": 4.289846,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00061.jpg"
+    },
+    {
+      "at": 4.356378,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00062.jpg"
+    },
+    {
+      "at": 4.423186,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00063.jpg"
+    },
+    {
+      "at": 4.507421,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00064.jpg"
+    },
+    {
+      "at": 4.580169,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00065.jpg"
+    },
+    {
+      "at": 4.65646,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00066.jpg"
+    },
+    {
+      "at": 4.723052,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00067.jpg"
+    },
+    {
+      "at": 4.789727,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00068.jpg"
+    },
+    {
+      "at": 4.85677,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00069.jpg"
+    },
+    {
+      "at": 4.923521,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00070.jpg"
+    },
+    {
+      "at": 4.988445,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00071.jpg"
+    },
+    {
+      "at": 5.057001,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00072.jpg"
+    },
+    {
+      "at": 5.123658,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00073.jpg"
+    },
+    {
+      "at": 5.190622,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00074.jpg"
+    },
+    {
+      "at": 5.257495,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00075.jpg"
+    },
+    {
+      "at": 5.325045,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00076.jpg"
+    },
+    {
+      "at": 5.393482,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00077.jpg"
+    },
+    {
+      "at": 5.461311,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00078.jpg"
+    },
+    {
+      "at": 5.52898,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00079.jpg"
+    },
+    {
+      "at": 5.595143,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00080.jpg"
+    },
+    {
+      "at": 5.660882,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00081.jpg"
+    },
+    {
+      "at": 5.726949,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00082.jpg"
+    },
+    {
+      "at": 5.792797,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00083.jpg"
+    },
+    {
+      "at": 5.85883,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00084.jpg"
+    },
+    {
+      "at": 5.924585,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00085.jpg"
+    },
+    {
+      "at": 5.990442,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00086.jpg"
+    },
+    {
+      "at": 6.057059,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00087.jpg"
+    },
+    {
+      "at": 6.123692,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00088.jpg"
+    },
+    {
+      "at": 6.190266,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00089.jpg"
+    },
+    {
+      "at": 6.273592,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00090.jpg"
+    },
+    {
+      "at": 6.340876,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00091.jpg"
+    },
+    {
+      "at": 6.407011,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00092.jpg"
+    },
+    {
+      "at": 6.473742,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00093.jpg"
+    },
+    {
+      "at": 6.540406,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00094.jpg"
+    },
+    {
+      "at": 6.607,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00095.jpg"
+    },
+    {
+      "at": 6.673562,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00096.jpg"
+    },
+    {
+      "at": 6.740193,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00097.jpg"
+    },
+    {
+      "at": 6.806824,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00098.jpg"
+    },
+    {
+      "at": 6.87357,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00099.jpg"
+    },
+    {
+      "at": 6.940288,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00100.jpg"
+    },
+    {
+      "at": 7.006924,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00101.jpg"
+    },
+    {
+      "at": 7.073608,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00102.jpg"
+    },
+    {
+      "at": 7.140397,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00103.jpg"
+    },
+    {
+      "at": 7.206836,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00104.jpg"
+    },
+    {
+      "at": 7.273433,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00105.jpg"
+    },
+    {
+      "at": 7.340238,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00106.jpg"
+    },
+    {
+      "at": 7.406817,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00107.jpg"
+    },
+    {
+      "at": 7.473554,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00108.jpg"
+    },
+    {
+      "at": 7.540168,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00109.jpg"
+    },
+    {
+      "at": 7.606933,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00110.jpg"
+    },
+    {
+      "at": 7.673384,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00111.jpg"
+    },
+    {
+      "at": 7.740203,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00112.jpg"
+    },
+    {
+      "at": 7.806671,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00113.jpg"
+    },
+    {
+      "at": 7.87446,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00114.jpg"
+    },
+    {
+      "at": 7.940209,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00115.jpg"
+    },
+    {
+      "at": 8.007096,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00116.jpg"
+    },
+    {
+      "at": 8.073694,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00117.jpg"
+    },
+    {
+      "at": 8.14028,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00118.jpg"
+    },
+    {
+      "at": 8.206848,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00119.jpg"
+    },
+    {
+      "at": 8.27355,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00120.jpg"
+    },
+    {
+      "at": 8.340267,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00121.jpg"
+    },
+    {
+      "at": 8.40697,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00122.jpg"
+    },
+    {
+      "at": 8.473598,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00123.jpg"
+    },
+    {
+      "at": 8.540433,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00124.jpg"
+    },
+    {
+      "at": 8.607014,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00125.jpg"
+    },
+    {
+      "at": 8.673631,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00126.jpg"
+    },
+    {
+      "at": 8.740183,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00127.jpg"
+    },
+    {
+      "at": 8.806944,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00128.jpg"
+    },
+    {
+      "at": 8.8737,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00129.jpg"
+    },
+    {
+      "at": 8.940334,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00130.jpg"
+    },
+    {
+      "at": 9.006926,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00131.jpg"
+    },
+    {
+      "at": 9.073706,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00132.jpg"
+    },
+    {
+      "at": 9.140193,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00133.jpg"
+    },
+    {
+      "at": 9.20703,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00134.jpg"
+    },
+    {
+      "at": 9.273545,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00135.jpg"
+    },
+    {
+      "at": 9.340258,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00136.jpg"
+    },
+    {
+      "at": 9.406859,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00137.jpg"
+    },
+    {
+      "at": 9.473803,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00138.jpg"
+    },
+    {
+      "at": 9.540168,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00139.jpg"
+    },
+    {
+      "at": 9.607076,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00140.jpg"
+    },
+    {
+      "at": 9.673635,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00141.jpg"
+    },
+    {
+      "at": 9.740528,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00142.jpg"
+    },
+    {
+      "at": 9.80767,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00143.jpg"
+    },
+    {
+      "at": 9.875267,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00144.jpg"
+    },
+    {
+      "at": 9.940995,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00145.jpg"
+    },
+    {
+      "at": 10.007093,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00146.jpg"
+    },
+    {
+      "at": 10.07527,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00147.jpg"
+    },
+    {
+      "at": 10.146147,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00148.jpg"
+    },
+    {
+      "at": 10.214535,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00149.jpg"
+    },
+    {
+      "at": 10.281229,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00150.jpg"
+    },
+    {
+      "at": 10.347264,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00151.jpg"
+    },
+    {
+      "at": 10.41221,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00152.jpg"
+    },
+    {
+      "at": 10.477317,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00153.jpg"
+    },
+    {
+      "at": 10.543097,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00154.jpg"
+    },
+    {
+      "at": 10.624239,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00155.jpg"
+    },
+    {
+      "at": 10.697088,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00156.jpg"
+    },
+    {
+      "at": 10.773757,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00157.jpg"
+    },
+    {
+      "at": 10.840368,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00158.jpg"
+    },
+    {
+      "at": 10.906947,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00159.jpg"
+    },
+    {
+      "at": 10.973748,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00160.jpg"
+    },
+    {
+      "at": 11.040269,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00161.jpg"
+    },
+    {
+      "at": 11.107081,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00162.jpg"
+    },
+    {
+      "at": 11.173747,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00163.jpg"
+    },
+    {
+      "at": 11.240137,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00164.jpg"
+    },
+    {
+      "at": 11.308002,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00165.jpg"
+    },
+    {
+      "at": 11.376978,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00166.jpg"
+    },
+    {
+      "at": 11.441708,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00167.jpg"
+    },
+    {
+      "at": 11.506704,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00168.jpg"
+    },
+    {
+      "at": 11.573295,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00169.jpg"
+    },
+    {
+      "at": 11.640367,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00170.jpg"
+    },
+    {
+      "at": 11.706816,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00171.jpg"
+    },
+    {
+      "at": 11.773431,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00172.jpg"
+    },
+    {
+      "at": 11.840377,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00173.jpg"
+    },
+    {
+      "at": 11.906757,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00174.jpg"
+    },
+    {
+      "at": 11.974647,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00175.jpg"
+    },
+    {
+      "at": 12.056854,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00176.jpg"
+    },
+    {
+      "at": 12.124052,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00177.jpg"
+    },
+    {
+      "at": 12.190788,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00178.jpg"
+    },
+    {
+      "at": 12.261135,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00179.jpg"
+    },
+    {
+      "at": 12.329885,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00180.jpg"
+    },
+    {
+      "at": 12.395735,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00181.jpg"
+    },
+    {
+      "at": 12.460244,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00182.jpg"
+    },
+    {
+      "at": 12.526446,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00183.jpg"
+    },
+    {
+      "at": 12.594277,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00184.jpg"
+    },
+    {
+      "at": 12.662189,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00185.jpg"
+    },
+    {
+      "at": 12.727308,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00186.jpg"
+    },
+    {
+      "at": 12.791568,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00187.jpg"
+    },
+    {
+      "at": 12.856949,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00188.jpg"
+    },
+    {
+      "at": 12.923607,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00189.jpg"
+    },
+    {
+      "at": 12.990505,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00190.jpg"
+    },
+    {
+      "at": 13.057092,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00191.jpg"
+    },
+    {
+      "at": 13.123614,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00192.jpg"
+    },
+    {
+      "at": 13.190477,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00193.jpg"
+    },
+    {
+      "at": 13.257335,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00194.jpg"
+    },
+    {
+      "at": 13.323678,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00195.jpg"
+    },
+    {
+      "at": 13.390113,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00196.jpg"
+    },
+    {
+      "at": 13.456928,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00197.jpg"
+    },
+    {
+      "at": 13.523676,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00198.jpg"
+    },
+    {
+      "at": 13.590658,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00199.jpg"
+    },
+    {
+      "at": 13.657119,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00200.jpg"
+    },
+    {
+      "at": 13.723749,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00201.jpg"
+    },
+    {
+      "at": 13.790411,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00202.jpg"
+    },
+    {
+      "at": 13.857067,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00203.jpg"
+    },
+    {
+      "at": 13.923685,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00204.jpg"
+    },
+    {
+      "at": 13.991012,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00205.jpg"
+    },
+    {
+      "at": 14.056798,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00206.jpg"
+    },
+    {
+      "at": 14.1236,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00207.jpg"
+    },
+    {
+      "at": 14.190135,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00208.jpg"
+    },
+    {
+      "at": 14.256988,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00209.jpg"
+    },
+    {
+      "at": 14.32365,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00210.jpg"
+    },
+    {
+      "at": 14.390221,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00211.jpg"
+    },
+    {
+      "at": 14.456448,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00212.jpg"
+    },
+    {
+      "at": 14.523094,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00213.jpg"
+    },
+    {
+      "at": 14.589764,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00214.jpg"
+    },
+    {
+      "at": 14.657028,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00215.jpg"
+    },
+    {
+      "at": 14.723725,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00216.jpg"
+    },
+    {
+      "at": 14.790425,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00217.jpg"
+    },
+    {
+      "at": 14.857223,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00218.jpg"
+    },
+    {
+      "at": 14.92373,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00219.jpg"
+    },
+    {
+      "at": 14.990093,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00220.jpg"
+    },
+    {
+      "at": 15.05676,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00221.jpg"
+    },
+    {
+      "at": 15.123721,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00222.jpg"
+    },
+    {
+      "at": 15.190575,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00223.jpg"
+    },
+    {
+      "at": 15.257078,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00224.jpg"
+    },
+    {
+      "at": 15.323996,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00225.jpg"
+    },
+    {
+      "at": 15.392435,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00226.jpg"
+    },
+    {
+      "at": 15.458547,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00227.jpg"
+    },
+    {
+      "at": 15.525008,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00228.jpg"
+    },
+    {
+      "at": 15.591584,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00229.jpg"
+    },
+    {
+      "at": 15.658645,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00230.jpg"
+    },
+    {
+      "at": 15.726707,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00231.jpg"
+    },
+    {
+      "at": 15.796827,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00232.jpg"
+    },
+    {
+      "at": 15.874166,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00233.jpg"
+    },
+    {
+      "at": 15.944276,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00234.jpg"
+    },
+    {
+      "at": 16.013683,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00235.jpg"
+    },
+    {
+      "at": 16.083126,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00236.jpg"
+    },
+    {
+      "at": 16.156969,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00237.jpg"
+    },
+    {
+      "at": 16.224854,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00238.jpg"
+    },
+    {
+      "at": 16.293304,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00239.jpg"
+    },
+    {
+      "at": 16.360562,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00240.jpg"
+    },
+    {
+      "at": 16.428338,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00241.jpg"
+    },
+    {
+      "at": 16.496206,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00242.jpg"
+    },
+    {
+      "at": 16.564561,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00243.jpg"
+    },
+    {
+      "at": 16.6325,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00244.jpg"
+    },
+    {
+      "at": 16.707299,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00245.jpg"
+    },
+    {
+      "at": 16.775759,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00246.jpg"
+    },
+    {
+      "at": 16.843268,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00247.jpg"
+    },
+    {
+      "at": 16.911058,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00248.jpg"
+    },
+    {
+      "at": 16.97948,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00249.jpg"
+    },
+    {
+      "at": 17.047602,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00250.jpg"
+    },
+    {
+      "at": 17.116469,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00251.jpg"
+    },
+    {
+      "at": 17.19026,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00252.jpg"
+    },
+    {
+      "at": 17.258282,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00253.jpg"
+    },
+    {
+      "at": 17.326557,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00254.jpg"
+    },
+    {
+      "at": 17.393852,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00255.jpg"
+    },
+    {
+      "at": 17.461016,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00256.jpg"
+    },
+    {
+      "at": 17.52793,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00257.jpg"
+    },
+    {
+      "at": 17.59449,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00258.jpg"
+    },
+    {
+      "at": 17.659849,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00259.jpg"
+    },
+    {
+      "at": 17.72486,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00260.jpg"
+    },
+    {
+      "at": 17.790555,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00261.jpg"
+    },
+    {
+      "at": 17.857254,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00262.jpg"
+    },
+    {
+      "at": 17.924967,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00263.jpg"
+    },
+    {
+      "at": 17.991527,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00264.jpg"
+    },
+    {
+      "at": 18.057178,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00265.jpg"
+    },
+    {
+      "at": 18.12383,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00266.jpg"
+    },
+    {
+      "at": 18.190354,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00267.jpg"
+    },
+    {
+      "at": 18.257642,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00268.jpg"
+    },
+    {
+      "at": 18.324179,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00269.jpg"
+    },
+    {
+      "at": 18.391083,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00270.jpg"
+    },
+    {
+      "at": 18.457611,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00271.jpg"
+    },
+    {
+      "at": 18.52375,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00272.jpg"
+    },
+    {
+      "at": 18.590455,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00273.jpg"
+    },
+    {
+      "at": 18.65717,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00274.jpg"
+    },
+    {
+      "at": 18.723686,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00275.jpg"
+    },
+    {
+      "at": 18.790989,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00276.jpg"
+    },
+    {
+      "at": 18.857283,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00277.jpg"
+    },
+    {
+      "at": 18.923912,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00278.jpg"
+    },
+    {
+      "at": 18.9907,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00279.jpg"
+    },
+    {
+      "at": 19.057144,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00280.jpg"
+    },
+    {
+      "at": 19.123841,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00281.jpg"
+    },
+    {
+      "at": 19.190641,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00282.jpg"
+    },
+    {
+      "at": 19.25735,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00283.jpg"
+    },
+    {
+      "at": 19.323547,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00284.jpg"
+    },
+    {
+      "at": 19.390055,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00285.jpg"
+    },
+    {
+      "at": 19.457106,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00286.jpg"
+    },
+    {
+      "at": 19.523854,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00287.jpg"
+    },
+    {
+      "at": 19.590506,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00288.jpg"
+    },
+    {
+      "at": 19.657293,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00289.jpg"
+    },
+    {
+      "at": 19.723708,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00290.jpg"
+    },
+    {
+      "at": 19.790235,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00291.jpg"
+    },
+    {
+      "at": 19.856808,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00292.jpg"
+    },
+    {
+      "at": 19.92539,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00293.jpg"
+    },
+    {
+      "at": 20.011223,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00294.jpg"
+    },
+    {
+      "at": 20.081342,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00295.jpg"
+    },
+    {
+      "at": 20.15817,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00296.jpg"
+    },
+    {
+      "at": 20.246321,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00297.jpg"
+    },
+    {
+      "at": 20.323702,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00298.jpg"
+    },
+    {
+      "at": 20.398724,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00299.jpg"
+    },
+    {
+      "at": 20.486703,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00300.jpg"
+    },
+    {
+      "at": 20.563063,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00301.jpg"
+    },
+    {
+      "at": 20.640792,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00302.jpg"
+    },
+    {
+      "at": 20.722817,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00303.jpg"
+    },
+    {
+      "at": 20.787787,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00304.jpg"
+    },
+    {
+      "at": 20.857574,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00305.jpg"
+    },
+    {
+      "at": 20.931846,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00306.jpg"
+    },
+    {
+      "at": 21.008999,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00307.jpg"
+    },
+    {
+      "at": 21.084596,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00308.jpg"
+    },
+    {
+      "at": 21.16067,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00309.jpg"
+    },
+    {
+      "at": 21.23859,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00310.jpg"
+    },
+    {
+      "at": 21.318338,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00311.jpg"
+    },
+    {
+      "at": 21.397031,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00312.jpg"
+    },
+    {
+      "at": 21.483243,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00313.jpg"
+    },
+    {
+      "at": 21.571037,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00314.jpg"
+    },
+    {
+      "at": 21.657907,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00315.jpg"
+    },
+    {
+      "at": 21.745704,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00316.jpg"
+    },
+    {
+      "at": 21.835458,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00317.jpg"
+    },
+    {
+      "at": 21.922767,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00318.jpg"
+    },
+    {
+      "at": 22.015711,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00319.jpg"
+    },
+    {
+      "at": 22.114955,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00320.jpg"
+    },
+    {
+      "at": 22.2185,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00321.jpg"
+    },
+    {
+      "at": 22.330131,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00322.jpg"
+    },
+    {
+      "at": 22.430231,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00323.jpg"
+    },
+    {
+      "at": 22.527843,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00324.jpg"
+    },
+    {
+      "at": 22.630443,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00325.jpg"
+    },
+    {
+      "at": 22.725672,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00326.jpg"
+    },
+    {
+      "at": 22.830703,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00327.jpg"
+    },
+    {
+      "at": 22.936676,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00328.jpg"
+    },
+    {
+      "at": 23.047383,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00329.jpg"
+    },
+    {
+      "at": 23.15878,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00330.jpg"
+    },
+    {
+      "at": 23.269577,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00331.jpg"
+    },
+    {
+      "at": 23.388593,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00332.jpg"
+    },
+    {
+      "at": 23.507479,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00333.jpg"
+    },
+    {
+      "at": 23.633176,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00334.jpg"
+    },
+    {
+      "at": 23.763877,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00335.jpg"
+    },
+    {
+      "at": 23.873849,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00336.jpg"
+    },
+    {
+      "at": 23.985584,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00337.jpg"
+    },
+    {
+      "at": 24.101594,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00338.jpg"
+    },
+    {
+      "at": 24.225301,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00339.jpg"
+    },
+    {
+      "at": 24.337464,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00340.jpg"
+    },
+    {
+      "at": 24.460164,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00341.jpg"
+    },
+    {
+      "at": 24.571706,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00342.jpg"
+    },
+    {
+      "at": 24.693151,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00343.jpg"
+    },
+    {
+      "at": 24.804311,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00344.jpg"
+    },
+    {
+      "at": 24.923226,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00345.jpg"
+    },
+    {
+      "at": 25.038919,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00346.jpg"
+    },
+    {
+      "at": 25.164761,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00347.jpg"
+    },
+    {
+      "at": 25.28567,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00348.jpg"
+    },
+    {
+      "at": 25.393482,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00349.jpg"
+    },
+    {
+      "at": 25.507897,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00350.jpg"
+    },
+    {
+      "at": 25.620481,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00351.jpg"
+    },
+    {
+      "at": 25.74391,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00352.jpg"
+    },
+    {
+      "at": 25.856337,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00353.jpg"
+    },
+    {
+      "at": 25.976791,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00354.jpg"
+    },
+    {
+      "at": 26.086382,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00355.jpg"
+    },
+    {
+      "at": 26.199049,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00356.jpg"
+    },
+    {
+      "at": 26.305625,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00357.jpg"
+    },
+    {
+      "at": 26.419514,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00358.jpg"
+    },
+    {
+      "at": 26.541299,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00359.jpg"
+    },
+    {
+      "at": 26.651873,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00360.jpg"
+    },
+    {
+      "at": 26.768221,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00361.jpg"
+    },
+    {
+      "at": 26.879686,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00362.jpg"
+    },
+    {
+      "at": 26.98915,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00363.jpg"
+    },
+    {
+      "at": 27.103435,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00364.jpg"
+    },
+    {
+      "at": 27.218002,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00365.jpg"
+    },
+    {
+      "at": 27.332364,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00366.jpg"
+    },
+    {
+      "at": 27.448381,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00367.jpg"
+    },
+    {
+      "at": 27.558306,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00368.jpg"
+    },
+    {
+      "at": 27.669252,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00369.jpg"
+    },
+    {
+      "at": 27.783682,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00370.jpg"
+    },
+    {
+      "at": 27.899233,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00371.jpg"
+    },
+    {
+      "at": 28.011119,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00372.jpg"
+    },
+    {
+      "at": 28.119892,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00373.jpg"
+    },
+    {
+      "at": 28.236373,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00374.jpg"
+    },
+    {
+      "at": 28.351064,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00375.jpg"
+    },
+    {
+      "at": 28.469131,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00376.jpg"
+    },
+    {
+      "at": 28.583993,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00377.jpg"
+    },
+    {
+      "at": 28.701848,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00378.jpg"
+    },
+    {
+      "at": 28.818674,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00379.jpg"
+    },
+    {
+      "at": 28.939928,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00380.jpg"
+    },
+    {
+      "at": 29.053202,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00381.jpg"
+    },
+    {
+      "at": 29.146042,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00382.jpg"
+    },
+    {
+      "at": 29.243342,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00383.jpg"
+    },
+    {
+      "at": 29.337176,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00384.jpg"
+    },
+    {
+      "at": 29.431199,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00385.jpg"
+    },
+    {
+      "at": 29.524837,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00386.jpg"
+    },
+    {
+      "at": 29.619498,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00387.jpg"
+    },
+    {
+      "at": 29.715193,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00388.jpg"
+    },
+    {
+      "at": 29.814432,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00389.jpg"
+    },
+    {
+      "at": 29.91501,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00390.jpg"
+    },
+    {
+      "at": 30.014577,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00391.jpg"
+    },
+    {
+      "at": 30.115553,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00392.jpg"
+    },
+    {
+      "at": 30.216638,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00393.jpg"
+    },
+    {
+      "at": 30.318065,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00394.jpg"
+    },
+    {
+      "at": 30.418731,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00395.jpg"
+    },
+    {
+      "at": 30.512597,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00396.jpg"
+    },
+    {
+      "at": 30.610559,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00397.jpg"
+    },
+    {
+      "at": 30.7095,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00398.jpg"
+    },
+    {
+      "at": 30.805369,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00399.jpg"
+    },
+    {
+      "at": 30.902166,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00400.jpg"
+    },
+    {
+      "at": 30.997071,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00401.jpg"
+    },
+    {
+      "at": 31.092194,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00402.jpg"
+    },
+    {
+      "at": 31.187692,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00403.jpg"
+    },
+    {
+      "at": 31.27814,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00404.jpg"
+    },
+    {
+      "at": 31.372277,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00405.jpg"
+    },
+    {
+      "at": 31.466197,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00406.jpg"
+    },
+    {
+      "at": 31.559842,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00407.jpg"
+    },
+    {
+      "at": 31.653483,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00408.jpg"
+    },
+    {
+      "at": 31.744072,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00409.jpg"
+    },
+    {
+      "at": 31.83729,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00410.jpg"
+    },
+    {
+      "at": 31.931182,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00411.jpg"
+    },
+    {
+      "at": 32.02392,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00412.jpg"
+    },
+    {
+      "at": 32.116189,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00413.jpg"
+    },
+    {
+      "at": 32.206579,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00414.jpg"
+    },
+    {
+      "at": 32.30001,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00415.jpg"
+    },
+    {
+      "at": 32.392954,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00416.jpg"
+    },
+    {
+      "at": 32.485708,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00417.jpg"
+    },
+    {
+      "at": 32.577389,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00418.jpg"
+    },
+    {
+      "at": 32.673442,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00419.jpg"
+    },
+    {
+      "at": 32.767764,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00420.jpg"
+    },
+    {
+      "at": 32.865302,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00421.jpg"
+    },
+    {
+      "at": 32.958775,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00422.jpg"
+    },
+    {
+      "at": 33.052869,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00423.jpg"
+    },
+    {
+      "at": 33.147823,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00424.jpg"
+    },
+    {
+      "at": 33.242806,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00425.jpg"
+    },
+    {
+      "at": 33.341532,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00426.jpg"
+    },
+    {
+      "at": 33.44152,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00427.jpg"
+    },
+    {
+      "at": 33.539892,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00428.jpg"
+    },
+    {
+      "at": 33.637734,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00429.jpg"
+    },
+    {
+      "at": 33.737061,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00430.jpg"
+    },
+    {
+      "at": 33.816555,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00431.jpg"
+    },
+    {
+      "at": 33.887769,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00432.jpg"
+    },
+    {
+      "at": 33.988546,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00433.jpg"
+    },
+    {
+      "at": 34.090938,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00434.jpg"
+    },
+    {
+      "at": 34.190816,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00435.jpg"
+    },
+    {
+      "at": 34.285387,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00436.jpg"
+    },
+    {
+      "at": 34.372458,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00437.jpg"
+    },
+    {
+      "at": 34.473557,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00438.jpg"
+    },
+    {
+      "at": 34.573318,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00439.jpg"
+    },
+    {
+      "at": 34.674879,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00440.jpg"
+    },
+    {
+      "at": 34.773353,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00441.jpg"
+    },
+    {
+      "at": 34.871631,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00442.jpg"
+    },
+    {
+      "at": 34.970368,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00443.jpg"
+    },
+    {
+      "at": 35.067653,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00444.jpg"
+    },
+    {
+      "at": 35.164737,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00445.jpg"
+    },
+    {
+      "at": 35.261815,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00446.jpg"
+    },
+    {
+      "at": 35.360262,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00447.jpg"
+    },
+    {
+      "at": 35.458043,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00448.jpg"
+    },
+    {
+      "at": 35.554523,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00449.jpg"
+    },
+    {
+      "at": 35.647981,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00450.jpg"
+    },
+    {
+      "at": 35.745467,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00451.jpg"
+    },
+    {
+      "at": 35.847332,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00452.jpg"
+    },
+    {
+      "at": 35.948243,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00453.jpg"
+    },
+    {
+      "at": 36.0491,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00454.jpg"
+    },
+    {
+      "at": 36.113507,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00455.jpg"
+    },
+    {
+      "at": 36.21256,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00456.jpg"
+    },
+    {
+      "at": 36.314047,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00457.jpg"
+    },
+    {
+      "at": 36.413914,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00458.jpg"
+    },
+    {
+      "at": 36.478225,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00459.jpg"
+    },
+    {
+      "at": 36.578714,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00460.jpg"
+    },
+    {
+      "at": 36.680726,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00461.jpg"
+    },
+    {
+      "at": 36.781632,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00462.jpg"
+    },
+    {
+      "at": 36.88295,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00463.jpg"
+    },
+    {
+      "at": 36.982832,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00464.jpg"
+    },
+    {
+      "at": 37.081009,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00465.jpg"
+    },
+    {
+      "at": 37.177434,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00466.jpg"
+    },
+    {
+      "at": 37.279441,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00467.jpg"
+    },
+    {
+      "at": 37.380902,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00468.jpg"
+    },
+    {
+      "at": 37.480953,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00469.jpg"
+    },
+    {
+      "at": 37.580175,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00470.jpg"
+    },
+    {
+      "at": 37.678854,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00471.jpg"
+    },
+    {
+      "at": 37.780827,
+      "file": "/tmp/monsoon-playthrough-9643/frame-00472.jpg"
+    }
+  ],
+  "stages": [
+    {
+      "label": "On foot",
+      "time": 0.000002
+    },
+    {
+      "label": "Enter the right-hand driver door",
+      "time": 1.849583
+    },
+    {
+      "label": "Glow plugs and diesel ignition",
+      "time": 4.962679
+    },
+    {
+      "label": "Drive the estate road",
+      "time": 11.333154
+    },
+    {
+      "label": "Interior steering and pedals",
+      "time": 15.247783
+    },
+    {
+      "label": "Park and step out",
+      "time": 19.882247
+    },
+    {
+      "label": "Walk to and open the bonnet",
+      "time": 22.760699
+    },
+    {
+      "label": "Independent tailgate and rear padutha",
+      "time": 31.14989
+    },
+    {
+      "label": "Estate route map",
+      "time": 33.793281
+    },
+    {
+      "label": "Monsoon shower",
+      "time": 35.609201
+    }
+  ]
+}

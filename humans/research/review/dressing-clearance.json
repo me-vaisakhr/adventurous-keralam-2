@@ -1,0 +1,20 @@
+{
+  "Wear": {
+    "method": "oriented nearest skin and shorts surfaces; no convex/radial body envelope",
+    "maximum_surface_projection_m": 0.01184840584367326,
+    "projected_samples": 18909,
+    "waist_and_hand_foot_anchors_preserved": true
+  },
+  "Fold": {
+    "method": "oriented nearest skin and shorts surfaces; no convex/radial body envelope",
+    "maximum_surface_projection_m": 0.05586121722863689,
+    "projected_samples": 55021,
+    "waist_and_hand_foot_anchors_preserved": true
+  },
+  "Unfold": {
+    "method": "oriented nearest skin and shorts surfaces; no convex/radial body envelope",
+    "maximum_surface_projection_m": 0.013194385114728325,
+    "projected_samples": 22534,
+    "waist_and_hand_foot_anchors_preserved": true
+  }
+}

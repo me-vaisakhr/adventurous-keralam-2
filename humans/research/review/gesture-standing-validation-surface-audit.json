@@ -1,0 +1,30 @@
+[
+  {
+    "profile": "Standing-folded",
+    "sampled_frames": 3,
+    "skin_edge_crossings": 0,
+    "visible_edge_crossings": 0,
+    "examples": []
+  },
+  {
+    "profile": "Standing-gathered",
+    "sampled_frames": 3,
+    "skin_edge_crossings": 0,
+    "visible_edge_crossings": 0,
+    "examples": []
+  },
+  {
+    "profile": "Standing-long",
+    "sampled_frames": 3,
+    "skin_edge_crossings": 0,
+    "visible_edge_crossings": 0,
+    "examples": []
+  },
+  {
+    "profile": "Standing-pouch",
+    "sampled_frames": 3,
+    "skin_edge_crossings": 0,
+    "visible_edge_crossings": 0,
+    "examples": []
+  }
+]

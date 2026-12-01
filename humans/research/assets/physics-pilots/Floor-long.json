@@ -1,0 +1,23 @@
+{
+  "label": "Floor",
+  "file": "physics-pilots/floor-long.bin",
+  "cols": 97,
+  "rows": 41,
+  "frames": 271,
+  "duration": 4.5,
+  "folded": false,
+  "inner_columns": 65,
+  "kara_at_start": false,
+  "secured_wrap": true,
+  "construction": "single-rectangular-wrap",
+  "loop": false,
+  "solver": "Blender cloth driven by weak anatomical guides; millimetre contacts",
+  "motion_digest": "18ff97d9c30efcf77474aa1cbf9f8cfa0b00391c11a2e0c995ac424f44e98deb",
+  "anatomical_support": true,
+  "support_revision": 14,
+  "support_reference": "draped neutral cloth; continuous anatomical cage",
+  "free_motion_limit_m": 0.006,
+  "raw_solver": "Blender offline cloth/body/self/support collisions",
+  "cloth_ease_m": 0.035004552841186524,
+  "experimental": true
+}

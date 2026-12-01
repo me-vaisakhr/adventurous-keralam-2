@@ -1,0 +1,13 @@
+{
+  "version": 1,
+  "region": "north-valley",
+  "seed": 5279,
+  "upstream": "FastNoise2 v1.1.1 / 903c1f2d2f9d53ddce94cd223f32727d9ab3aeaa",
+  "strictFp": true,
+  "layers": [
+    {"channel": "soil", "node": "Perlin", "metres": 17, "seed_offset": 0},
+    {"channel": "grain", "node": "Simplex", "metres": 6, "seed_offset": 193},
+    {"channel": "damp", "node": "Perlin", "metres": 28, "seed_offset": 1193}
+  ],
+  "habitat_exclusions": []
+}

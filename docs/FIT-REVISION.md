@@ -1,0 +1,3 @@
+# Fit revision from six close-up reports
+
+Correct the rear fender return downward into the step, reduce upholstery/tunnel bulk, close the footwell and lower sill, and reduce the upper windscreen/canopy height by roughly 6 cm while retaining tyre and axle dimensions. Match the canvas front edge to the actual windscreen top and the rear/side curtain edges to the roof curve. Rebuild wipers as flat sprung arms and parallel rubber blades rotating around the windscreen normal; use a continuous cycle and finish the return stroke when switched off. Extend the grille down toward the bumper and enlarge the badge/plate lettering. Verify a neutral side/front/interior/rear gallery and wiper motion, including park and glass-plane clearance.

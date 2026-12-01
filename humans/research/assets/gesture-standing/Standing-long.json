@@ -1,0 +1,39 @@
+{
+  "label": "Standing",
+  "file": "gesture-standing/long-standing-long.bin",
+  "cols": 97,
+  "rows": 49,
+  "frames": 2,
+  "duration": 0.016666666666666666,
+  "folded": false,
+  "inner_columns": 0,
+  "kara_at_start": false,
+  "secured_wrap": true,
+  "construction": "single-rectangular-wrap",
+  "loop": true,
+  "solver": "Offline Blender cotton with actual rendered body and self collision",
+  "motion_digest": "c1de7b318feb92cf0512cad637452256948d261b5474bac856b5f97486d9971a",
+  "anatomical_support": true,
+  "free_motion_limit_m": 0.006,
+  "support_reference": "draped neutral cloth; continuous anatomical cage",
+  "support_revision": 14,
+  "raw_solver": "Blender offline cloth/body/self/support collisions",
+  "cloth_ease_m": 0.035004552841186524,
+  "support_engine_sha256": "05def5dee3ab95a4960038dc5ef96d5045fe5a8143779dc3d7ba7bcefdc2fb06",
+  "support_prop_digest": "44136fa355b3678a1146ad16f7e8649e94fb4fc21fe77e8310c060f61caaff8a",
+  "experimental": true,
+  "physics_quality": 20,
+  "physics_collision_quality": 8,
+  "validated_contacts": true,
+  "motion_file": "gesture-standing-motion.json",
+  "stance_revision": 15,
+  "local_fit_guard": {
+    "max_correction_m": 0.02315061684921103,
+    "area_ratio": 1.0026921149329888
+  },
+  "validation": {
+    "visible_skin_edge_crossings": 0,
+    "integer_and_midpoint_samples": 3,
+    "all_fold_variants_checked": true
+  }
+}

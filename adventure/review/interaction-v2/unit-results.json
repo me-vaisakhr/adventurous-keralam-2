@@ -1,0 +1,114 @@
+[
+  {
+    "test": "occupant_policy_contract",
+    "exit": 0,
+    "pass_lines": 30,
+    "errors": [],
+    "log": "/tmp/monsoon-final-occupant_policy_contract-console.log"
+  },
+  {
+    "test": "occupant_motion_contract",
+    "exit": 0,
+    "pass_lines": 425,
+    "errors": [],
+    "log": "/tmp/monsoon-final-occupant_motion_contract-console.log"
+  },
+  {
+    "test": "steering_grips_contract",
+    "exit": 0,
+    "pass_lines": 28,
+    "errors": [],
+    "log": "/tmp/monsoon-final-steering_grips_contract-console.log"
+  },
+  {
+    "test": "cabin_clearance_contract",
+    "exit": 0,
+    "pass_lines": 3,
+    "errors": [],
+    "log": "/tmp/monsoon-final-cabin_clearance_contract-console.log"
+  },
+  {
+    "test": "person_contract",
+    "exit": 0,
+    "pass_lines": 16,
+    "errors": [],
+    "log": "/tmp/monsoon-final-person_contract-console.log"
+  },
+  {
+    "test": "canvas_action_contract",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "log": "/tmp/monsoon-final-canvas_action_contract-console.log"
+  },
+  {
+    "test": "contact_commit_contract",
+    "exit": 0,
+    "pass_lines": 8,
+    "errors": [],
+    "log": "/tmp/monsoon-final-contact_commit_contract-console.log"
+  },
+  {
+    "test": "highlight_contract",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "log": "/tmp/monsoon-final-highlight_contract-console.log"
+  },
+  {
+    "test": "ignition_feedback_contract",
+    "exit": 0,
+    "pass_lines": 89,
+    "errors": [],
+    "log": "/tmp/monsoon-final-ignition_feedback_contract-console.log"
+  },
+  {
+    "test": "drive_feedback_contract",
+    "exit": 0,
+    "pass_lines": 93,
+    "errors": [],
+    "log": "/tmp/monsoon-final-drive_feedback_contract-console.log"
+  },
+  {
+    "test": "hud_contract",
+    "exit": 0,
+    "pass_lines": 53,
+    "errors": [],
+    "log": "/tmp/monsoon-final-hud_contract-console.log"
+  },
+  {
+    "test": "pose_contract",
+    "exit": 0,
+    "pass_lines": 6,
+    "errors": [],
+    "log": "/tmp/monsoon-final-pose_contract-console.log"
+  },
+  {
+    "test": "state_contract",
+    "exit": 0,
+    "pass_lines": 18,
+    "errors": [],
+    "log": "/tmp/monsoon-final-state_contract-console.log"
+  },
+  {
+    "test": "world_contract",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "log": "/tmp/monsoon-final-world_contract-console.log"
+  },
+  {
+    "test": "audio_contract",
+    "exit": 0,
+    "pass_lines": 64,
+    "errors": [],
+    "log": "/tmp/monsoon-final-audio_contract-console.log"
+  },
+  {
+    "test": "snapshot_contract",
+    "exit": 0,
+    "pass_lines": 0,
+    "errors": [],
+    "log": "/tmp/monsoon-final-snapshot_contract-console.log"
+  }
+]

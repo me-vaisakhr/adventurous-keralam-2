@@ -1,0 +1,5 @@
+[configuration]
+entry_symbol="kerala_ozz_init"
+compatibility_minimum="4.5"
+[libraries]
+macos.arm64="res://bin/libkerala_ozz.dylib"

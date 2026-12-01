@@ -1,0 +1,108 @@
+{
+  "version": 21,
+  "status": "corrected front tuck; scoped geometry and native checks pass; fixed-body authored study",
+  "choreography": [
+    "leg-assisted rear pickup with planted support foot",
+    "right hand sweeps broad doubled material across the front",
+    "left hand takes the bordered tip while right maintains separate support",
+    "left tip passes over a rounded lip into the doubled front fold outside the shirt",
+    "release and settle; original waist remains beneath the shirt",
+    "unfold withdraws and straightens the tip before staggered layer release"
+  ],
+  "pace": {
+    "Wear": 1.4,
+    "Fold": 1.0,
+    "Unfold": 1.5
+  },
+  "reference": {
+    "primary": "work/humans/research/mundu-fold-video/white-red-method.jpg",
+    "limit": "Saved edited reference crops the initial pickup; the leg-assisted lead-in is authored from the user correction, not measured mocap. The dark outfit is a separate method, not a continuation."
+  },
+  "passes": {
+    "contract": "pass",
+    "temporal_and_silhouette": "pass",
+    "leg_pickup": "pass",
+    "tuck_path": "pass",
+    "native_foot_contacts": 15,
+    "native_hand_contacts": 636,
+    "maximum_wrist_degrees": 15.7271987055132,
+    "hand_mesh_separation_samples": 101,
+    "front_self_intersection_samples": 704,
+    "front_self_intersection_pairs": 0,
+    "front_surface_audit": {
+      "samples": 239,
+      "skin": 0,
+      "shorts": 0,
+      "shirt": 0
+    },
+    "coverage_rays": 283962,
+    "coverage_failures": 0,
+    "max_step_m": {
+      "Wear": 0.03642189140251357,
+      "Fold": 0.05572375157015758,
+      "Unfold": 0.04060894144714354
+    },
+    "handoff": {
+      "passes": 4,
+      "entry_blend_frames": 8,
+      "unfold_entry_blend_frames": 6,
+      "maximum_contact_adjustment_m": 0.010546272527465579,
+      "maximum_arm_angle_per_frame_degrees": 10.8364545569303
+    }
+  },
+  "audit_scope": {
+    "self": "Entire Fold and Unfold; exact native cloth triangle diagonal, integer and half frames; front ROI above .48m",
+    "surfaces": "Every Fold frame114..243 and Unfold frame0..108, front ROI against torso, shorts and all three shirts; intentional arm/finger grips excluded",
+    "coverage": "Twelve viewing directions; 5mm waist-height and 2cm lateral samples; Wear after shirt is lowered, entire Fold and Unfold. Shorts never count as cover."
+  },
+  "physics": {
+    "use": "Raw bake supplies bounded secondary inertia; final contact claims come from direct geometry audits.",
+    "raw_shirt_fit": {
+      "basis_clearance_m": 0.003,
+      "front_tuck_lift_m": 0.08
+    },
+    "final_shirt_fit": {
+      "basis_clearance_m": 0.009,
+      "front_tuck_lift_m": 0.062
+    },
+    "maximum_local_shirt_fit_m": 0.011307217202804542,
+    "material_chart": {
+      "minimum_sampled_map_jacobian": 0.7085416762460147,
+      "maximum_secondary_displacement_m": 0.018149524506080737,
+      "maximum_grid_pin_correction_m": 0.00913401263004669,
+      "maximum_radius_m": 0.3913848017603628,
+      "original_waist_and_active_grips_retained": true,
+      "added_cover_geometry": false,
+      "lower_return_spacing_minimum_scale": 0.2,
+      "physics_use": "bounded secondary inertia; final contacts verified on conditioned geometry",
+      "raw_bake_shirt_fit": {
+        "basis_clearance_m": 0.003,
+        "front_tuck_lift_m": 0.08
+      },
+      "final_shirt_fit": {
+        "basis_clearance_m": 0.009,
+        "front_tuck_lift_m": 0.062
+      }
+    }
+  },
+  "limitations": [
+    "Fixed adult body and authored choreography; not a general configurable wardrobe or unrestricted cloth solver.",
+    "Some hidden underlayer intersections remain during early pickup; this is not a global collision-free claim. No sampled skin intersections were found in the pickup recheck."
+  ],
+  "validated_contacts": false,
+  "added_cover_geometry": false,
+  "hidden_body_geometry": false,
+  "launcher": "Preview corrected mundu folding.command",
+  "video": "review/dressing21-fold.mp4",
+  "unfold_video": "review/dressing21-unfold.mp4",
+  "hashes": {
+    "assets/transition-actor-dressing.glb": "5e7de578f6af86652e9fc2602c1963d11b8e1a881ec1960fff4fc906b7ec87fd",
+    "assets/dressing/fold.bin": "c2566d6a90a08dff3050845ed9298934fc7c983cda5c799e5763aa0e9700f907",
+    "assets/dressing/unfold.bin": "e467e58e9cd159e36d641d7cbae1edb082d61f7e183f419c9540cfeb25f75f5f",
+    "assets/dressing-clips.json": "5f36ed36f0de43477eff5699307d19cc47770af6a09d9325591f556d0f21e827",
+    "assets/dressing/Fold-motion.json": "ae2ad2f7db2ac055f756631ddcc2b56c9a614e8fba784ba451408e8ffe75bcf2",
+    "assets/dressing/Unfold-motion.json": "65c1da5528f6f530fe9e5130a47a447c6e861b0f14a4ef426aaaf6ba5885eca6",
+    "review/dressing21-fold.mp4": "0e4cd2c78594cf930ceba14c0782bafd9fd66c4d0adda03e6969ac47f8fdf028",
+    "review/dressing21-unfold.mp4": "3835570d23bcecc63f7dbd6f66e8c7e4b342aa1218d99ee1256c34fd85c96c7f"
+  }
+}
