@@ -1,0 +1,32 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adventurous Keralam</title>
+<style>*{box-sizing:border-box}body{margin:0;background:#17251c;color:#fff8e5;font:18px system-ui}canvas{width:100vw;height:100vh;display:block}section{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#17251c}button{font:inherit;padding:.7em 2em;cursor:pointer}section[hidden]{display:none}</style>
+<canvas id="canvas" tabindex="0"></canvas><section id="loader"><h1>Adventurous Keralam</h1><button id="play">Play the estate pilot</button><p id="status" role="status"></p></section>
+<script src="./index.js"></script><script type="module">
+const status = document.querySelector("#status"), canvas = document.querySelector("canvas"), play = document.querySelector("#play");
+play.onclick = async () => {
+  play.disabled = true;
+  try {
+    status.textContent = "Loading the village…";
+    await import("./simulation.js");
+    const engine = new Engine({canvas, executable:"index", canvasResizePolicy:2, persistentPaths:["/userfs"]});
+    const meta = await (await fetch("./pack.json")).json();
+    const bytes = new Uint8Array(meta.size);
+    let offset = 0;
+    for (const part of meta.parts) {
+      const response = await fetch(part);
+      if (!response.ok) throw Error(part + " download failed");
+      const block = await new Response(response.body.pipeThrough(new DecompressionStream("gzip"))).arrayBuffer();
+      bytes.set(new Uint8Array(block),offset);
+      offset += block.byteLength;
+      status.textContent = "Loading village assets · " + Math.round(offset/meta.size*100) + "%";
+    }
+    if (offset !== meta.size) throw Error("Incomplete game download");
+    status.textContent = "Starting Godot…";
+    await engine.init("index");
+    await engine.preloadFile(bytes, "index.pck");
+    await engine.start({args:["--main-pack","index.pck"]});
+    document.querySelector("#loader").hidden = true;
+    canvas.focus();
+  } catch (e) {status.textContent = "Unable to start the game. " + e.message; console.error(e); play.disabled = false;}
+};
+</script></html>
