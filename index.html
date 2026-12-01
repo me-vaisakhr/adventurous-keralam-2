@@ -23,7 +23,7 @@ play.onclick = async () => {
     if (offset !== meta.size) throw Error("Incomplete game download");
     status.textContent = "Starting Godot…";
     await engine.init("index");
-    await engine.preloadFile(bytes, "index.pck");
+    await engine.preloadFile(bytes.buffer, "index.pck");
     await engine.start({args:["--main-pack","index.pck"]});
     document.querySelector("#loader").hidden = true;
     canvas.focus();
