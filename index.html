@@ -1,14 +1,34 @@
 <!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Adventurous Keralam</title>
 <style>*{box-sizing:border-box}body{margin:0;background:#17251c;color:#fff8e5;font:18px system-ui}canvas{width:100vw;height:100vh;display:block}section{position:absolute;inset:0;display:grid;place-content:center;text-align:center;background:#17251c}button{font:inherit;padding:.7em 2em;cursor:pointer}section[hidden]{display:none}</style>
 <canvas id="canvas" tabindex="0"></canvas><section id="loader"><h1>Adventurous Keralam</h1><button id="play">Play the estate pilot</button><p id="status" role="status"></p></section>
-<script src="./index.js"></script><script type="module">
+<script src="./index.js?v=2"></script><script type="module">
 const status = document.querySelector("#status"), canvas = document.querySelector("canvas"), play = document.querySelector("#play");
+const loader = document.querySelector("#loader");
+let failed = false;
+function showFailure(message) {
+  failed = true;
+  loader.hidden = false;
+  status.textContent = message;
+  play.textContent = "Reload game";
+  play.disabled = false;
+  play.onclick = () => location.reload();
+}
+canvas.addEventListener("webglcontextlost", () => showFailure("The browser lost its graphics context. Reload to restart the game."));
+function resizeCanvas() {
+  const scale = Math.min(1, 1440 / innerWidth, 900 / innerHeight);
+  canvas.width = Math.max(1, Math.round(innerWidth * scale));
+  canvas.height = Math.max(1, Math.round(innerHeight * scale));
+}
+resizeCanvas();
+window.addEventListener("resize", resizeCanvas);
 play.onclick = async () => {
   play.disabled = true;
   try {
     status.textContent = "Loading the village…";
+    const missing = Engine.getMissingFeatures({threads:false});
+    if (missing.length) throw Error(missing.join(", "));
     await import("./simulation.js");
-    const engine = new Engine({canvas, executable:"index", canvasResizePolicy:2, persistentPaths:["/userfs"]});
+    const engine = new Engine({canvas, executable:"index", canvasResizePolicy:0, onExit:code => showFailure("The game closed (exit " + code + ")."), persistentPaths:["/userfs"]});
     const meta = await (await fetch("./pack.json")).json();
     const bytes = new Uint8Array(meta.size);
     let offset = 0;
@@ -23,10 +43,11 @@ play.onclick = async () => {
     if (offset !== meta.size) throw Error("Incomplete game download");
     status.textContent = "Starting Godot…";
     await engine.init("index");
-    await engine.preloadFile(bytes.buffer, "index.pck");
+    engine.copyToFS("/index.pck", bytes.buffer);
     await engine.start({args:["--main-pack","index.pck"]});
-    document.querySelector("#loader").hidden = true;
+    if (failed) return;
+    loader.hidden = true;
     canvas.focus();
-  } catch (e) {status.textContent = "Unable to start the game. " + e.message; console.error(e); play.disabled = false;}
+  } catch (e) {showFailure("Unable to start the game. " + e.message); console.error(e);}
 };
 </script></html>
