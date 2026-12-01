@@ -4,6 +4,7 @@ const Chunks=preload("res://scripts/terrain_chunks.gd")
 const TILE=64
 
 static func install(host:Node3D,chunk:Dictionary)->Node3D:
+	if OS.has_feature("web"):return null
 	if not ClassDB.class_exists("Terrain3D"):
 		var status:=GDExtensionManager.load_extension("res://addons/terrain_3d/terrain.gdextension")
 		if status!=GDExtensionManager.LOAD_STATUS_OK:return null

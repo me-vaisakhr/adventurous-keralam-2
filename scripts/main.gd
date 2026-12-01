@@ -5,6 +5,7 @@ const JeepVisual = preload('res://scripts/jeep_visual.gd')
 var scenery: Node3D
 var jeep: Node3D
 var camera: Camera3D
+var browser_simulation: JavaScriptObject
 var peer := StreamPeerTCP.new()
 var child_pid := -1
 var port := 0
@@ -70,19 +71,22 @@ func _ready() -> void:
 		if arg == '--smoke': smoke = true
 		if arg == '--test-session': test_session = true
 	# Each window owns its simulation; another open instance cannot steal its controls.
-	port = 49152 + OS.get_process_id()%16384
-	var node := '/opt/homebrew/bin/node'
-	if not FileAccess.file_exists(node): node = 'node'
-	var server_path := ProjectSettings.globalize_path('res://bridge/server.mjs')
-	if not OS.has_feature('editor') and OS.has_feature('macos'):
-		var resources := OS.get_executable_path().get_base_dir().path_join('../Resources')
-		node = resources.path_join('runtime/node')
-		server_path = resources.path_join('bridge/server.mjs')
-	var save_file := simulation_save_path()
-	if not OS.has_feature('editor'):
-		save_file = OS.get_user_data_dir().path_join(save_file.get_file())
-	if capture or smoke or test_session: save_file = ''
-	child_pid = OS.create_process(node,[server_path,str(port),save_file,"village" if preload("res://scripts/water_depth.gd").active else "studio","--estate-pilot" if preload("res://scripts/terrain_chunks.gd").enabled else "",preload("res://scripts/terrain_chunks.gd").bank.path if preload("res://scripts/terrain_chunks.gd").bank else ""])
+	if OS.has_feature('web'):
+		browser_simulation = JavaScriptBridge.get_interface('KeralamSimulation')
+	else:
+		port = 49152 + OS.get_process_id()%16384
+		var node := '/opt/homebrew/bin/node'
+		if not FileAccess.file_exists(node): node = 'node'
+		var server_path := ProjectSettings.globalize_path('res://bridge/server.mjs')
+		if not OS.has_feature('editor') and OS.has_feature('macos'):
+			var resources := OS.get_executable_path().get_base_dir().path_join('../Resources')
+			node = resources.path_join('runtime/node')
+			server_path = resources.path_join('bridge/server.mjs')
+		var save_file := simulation_save_path()
+		if not OS.has_feature('editor'):
+			save_file = OS.get_user_data_dir().path_join(save_file.get_file())
+		if capture or smoke or test_session: save_file = ''
+		child_pid = OS.create_process(node,[server_path,str(port),save_file,"village" if preload("res://scripts/water_depth.gd").active else "studio","--estate-pilot" if preload("res://scripts/terrain_chunks.gd").enabled else "",preload("res://scripts/terrain_chunks.gd").bank.path if preload("res://scripts/terrain_chunks.gd").bank else ""])
 	scenery = Node3D.new()
 	scenery.set_script(Scenery)
 	if not test_session and preload("res://scripts/water_depth.gd").active:
@@ -112,7 +116,8 @@ func _ready() -> void:
 	camera.look_at(jeep.position+Vector3(0,0.85,0))
 	build_hud()
 	build_audio()
-	peer.connect_to_host('127.0.0.1',port)
+	if not OS.has_feature('web'):
+		peer.connect_to_host('127.0.0.1',port)
 
 func simulation_save_path() -> String:
 	return ProjectSettings.globalize_path('res://jeep-progress.json')
@@ -297,17 +302,22 @@ func build_audio() -> void:
 	add_child(sound)
 
 func send_message(message: Dictionary) -> void:
-	if connected:
+	if browser_simulation:
+		browser_simulation.send(JSON.stringify(message))
+	elif connected:
 		peer.put_data((JSON.stringify(message)+'\n').to_utf8_buffer())
 
 func _process(dt: float) -> void:
 	elapsed += dt
-	peer.poll()
-	connected = peer.get_status() == StreamPeerTCP.STATUS_CONNECTED
+	if OS.has_feature('web'):
+		connected = browser_simulation != null
+	else:
+		peer.poll()
+		connected = peer.get_status() == StreamPeerTCP.STATUS_CONNECTED
 	if not connected:
 		scenery_sent=false
 		retry_clock += dt
-		if retry_clock>1.0:
+		if retry_clock>1.0 and not OS.has_feature('web'):
 			retry_clock = 0
 			peer.disconnect_from_host()
 			pending = ''
@@ -317,7 +327,13 @@ func _process(dt: float) -> void:
 		if not scenery_sent:
 			send_message({'type':'scenery','obstacles':scenery.collision_obstacles})
 			scenery_sent=true
-		if peer.get_available_bytes()>0:
+		if browser_simulation:
+			var frame = JSON.parse_string(browser_simulation.tick(dt))
+			if frame is Dictionary:
+				state = frame
+				buffer_pose(frame)
+				received_at = elapsed
+		elif peer.get_available_bytes()>0:
 			var packet := peer.get_data(peer.get_available_bytes())
 			if packet[0]==OK:
 				for parsed in snapshots.feed(packet[1]):
