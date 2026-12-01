@@ -1,4 +1,5 @@
 """Build a single-threaded Pages export with Godot 4.7.2 on macOS."""
+from prepare_engine import prepare_engine
 import gzip
 import json
 import os
@@ -55,6 +56,8 @@ variant/extensions_support=false
 variant/thread_support=false
 ''')
     subprocess.run([os.environ.get("GODOT", "/Applications/Godot.app/Contents/MacOS/Godot"), "--headless", "--path", stage, "--export-release", "Pages", OUT / "index.html"], check=True)
+
+prepare_engine(OUT)
 
 for name in ["simulation", "bridge/assets", *["bridge/" + n for n in ["model", "water-depth", "terrain-chunks", "voxel-bank", "livestock-contact"]]]:
     source = ROOT / (("web/" + Path(name).name) if name in {"simulation", "bridge/assets"} else name)
